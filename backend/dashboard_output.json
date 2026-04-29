@@ -1,11 +1,11 @@
 {
   "summary": {
     "total_projects": 11,
-    "healthy": 8,
-    "attention": 2,
+    "healthy": 9,
+    "attention": 1,
     "critical": 1,
-    "average_progress": 0.19,
-    "projects_with_delay": 1
+    "average_progress": 0.25,
+    "projects_with_delay": 0
   },
   "projects": [
     {
@@ -14,14 +14,14 @@
       "sector": "Financeiro",
       "start_date": "2026-04-07",
       "end_date": "2026-06-30",
-      "progress": 0.4516,
-      "expected_progress": 0.6129,
-      "gap": -0.1613,
+      "progress": 0.5517,
+      "expected_progress": 0.6897,
+      "gap": -0.1379,
       "tasks": {
-        "total": 31,
-        "completed": 14,
+        "total": 29,
+        "completed": 16,
         "in_progress": 0,
-        "overdue": 5
+        "overdue": 4
       },
       "phases": [
         {
@@ -57,13 +57,12 @@
       ],
       "activity": {
         "last_update": "2026-04-27",
-        "days_without_update": 1
+        "days_without_update": 2
       },
       "risk": {
         "level": "high",
         "reasons": [
-          "5 tarefa(s) em atraso (16% do total) — 5 com atraso crítico (> 7 dias)",
-          "Atraso moderado no cronograma (gap: -16%)"
+          "4 tarefa(s) em atraso (13% do total) — 4 com atraso crítico (> 7 dias)"
         ]
       },
       "health_score": 54.0,
@@ -104,118 +103,17 @@
       ],
       "activity": {
         "last_update": "2026-04-07",
-        "days_without_update": 21
+        "days_without_update": 22
       },
       "risk": {
         "level": "medium",
         "reasons": [
-          "Sem atualizações há 21 dias"
+          "Sem atualizações há 22 dias"
         ]
       },
       "health_score": 72.5,
       "status": "attention",
       "description": "Projeto gerenciado via Bitrix24 — 13 tarefas em 3 fase(s)."
-    },
-    {
-      "project_id": "280",
-      "name": "VEXNET-COM-REST.COM-001",
-      "sector": "Comercial",
-      "start_date": "2026-04-02",
-      "end_date": "2026-07-31",
-      "progress": 0.2159,
-      "expected_progress": 0.3182,
-      "gap": -0.1023,
-      "tasks": {
-        "total": 88,
-        "completed": 19,
-        "in_progress": 6,
-        "overdue": 9
-      },
-      "phases": [
-        {
-          "name": "Diagnóstico Comercial",
-          "progress": 0.1111,
-          "task_count": 18
-        },
-        {
-          "name": "Diagnóstico Retenção",
-          "progress": 0.1667,
-          "task_count": 6
-        },
-        {
-          "name": "Diagnóstico CS",
-          "progress": 0.1667,
-          "task_count": 6
-        },
-        {
-          "name": "Estruturação Comercial",
-          "progress": 0.0,
-          "task_count": 6
-        },
-        {
-          "name": "Estruturação Retenção",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Estruturação CS",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Implementação Comercial",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Implementação Retenção",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Implementação CS",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Otimização Comercial",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Otimização Retenção",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Otimização CS",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "FASE PLANEJAMENTO",
-          "progress": 0.5769,
-          "task_count": 26
-        },
-        {
-          "name": "1.06 Estruturar nossa rotina e fortalecer o ritmo das entregas diárias",
-          "progress": 0.0,
-          "task_count": 0
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-28",
-        "days_without_update": 0
-      },
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "9 tarefa(s) com atraso leve/moderado (10% do total)"
-        ]
-      },
-      "health_score": 74.0,
-      "status": "attention",
-      "description": "Projeto gerenciado via Bitrix24 — 102 tarefas em 14 fase(s)."
     },
     {
       "project_id": "302",
@@ -291,7 +189,7 @@
       ],
       "activity": {
         "last_update": "2026-04-23",
-        "days_without_update": 5
+        "days_without_update": 6
       },
       "risk": {
         "level": "low",
@@ -357,7 +255,7 @@
       ],
       "activity": {
         "last_update": "2026-04-23",
-        "days_without_update": 5
+        "days_without_update": 6
       },
       "risk": {
         "level": "low",
@@ -370,86 +268,30 @@
       "description": "Projeto gerenciado via Bitrix24 — 52 tarefas em 7 fase(s)."
     },
     {
-      "project_id": "282",
-      "name": "VEXNET-SAC-UNIFICAÇÃO-001",
-      "sector": "SAC",
-      "start_date": "2026-04-06",
-      "end_date": "2026-08-31",
-      "progress": 0.1053,
-      "expected_progress": 0.0526,
-      "gap": 0.0526,
-      "tasks": {
-        "total": 19,
-        "completed": 2,
-        "in_progress": 1,
-        "overdue": 0
-      },
-      "phases": [
-        {
-          "name": "ETAPA 01 - Planejamento",
-          "progress": 0.2,
-          "task_count": 5
-        },
-        {
-          "name": "ETAPA 02 - Execução",
-          "progress": 0.25,
-          "task_count": 4
-        },
-        {
-          "name": "ETAPA 03 - Entrega",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "ETAPA 04 - Validação",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "ETAPA 05 - Encerramento",
-          "progress": 0.0,
-          "task_count": 3
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-22",
-        "days_without_update": 6
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "Projeto no prazo e sem alertas"
-        ]
-      },
-      "health_score": 77.6,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 24 tarefas em 5 fase(s)."
-    },
-    {
       "project_id": "304",
       "name": "VEXNET-TI-G4FLEX-001",
       "sector": "TI",
       "start_date": "2026-04-23",
       "end_date": "2026-08-07",
-      "progress": 0.1852,
-      "expected_progress": 0.0741,
-      "gap": 0.1111,
+      "progress": 0.1724,
+      "expected_progress": 0.069,
+      "gap": 0.1034,
       "tasks": {
-        "total": 54,
+        "total": 58,
         "completed": 10,
-        "in_progress": 4,
+        "in_progress": 3,
         "overdue": 0
       },
       "phases": [
         {
           "name": "ETAPA 1 - Cobrança",
-          "progress": 0.7692,
-          "task_count": 13
+          "progress": 0.7143,
+          "task_count": 14
         },
         {
           "name": "ETAPA 2 - Comercial",
           "progress": 0.0,
-          "task_count": 10
+          "task_count": 13
         },
         {
           "name": "ETAPA 3 - SAC",
@@ -473,7 +315,7 @@
         }
       ],
       "activity": {
-        "last_update": "2026-04-28",
+        "last_update": "2026-04-29",
         "days_without_update": 0
       },
       "risk": {
@@ -482,9 +324,9 @@
           "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 79.6,
+      "health_score": 79.3,
       "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 60 tarefas em 6 fase(s)."
+      "description": "Projeto gerenciado via Bitrix24 — 65 tarefas em 6 fase(s)."
     },
     {
       "project_id": "286",
@@ -519,8 +361,8 @@
         }
       ],
       "activity": {
-        "last_update": "2026-04-22",
-        "days_without_update": 6
+        "last_update": "2026-04-29",
+        "days_without_update": 0
       },
       "risk": {
         "level": "low",
@@ -538,11 +380,11 @@
       "sector": "RH",
       "start_date": "2026-04-06",
       "end_date": "2026-06-26",
-      "progress": 0.2222,
-      "expected_progress": 0.2222,
+      "progress": 0.25,
+      "expected_progress": 0.25,
       "gap": 0.0,
       "tasks": {
-        "total": 9,
+        "total": 8,
         "completed": 2,
         "in_progress": 0,
         "overdue": 0
@@ -587,16 +429,11 @@
           "name": "ETAPA 07 - Aplicação da Pesquisa Pulsada",
           "progress": 0.0,
           "task_count": 0
-        },
-        {
-          "name": "Mapeamento e formalização dos processos de rh",
-          "progress": 0.0,
-          "task_count": 0
         }
       ],
       "activity": {
-        "last_update": "2026-04-23",
-        "days_without_update": 5
+        "last_update": "2026-04-29",
+        "days_without_update": 0
       },
       "risk": {
         "level": "low",
@@ -604,9 +441,110 @@
           "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 80.6,
+      "health_score": 81.2,
       "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 9 tarefas em 9 fase(s)."
+      "description": "Projeto gerenciado via Bitrix24 — 8 tarefas em 8 fase(s)."
+    },
+    {
+      "project_id": "280",
+      "name": "VEXNET-COM-REST.COM-001",
+      "sector": "Comercial",
+      "start_date": "2026-04-02",
+      "end_date": "2026-07-31",
+      "progress": 0.2759,
+      "expected_progress": 0.2874,
+      "gap": -0.0115,
+      "tasks": {
+        "total": 87,
+        "completed": 24,
+        "in_progress": 4,
+        "overdue": 1
+      },
+      "phases": [
+        {
+          "name": "Diagnóstico Comercial",
+          "progress": 0.1667,
+          "task_count": 18
+        },
+        {
+          "name": "Diagnóstico Retenção",
+          "progress": 0.1667,
+          "task_count": 6
+        },
+        {
+          "name": "Diagnóstico CS",
+          "progress": 0.1667,
+          "task_count": 6
+        },
+        {
+          "name": "Estruturação Comercial",
+          "progress": 0.0,
+          "task_count": 6
+        },
+        {
+          "name": "Estruturação Retenção",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "Estruturação CS",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "Implementação Comercial",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "Implementação Retenção",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "Implementação CS",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "Otimização Comercial",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "Otimização Retenção",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "Otimização CS",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "FASE PLANEJAMENTO",
+          "progress": 0.7308,
+          "task_count": 26
+        },
+        {
+          "name": "1.06 Estruturar nossa rotina e fortalecer o ritmo das entregas diárias",
+          "progress": 0.0,
+          "task_count": 0
+        }
+      ],
+      "activity": {
+        "last_update": "2026-04-29",
+        "days_without_update": 0
+      },
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "1 tarefa(s) com atraso leve/moderado (1% do total)"
+        ]
+      },
+      "health_score": 81.5,
+      "status": "healthy",
+      "description": "Projeto gerenciado via Bitrix24 — 102 tarefas em 14 fase(s)."
     },
     {
       "project_id": "278",
@@ -614,19 +552,19 @@
       "sector": "CX",
       "start_date": "2026-04-01",
       "end_date": "2026-09-28",
-      "progress": 0.2286,
-      "expected_progress": 0.2286,
-      "gap": 0.0,
+      "progress": 0.2647,
+      "expected_progress": 0.2059,
+      "gap": 0.0588,
       "tasks": {
-        "total": 35,
-        "completed": 8,
-        "in_progress": 1,
+        "total": 34,
+        "completed": 9,
+        "in_progress": 0,
         "overdue": 0
       },
       "phases": [
         {
           "name": "ETAPA 1 - Diagnóstico e Direcionamento",
-          "progress": 0.7778,
+          "progress": 1.0,
           "task_count": 9
         },
         {
@@ -656,8 +594,8 @@
         }
       ],
       "activity": {
-        "last_update": "2026-04-22",
-        "days_without_update": 6
+        "last_update": "2026-04-29",
+        "days_without_update": 0
       },
       "risk": {
         "level": "low",
@@ -665,7 +603,7 @@
           "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 80.7,
+      "health_score": 81.6,
       "status": "healthy",
       "description": "Projeto gerenciado via Bitrix24 — 41 tarefas em 6 fase(s)."
     },
@@ -675,14 +613,14 @@
       "sector": "Processos",
       "start_date": "2025-10-15",
       "end_date": "2026-09-21",
-      "progress": 0.2903,
-      "expected_progress": 0.3226,
-      "gap": -0.0323,
+      "progress": 0.3125,
+      "expected_progress": 0.3125,
+      "gap": 0.0,
       "tasks": {
-        "total": 31,
-        "completed": 9,
-        "in_progress": 3,
-        "overdue": 1
+        "total": 32,
+        "completed": 10,
+        "in_progress": 2,
+        "overdue": 0
       },
       "phases": [
         {
@@ -692,7 +630,7 @@
         },
         {
           "name": "ETAPA 02 – Execução por Processo",
-          "progress": 0.2759,
+          "progress": 0.3103,
           "task_count": 29
         },
         {
@@ -704,26 +642,77 @@
           "name": "ETAPA 04 – Fechamento",
           "progress": 0.0,
           "task_count": 0
-        },
-        {
-          "name": "Mar run test",
-          "progress": 0.0,
-          "task_count": 0
         }
       ],
       "activity": {
-        "last_update": "2026-04-27",
-        "days_without_update": 1
+        "last_update": "2026-04-29",
+        "days_without_update": 0
       },
       "risk": {
         "level": "low",
         "reasons": [
-          "1 tarefa(s) em atraso (3% do total) — 1 com atraso crítico (> 7 dias)"
+          "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 80.7,
+      "health_score": 82.8,
       "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 36 tarefas em 5 fase(s)."
+      "description": "Projeto gerenciado via Bitrix24 — 35 tarefas em 4 fase(s)."
+    },
+    {
+      "project_id": "282",
+      "name": "VEXNET-SAC-UNIFICAÇÃO-001",
+      "sector": "SAC",
+      "start_date": "2026-04-06",
+      "end_date": "2026-08-31",
+      "progress": 0.5,
+      "expected_progress": 0.0556,
+      "gap": 0.4444,
+      "tasks": {
+        "total": 18,
+        "completed": 9,
+        "in_progress": 1,
+        "overdue": 0
+      },
+      "phases": [
+        {
+          "name": "ETAPA 01 - Planejamento",
+          "progress": 1.0,
+          "task_count": 5
+        },
+        {
+          "name": "ETAPA 02 - Execução",
+          "progress": 1.0,
+          "task_count": 4
+        },
+        {
+          "name": "ETAPA 03 - Entrega",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "ETAPA 04 - Validação",
+          "progress": 0.0,
+          "task_count": 3
+        },
+        {
+          "name": "ETAPA 05 - Encerramento",
+          "progress": 0.0,
+          "task_count": 3
+        }
+      ],
+      "activity": {
+        "last_update": "2026-04-29",
+        "days_without_update": 0
+      },
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "Projeto no prazo e sem alertas"
+        ]
+      },
+      "health_score": 87.5,
+      "status": "healthy",
+      "description": "Projeto gerenciado via Bitrix24 — 24 tarefas em 5 fase(s)."
     }
   ],
   "alerts": {
@@ -738,16 +727,11 @@
       {
         "project_id": "290",
         "name": "VEXNET-FIN-PLANEJ.TRIB-001",
-        "overdue_tasks": 5
+        "overdue_tasks": 4
       },
       {
         "project_id": "280",
         "name": "VEXNET-COM-REST.COM-001",
-        "overdue_tasks": 9
-      },
-      {
-        "project_id": "262",
-        "name": "VEXNET-PRO-GEST.PROC-001",
         "overdue_tasks": 1
       }
     ],
@@ -755,7 +739,7 @@
       {
         "project_id": "288",
         "name": "VEXNET-NOC-REDUNDANCIA-001",
-        "days_without_update": 21
+        "days_without_update": 22
       }
     ],
     "overdue_deadline_projects": []

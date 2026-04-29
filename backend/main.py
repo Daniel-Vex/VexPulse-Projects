@@ -21,6 +21,7 @@ from processor import (
     infer_sector,
     get_project_dates,
     get_last_activity,
+    get_leaf_tasks,
 )
 from kpi_calculator import (
     calculate_progress,
@@ -50,7 +51,10 @@ def build_project_data(project: dict, tasks: list) -> dict:
 
     # Tarefas de execução (filhas) são a unidade de progresso real.
     # Fases são containers — contá-las duplicaria o trabalho.
-    execution_tasks = child_tasks if child_tasks else tasks
+    # execution_tasks = child_tasks if child_tasks else tasks
+    execution_tasks = get_leaf_tasks(tasks)
+    if not execution_tasks:
+        execution_tasks = tasks
 
     start_date, end_date = get_project_dates(project, tasks)
     last_update          = get_last_activity(project, tasks)
@@ -196,6 +200,7 @@ def build_dashboard_json() -> dict:
     projects_data.sort(key=lambda p: p["health_score"])
 
     return {
+        "generated_at": datetime.now().isoformat(),
         "summary":  build_summary(projects_data),
         "projects": projects_data,
         "alerts":   build_alerts(projects_data),
