@@ -1,120 +1,14 @@
 {
+  "generated_at": "2026-05-27T11:17:04.707320",
   "summary": {
     "total_projects": 11,
-    "healthy": 9,
-    "attention": 1,
-    "critical": 1,
-    "average_progress": 0.25,
-    "projects_with_delay": 0
+    "healthy": 4,
+    "attention": 3,
+    "critical": 4,
+    "average_progress": 0.37,
+    "projects_with_delay": 1
   },
   "projects": [
-    {
-      "project_id": "290",
-      "name": "VEXNET-FIN-PLANEJ.TRIB-001",
-      "sector": "Financeiro",
-      "start_date": "2026-04-07",
-      "end_date": "2026-06-30",
-      "progress": 0.5517,
-      "expected_progress": 0.6897,
-      "gap": -0.1379,
-      "tasks": {
-        "total": 29,
-        "completed": 16,
-        "in_progress": 0,
-        "overdue": 4
-      },
-      "phases": [
-        {
-          "name": "ETAPA 01 - Diagnóstico",
-          "progress": 1.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 02 - Planejamento Tributário",
-          "progress": 1.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 03 -Estruturação Societária",
-          "progress": 1.0,
-          "task_count": 3
-        },
-        {
-          "name": "ETAPA 04 - Implementação Operacional",
-          "progress": 0.5238,
-          "task_count": 21
-        },
-        {
-          "name": "ETAPA 05 - Enquadramento Fiscal",
-          "progress": 0.0,
-          "task_count": 2
-        },
-        {
-          "name": "ETAPA 06 - Monitoramento e Ajustes",
-          "progress": 0.0,
-          "task_count": 1
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-27",
-        "days_without_update": 2
-      },
-      "risk": {
-        "level": "high",
-        "reasons": [
-          "4 tarefa(s) em atraso (13% do total) — 4 com atraso crítico (> 7 dias)"
-        ]
-      },
-      "health_score": 54.0,
-      "status": "critical",
-      "description": "Projeto gerenciado via Bitrix24 — 37 tarefas em 6 fase(s)."
-    },
-    {
-      "project_id": "288",
-      "name": "VEXNET-NOC-REDUNDANCIA-001",
-      "sector": "NOC",
-      "start_date": "2026-04-07",
-      "end_date": "2026-11-02",
-      "progress": 0.2,
-      "expected_progress": 0.2,
-      "gap": 0.0,
-      "tasks": {
-        "total": 10,
-        "completed": 2,
-        "in_progress": 0,
-        "overdue": 0
-      },
-      "phases": [
-        {
-          "name": "1.1 - Fase 1 - Planejamento",
-          "progress": 1.0,
-          "task_count": 2
-        },
-        {
-          "name": "1.2 - Fase 2 - Aquisição de Materiais",
-          "progress": 0.0,
-          "task_count": 1
-        },
-        {
-          "name": "1.3 - Fase 3 - Implantação",
-          "progress": 0.0,
-          "task_count": 7
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-07",
-        "days_without_update": 22
-      },
-      "risk": {
-        "level": "medium",
-        "reasons": [
-          "Sem atualizações há 22 dias"
-        ]
-      },
-      "health_score": 72.5,
-      "status": "attention",
-      "description": "Projeto gerenciado via Bitrix24 — 13 tarefas em 3 fase(s)."
-    },
     {
       "project_id": "302",
       "name": "VEXNET-RH-IMPLANT.CAR&DES-001",
@@ -134,72 +28,1518 @@
         {
           "name": "ETAPA 01 - Estruturar descrições de cargos, atualizando e complementando as atuais",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 02 - Elaborar o Mapa de Carreira, incluindo niveis de senioridade já mapeados (JR, Pleno e Senior)",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 03 - Definir competências organizacionais e indicadores comportamentais por grupo ocupadional",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 04 - Estruturar e validar a Avaliação de Desempenho (Perspectiva Resultados e Competências)",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 05 - Estruturar Playbook do Ciclo de Performance (Carreira, Avaliação de Desempenho, Feedback e PDI)",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 06 - Treinar Lideres e RH na Metodologia de CarReira, Avaliação de Desempenho",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 07 - Aplicar Avaliação de Desempenho",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 08 - Realizar a calibração da Avaliação de Desempenho",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 09 - Treinar Lideres e RH na Metodologia de Feedback Formal e PDI de Gestão de Desempenho",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 10 - Aplicar os Feedbacks e PDIs em todos os colaboradores",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         },
         {
           "name": "ETAPA 11 - Apresentação para a Diretoria de todo o perfil de Desempenho com Matriz 9 Box",
           "progress": 0.0,
-          "task_count": 0
+          "task_count": 0,
+          "tasks": []
         }
       ],
       "activity": {
         "last_update": "2026-04-23",
+        "days_without_update": 34
+      },
+      "risk": {
+        "level": "high",
+        "reasons": [
+          "Projeto inativo há 34 dias (risco de abandono)"
+        ]
+      },
+      "health_score": 54.0,
+      "status": "critical",
+      "description": "Projeto gerenciado via Bitrix24 — 11 tarefas em 11 fase(s)."
+    },
+    {
+      "project_id": "290",
+      "name": "VEXNET-FIN-PLANEJ.TRIB-001",
+      "sector": "Financeiro",
+      "start_date": "2026-04-07",
+      "end_date": "2026-06-30",
+      "progress": 0.7931,
+      "expected_progress": 0.8966,
+      "gap": -0.1034,
+      "tasks": {
+        "total": 29,
+        "completed": 23,
+        "in_progress": 0,
+        "overdue": 3
+      },
+      "phases": [
+        {
+          "name": "ETAPA 01 - Diagnóstico",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 02 - Planejamento Tributário",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 03 -Estruturação Societária",
+          "progress": 1.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9582",
+              "title": "03.1 - Abertura do CNPJ - Vex Gerenciadora",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9584",
+              "title": "03.2 - Abertura do CNPJ - Vexnet Serviços",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9586",
+              "title": "03.3 - Atualização do quadro Societário (VEXNET TELECON)",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 04 - Implementação Operacional",
+          "progress": 0.8571,
+          "task_count": 21,
+          "tasks": [
+            {
+              "id": "9634",
+              "title": "04.1.1 - Transferência dos Contratos",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9640",
+              "title": "04.1.2 - Homologação com 7az",
+              "status": "5",
+              "deadline": "2026-04-13T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9862",
+              "title": "04.1.3.1 - Cadastro Plataforma - Caju",
+              "status": "5",
+              "deadline": "2026-04-20T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9864",
+              "title": "04.1.3.2 - Migração das contas bancárias",
+              "status": "5",
+              "deadline": "2026-04-20T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9650",
+              "title": "04.1.4 - Organização das Despesas",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9912",
+              "title": "04.1.5.1 - Cadastro - Quixeramobim",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9914",
+              "title": "04.1.5.2 - Cadastro - Quixadá",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9916",
+              "title": "04.1.5.3 - Cadastro - Pentecostes",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9918",
+              "title": "04.1.5.4 - Cadastro - Fortaleza",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9920",
+              "title": "04.1.5.5 - Cadastro - Eusébio",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9922",
+              "title": "04.1.5.6 - Cadastro - Santana do Acaraú",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9924",
+              "title": "04.1.5.7 - Cadastro - Sobral",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9926",
+              "title": "04.1.5.8 - Cadastro - Morrinhos",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9928",
+              "title": "04.1.5.9 - Cadastro - Paracuru",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9934",
+              "title": "04.1.5.10 - Cadastro - Milhã",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9936",
+              "title": "04.1.5.11 - Cadastro - Solonópole",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9660",
+              "title": "04.1.6 - Cadastro dos Fornecedores",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9662",
+              "title": "04.2.1 - Transferência dos Contratos",
+              "status": "2",
+              "deadline": "2026-05-15T07:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9670",
+              "title": "04.2.2 - Homologação com 7az - Santander",
+              "status": "5",
+              "deadline": "2026-05-11T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9676",
+              "title": "04.2.4 - Comunicado Clientes",
+              "status": "2",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9688",
+              "title": "04.2.3 - Ajuste de Títulos (PRÉ NOTAS)",
+              "status": "2",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": true
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 05 - Enquadramento Fiscal",
+          "progress": 0.0,
+          "task_count": 2,
+          "tasks": [
+            {
+              "id": "9612",
+              "title": "05.1 - Pletear Convênio do ICMS",
+              "status": "2",
+              "deadline": "2026-05-31T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9614",
+              "title": "05.2 - Pletear SUDENE",
+              "status": "2",
+              "deadline": "2026-05-31T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 06 - Monitoramento e Ajustes",
+          "progress": 0.0,
+          "task_count": 1,
+          "tasks": [
+            {
+              "id": "9602",
+              "title": "06.1 - Monitoramento dos Faturamentos",
+              "status": "2",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-21",
         "days_without_update": 6
       },
       "risk": {
-        "level": "low",
+        "level": "high",
         "reasons": [
-          "Projeto no prazo e sem alertas"
+          "3 tarefa(s) em atraso (10% do total) — 3 com atraso crítico (> 7 dias)"
         ]
       },
-      "health_score": 75.0,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 11 tarefas em 11 fase(s)."
+      "health_score": 54.0,
+      "status": "critical",
+      "description": "Projeto gerenciado via Bitrix24 — 37 tarefas em 6 fase(s)."
+    },
+    {
+      "project_id": "280",
+      "name": "VEXNET-COM-REST.COM-001",
+      "sector": "Comercial",
+      "start_date": "2026-04-02",
+      "end_date": "2026-07-31",
+      "progress": 0.4138,
+      "expected_progress": 0.6667,
+      "gap": -0.2529,
+      "tasks": {
+        "total": 87,
+        "completed": 36,
+        "in_progress": 3,
+        "overdue": 22
+      },
+      "phases": [
+        {
+          "name": "Diagnóstico Comercial",
+          "progress": 0.4444,
+          "task_count": 18,
+          "tasks": [
+            {
+              "id": "9308",
+              "title": "1.01 Análise de funil comercial",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9310",
+              "title": "1.02 Análise de conversão de vendas",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9858",
+              "title": "Verificar o fluxo de MSG no OPA",
+              "status": "5",
+              "deadline": "2026-04-29T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9314",
+              "title": "1.04 Cliente oculto vendas",
+              "status": "3",
+              "deadline": "2026-05-10T07:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9316",
+              "title": "1.05 Treinamento diagnóstico comercial",
+              "status": "3",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9998",
+              "title": "Reunião Diagnóstico Comercial",
+              "status": "5",
+              "deadline": "2026-04-24T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10150",
+              "title": "Tráfego pago (Samylla | até 25/04):",
+              "status": "5",
+              "deadline": "2026-05-11T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10152",
+              "title": "Campanhas (até 30/04):",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10154",
+              "title": "Funil (até 30/04):",
+              "status": "2",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10156",
+              "title": "Criativos Tráfego Pago",
+              "status": "5",
+              "deadline": "2026-05-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10158",
+              "title": "Influencers (até 05/05):",
+              "status": "2",
+              "deadline": "2026-05-05T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10160",
+              "title": "Prova social (até 05/05):",
+              "status": "2",
+              "deadline": "2026-05-05T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10162",
+              "title": "Site (até 30/05):",
+              "status": "2",
+              "deadline": "2026-05-05T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10164",
+              "title": "Google Meu Negócio (prioridade)",
+              "status": "3",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10166",
+              "title": "Canais (até 30/04):",
+              "status": "2",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10168",
+              "title": "PAP (até 05/05):",
+              "status": "2",
+              "deadline": "2026-05-05T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10170",
+              "title": "Governança (até 30/04):",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10172",
+              "title": "Campanha Google meu negócio",
+              "status": "5",
+              "deadline": "2026-05-04T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Diagnóstico Retenção",
+          "progress": 0.1667,
+          "task_count": 6,
+          "tasks": [
+            {
+              "id": "9322",
+              "title": "1.11 Análise de cancelamentos",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9326",
+              "title": "1.12 Análise de funil de retenção",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9328",
+              "title": "1.09 Análise de jornada do cliente",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9330",
+              "title": "1.10 Análise de reversão de cancelamento",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9332",
+              "title": "1.13 Treinamento diagnóstico retenção",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10002",
+              "title": "Reunião Diagnóstico Retenção",
+              "status": "5",
+              "deadline": "2026-04-24T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Diagnóstico CS",
+          "progress": 0.3333,
+          "task_count": 6,
+          "tasks": [
+            {
+              "id": "9342",
+              "title": "1.06 Análise de atendimento",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9344",
+              "title": "1.07 Análise de NPS / satisfação",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9346",
+              "title": "1.08 Análise da jornada de suporte",
+              "status": "2",
+              "deadline": "2026-05-30T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9350",
+              "title": "1.14 Análise de funil de sucesso do cliente",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9354",
+              "title": "1.15 Treinamento diagnóstico atendimento",
+              "status": "2",
+              "deadline": "2026-05-30T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10000",
+              "title": "Reunião Diagnóstico Sucesso do Cliente",
+              "status": "5",
+              "deadline": "2026-04-24T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Estruturação Comercial",
+          "progress": 0.0,
+          "task_count": 6,
+          "tasks": [
+            {
+              "id": "9390",
+              "title": "2.1 Planejamento comercial",
+              "status": "2",
+              "deadline": "2026-05-05T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9392",
+              "title": "2.2 Definição de meta",
+              "status": "2",
+              "deadline": "2026-05-08T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9394",
+              "title": "2.3 Estrutura PAP",
+              "status": "2",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9396",
+              "title": "2.4 Estrutura WhatsApp (receptivo)",
+              "status": "2",
+              "deadline": "2026-05-18T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9398",
+              "title": "2.5 Estrutura loja",
+              "status": "2",
+              "deadline": "2026-05-20T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9400",
+              "title": "2.6 Playbooks e scripts",
+              "status": "2",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": true
+            }
+          ]
+        },
+        {
+          "name": "Estruturação Retenção",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9402",
+              "title": "2.7 Estrutura playbook de reversão",
+              "status": "2",
+              "deadline": "2026-05-18T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9404",
+              "title": "2.8 Programa de refidelização",
+              "status": "2",
+              "deadline": "2026-05-22T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9406",
+              "title": "2.9 Definição de indicadores retenção",
+              "status": "2",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": true
+            }
+          ]
+        },
+        {
+          "name": "Estruturação CS",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9408",
+              "title": "2.10 Estruturação jornada do cliente",
+              "status": "2",
+              "deadline": "2026-05-20T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9410",
+              "title": "2.11 Definição de indicadores e metas",
+              "status": "2",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9412",
+              "title": "2.12 Padronização de atendimento",
+              "status": "2",
+              "deadline": "2026-06-01T07:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Implementação Comercial",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9414",
+              "title": "3.1 Treinamento time comercial",
+              "status": "2",
+              "deadline": "2026-06-10T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9416",
+              "title": "3.2 Implantação processos de vendas",
+              "status": "2",
+              "deadline": "2026-06-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9418",
+              "title": "3.3 Monitoria comercial",
+              "status": "2",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Implementação Retenção",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9420",
+              "title": "3.4 Treinamento retenção",
+              "status": "2",
+              "deadline": "2026-06-12T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9422",
+              "title": "3.5 Implantação playbook retenção",
+              "status": "2",
+              "deadline": "2026-06-18T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9424",
+              "title": "3.6 Monitoria retenção",
+              "status": "2",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Implementação CS",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9426",
+              "title": "3.7 Treinamento atendimento",
+              "status": "2",
+              "deadline": "2026-06-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9428",
+              "title": "3.8 Implantação jornada do cliente",
+              "status": "2",
+              "deadline": "2026-06-22T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9430",
+              "title": "3.9 Monitoria atendimento",
+              "status": "2",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Otimização Comercial",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9432",
+              "title": "4.1 Ajustes de processos comerciais",
+              "status": "2",
+              "deadline": "2026-07-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9434",
+              "title": "4.2 Otimização de conversão",
+              "status": "2",
+              "deadline": "2026-07-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9436",
+              "title": "4.3 Reciclagem comercial",
+              "status": "2",
+              "deadline": "2026-07-31T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Otimização Retenção",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9438",
+              "title": "4.4 Ajustes estratégia retenção",
+              "status": "2",
+              "deadline": "2026-07-20T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9440",
+              "title": "4.5 Otimização de reversão",
+              "status": "2",
+              "deadline": "2026-07-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9442",
+              "title": "4.6 Reciclagem retenção",
+              "status": "2",
+              "deadline": "2026-07-31T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "Otimização CS",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9444",
+              "title": "4.7 Ajustes atendimento",
+              "status": "2",
+              "deadline": "2026-07-20T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9446",
+              "title": "4.8 Melhoria experiência cliente",
+              "status": "2",
+              "deadline": "2026-07-28T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9448",
+              "title": "4.9 Reciclagem atendimento",
+              "status": "2",
+              "deadline": "2026-07-31T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "FASE PLANEJAMENTO",
+          "progress": 0.9231,
+          "task_count": 26,
+          "tasks": [
+            {
+              "id": "9530",
+              "title": "Grupo de WhatsApp - Gestão/Diretoria",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9532",
+              "title": "Grupo de WhatsApp - Liderança",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9534",
+              "title": "Reunião de Onboarding - Kickoff do Projeto",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9536",
+              "title": "Cronograma",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9538",
+              "title": "Preenchimento do Briefing Estratégico",
+              "status": "5",
+              "deadline": "2026-04-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9540",
+              "title": "Definir Guardião do Projeto",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9542",
+              "title": "Identificação de demandas urgentes",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9544",
+              "title": "Estudo mercadológico da região",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9546",
+              "title": "Análise de concorrentes",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9558",
+              "title": "Corrigir Google MEU NEGÓCIO",
+              "status": "6",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10538",
+              "title": "Criar arte QR Cod - Google meu Negocio",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10540",
+              "title": "Produção do Vídeo da Campanha do Google Meu Negócio",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10542",
+              "title": "Agendamento Reunião com Time de Operações - Regional 01",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10544",
+              "title": "Agendamento Reunião com Time de Operações - Regional 02",
+              "status": "5",
+              "deadline": "2026-04-26T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10546",
+              "title": "Agendamento Reunião com Time de Operações - Regional 03",
+              "status": "5",
+              "deadline": "2026-05-02T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10548",
+              "title": "Agendamento Reunião com Time de Operações - Regional 01",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10550",
+              "title": "Agendamento Reunião com Time de Atendimento",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10552",
+              "title": "Agendamento Reunião com Time de Operações Infra - Eudes Neto",
+              "status": "5",
+              "deadline": "2026-05-04T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10554",
+              "title": "Agendamento Reunião com Time de Operações Infra - Clayton",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10556",
+              "title": "Agendamento Reunião com Time de Adminstrativo",
+              "status": "5",
+              "deadline": "2026-05-02T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10558",
+              "title": "Agendamento Reunião com Time de Financeiro",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10560",
+              "title": "Agendamento Reunião com Time de Comercial",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10564",
+              "title": "Agendamento Reunião com Time de SAC",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9550",
+              "title": "Estruturação do Funil de Vendas - CRM",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9552",
+              "title": "Definição de metas comerciais",
+              "status": "2",
+              "deadline": "2026-05-10T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9554",
+              "title": "Entrevistas com Liderança",
+              "status": "5",
+              "deadline": "2026-04-20T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "1.06 Estruturar nossa rotina e fortalecer o ritmo das entregas diárias",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-25",
+        "days_without_update": 2
+      },
+      "risk": {
+        "level": "high",
+        "reasons": [
+          "22 tarefa(s) em atraso (25% do total) — 16 com atraso crítico (> 7 dias)",
+          "Atraso moderado no cronograma (gap: -25%)"
+        ]
+      },
+      "health_score": 54.0,
+      "status": "critical",
+      "description": "Projeto gerenciado via Bitrix24 — 102 tarefas em 14 fase(s)."
+    },
+    {
+      "project_id": "262",
+      "name": "VEXNET-PRO-GEST.PROC-001",
+      "sector": "Processos",
+      "start_date": "2025-10-15",
+      "end_date": "2026-09-21",
+      "progress": 0.4043,
+      "expected_progress": 0.5319,
+      "gap": -0.1277,
+      "tasks": {
+        "total": 47,
+        "completed": 19,
+        "in_progress": 10,
+        "overdue": 6
+      },
+      "phases": [
+        {
+          "name": "ETAPA 01 – Planejamento e Organização",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 02 – Execução por Processo",
+          "progress": 0.4091,
+          "task_count": 44,
+          "tasks": [
+            {
+              "id": "5900",
+              "title": "2.01 - Vendas (PE-VEX-CM-000)",
+              "status": "5",
+              "deadline": "2025-10-28T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5902",
+              "title": "2.02 - Upgrade (PE-VEX-CM-000)",
+              "status": "5",
+              "deadline": "2025-11-08T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5904",
+              "title": "2.03 - Downgrade (PE-VEX-CM-000)",
+              "status": "5",
+              "deadline": "2025-11-20T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5906",
+              "title": "2.04 - Ponto adicional (PE-VEX-CM-000)",
+              "status": "5",
+              "deadline": "2025-11-27T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10694",
+              "title": "2.05.1 - Vincular novas solicitações às equipes",
+              "status": "3",
+              "deadline": "2026-05-23T07:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "5910",
+              "title": "2.06 - Mudança de endereço (PE-VEX-CM-000)",
+              "status": "5",
+              "deadline": "2026-04-08T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5912",
+              "title": "2.07 - Troca de titularidade (PE-VEX-CM-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5914",
+              "title": "2.08 - Suspensão temporária (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "6982",
+              "title": "2.09.01 - Criar Tabela de localidades",
+              "status": "5",
+              "deadline": "2026-01-03T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5918",
+              "title": "2.10 - Instalação de internet (PE-VEX-XX-000)",
+              "status": "5",
+              "deadline": "2026-01-12T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5920",
+              "title": "2.11 - Diretrizes técnicas (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5922",
+              "title": "2.12 - Retenção de cancelamento (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10672",
+              "title": "2.13.1 - Levantamento da Estrutura (Cobrança e Cancelamento)",
+              "status": "2",
+              "deadline": "2026-05-10T07:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10674",
+              "title": "2.13.2 - Preencher o diagnóstico acerca do processo",
+              "status": "5",
+              "deadline": "2026-05-10T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10676",
+              "title": "2.13.3 - Elencar os indicadores da cobrança",
+              "status": "5",
+              "deadline": "2026-05-10T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10678",
+              "title": "2.13.4 - Estabelecer regras de negociação",
+              "status": "5",
+              "deadline": "2026-05-10T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10680",
+              "title": "2.13.5 -  Verificar regras fiscais da renegociação junto ao Voalle",
+              "status": "5",
+              "deadline": "2026-05-10T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10682",
+              "title": "2.13.6 - Verificar comportamento da conexão diante de renegociações",
+              "status": "5",
+              "deadline": "2026-05-10T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10952",
+              "title": "2.13.7 - Validar separação das naturezas financeiras",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10954",
+              "title": "2.13.8 - Enviar casos de inconsistência",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5926",
+              "title": "2.14 - Recolha de equipamento (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10030",
+              "title": "2.15.1 - Novos Padrões de Matrizes de Categoria",
+              "status": "5",
+              "deadline": "2026-04-17T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5930",
+              "title": "2.16 - Suporte por oscilação (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": "2026-05-08T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "5932",
+              "title": "2.17 - Suporte por falta de conexão (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": "2026-05-08T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10698",
+              "title": "2.18.1 - Verificar se as mensagens estão sendo recebidas  pelos clientes",
+              "status": "5",
+              "deadline": "2026-05-09T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5936",
+              "title": "2.19 - Negativação (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5938",
+              "title": "2.20 - Retirada de materiais (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5940",
+              "title": "2.21 - Segunda via de boleto (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5942",
+              "title": "2.22 - Segunda via de notas fiscais (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5944",
+              "title": "2.23 - Liberação em confiança (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5946",
+              "title": "2.24 - Gestão de caixas de atendimento (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5948",
+              "title": "2.25 - Reativação contratual (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "5950",
+              "title": "2.26 - Liberação de materiais (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5952",
+              "title": "2.27 - Cotação e compras (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5954",
+              "title": "2.28 - Solicitação e devolução de EPI’s e EPC’s (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "6058",
+              "title": "2.29 - Vendas B2B",
+              "status": "5",
+              "deadline": "2025-11-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10818",
+              "title": "2.05.01 - Pós-venda B2G",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10822",
+              "title": "2.30.01 - Faturamento de produtos e serviços avulsos (PE-VEX-CM-007)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10826",
+              "title": "2.31.01 - Acompanhamento de projetos B2B e B2G",
+              "status": "2",
+              "deadline": "2026-05-29T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10832",
+              "title": "2.31.02 - Ações no CRM (PE-VEX-CM-00X)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10830",
+              "title": "2.32 - Link dedicado (PE-VEX-OP-00X)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10946",
+              "title": "2.33.01 - Confirmar sobre política de cobrança",
+              "status": "2",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10948",
+              "title": "2.33.02 - Verificar com contabilidade regras sobre transferência de ativos/estoque entre CNPJs e impactos fiscais",
+              "status": "2",
+              "deadline": "2026-05-16T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10950",
+              "title": "2.33.03 - Confirmar e executar homologação com Santander para faturamento da gerenciadora",
+              "status": "5",
+              "deadline": "2026-05-18T07:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 03 – Controle e Monitoramento",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 04 – Fechamento",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-27",
+        "days_without_update": 0
+      },
+      "risk": {
+        "level": "high",
+        "reasons": [
+          "6 tarefa(s) em atraso (12% do total) — 5 com atraso crítico (> 7 dias)"
+        ]
+      },
+      "health_score": 54.0,
+      "status": "critical",
+      "description": "Projeto gerenciado via Bitrix24 — 56 tarefas em 4 fase(s)."
+    },
+    {
+      "project_id": "284",
+      "name": "VEXNET-RH-IMPLAT.CLI&ENG-001",
+      "sector": "RH",
+      "start_date": "2026-04-06",
+      "end_date": "2026-06-26",
+      "progress": 0.375,
+      "expected_progress": 0.5,
+      "gap": -0.125,
+      "tasks": {
+        "total": 8,
+        "completed": 3,
+        "in_progress": 0,
+        "overdue": 1
+      },
+      "phases": [
+        {
+          "name": "ETAPA 01 - Workshop de Elaboração do Plano de Ação do Clima Organizacional (Institucional e Líderes)",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 02 - Elaboração do Cronograma Anual de Endomarketing 2026",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 03 - Elaboração do Plano de Ação Corporativo de Cerimônias de Reconhecimento",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 04 - Elaboração do Plano de Comunicação e Disseminação de Cultura",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 05 - Acompanhamento das Ações da Liderança",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 06 - Estruturação da Metodologia de Pesquisa Pulsada",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 08 - Workshop de Elaboração do Plano de Ação do Clima Organizacional com base no Termômetro (Institucional e Líderes)",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 07 - Aplicação da Pesquisa Pulsada",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-08",
+        "days_without_update": 19
+      },
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "Sem atualizações há 19 dias",
+          "1 tarefa(s) em atraso (12% do total) — 1 com atraso crítico (> 7 dias)"
+        ]
+      },
+      "health_score": 70.9,
+      "status": "attention",
+      "description": "Projeto gerenciado via Bitrix24 — 8 tarefas em 8 fase(s)."
     },
     {
       "project_id": "292",
@@ -208,53 +1548,1297 @@
       "start_date": "2026-04-07",
       "end_date": "2026-11-30",
       "progress": 0.0444,
-      "expected_progress": 0.0,
-      "gap": 0.0444,
+      "expected_progress": 0.1111,
+      "gap": -0.0667,
       "tasks": {
         "total": 45,
         "completed": 2,
-        "in_progress": 4,
-        "overdue": 0
+        "in_progress": 9,
+        "overdue": 2
       },
       "phases": [
         {
           "name": "ETAPA 1 — Planejamento e Preparação",
           "progress": 0.2857,
-          "task_count": 7
+          "task_count": 7,
+          "tasks": [
+            {
+              "id": "9748",
+              "title": "1.01 - Definição da Equipe",
+              "status": "5",
+              "deadline": "2026-05-05T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9750",
+              "title": "1.02 - Levantamento de Requisitos (As-Is / To-Be)",
+              "status": "3",
+              "deadline": "2026-05-22T18:00:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9752",
+              "title": "1.03 - Preparação do Ambiente Tecnológico",
+              "status": "3",
+              "deadline": "2026-05-20T18:00:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "9754",
+              "title": "1.04 - Extração dos Dados do Domínio Sistemas",
+              "status": "5",
+              "deadline": "2026-05-23T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9756",
+              "title": "1.05 - Inserção dos Dados na Base de Testes do Protheus",
+              "status": "3",
+              "deadline": "2026-05-27T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9758",
+              "title": "1.06 - Definição da Estratégia do Ambiente de Produção",
+              "status": "2",
+              "deadline": "2026-05-29T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9760",
+              "title": "1.07 - Definição do Cronograma do Projeto",
+              "status": "3",
+              "deadline": "2026-05-31T18:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 2 — Módulo Gestão de Pessoal (SIGAGPE)",
           "progress": 0.0,
-          "task_count": 11
+          "task_count": 11,
+          "tasks": [
+            {
+              "id": "9764",
+              "title": "2.01 - Configuração de Filiais, Centros de Custo e Departamentos",
+              "status": "3",
+              "deadline": "2026-06-05T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9766",
+              "title": "2.02 - Cadastro de Cargos, Funções e Sindicatos",
+              "status": "3",
+              "deadline": "2026-06-10T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9768",
+              "title": "2.03 - Cadastro de Feriados e Turnos de Trabalho Padrão",
+              "status": "3",
+              "deadline": "2026-06-12T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9770",
+              "title": "2.04 - Migração de Dados dos Funcionários Ativos",
+              "status": "2",
+              "deadline": "2026-06-20T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9772",
+              "title": "2.05 - Criação de Vínculo com a Base do eSocial",
+              "status": "2",
+              "deadline": "2026-06-22T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9774",
+              "title": "2.06 - Definição e Cadastro de Verbas",
+              "status": "2",
+              "deadline": "2026-06-24T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9776",
+              "title": "2.07 - Revisão das Incidências Essenciais",
+              "status": "2",
+              "deadline": "2026-06-25T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9778",
+              "title": "2.08 - Configuração de Roteiros de Cálculo",
+              "status": "3",
+              "deadline": "2026-06-27T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9780",
+              "title": "2.09 - Desenvolvimento de Fórmulas e Roteiros Específicos",
+              "status": "2",
+              "deadline": "2026-06-28T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9782",
+              "title": "2.10 - Parametrização da Integração Contábil (CTB)",
+              "status": "2",
+              "deadline": "2026-06-29T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9784",
+              "title": "2.11 - Parametrização da Integração Financeira (FIN)",
+              "status": "2",
+              "deadline": "2026-06-30T18:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 3 — Módulo Ponto Eletrônico (SIGAPON)",
           "progress": 0.0,
-          "task_count": 7
+          "task_count": 7,
+          "tasks": [
+            {
+              "id": "9788",
+              "title": "3.01 - Cadastro de Relógios Ponto (REP)",
+              "status": "2",
+              "deadline": "2026-07-05T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9790",
+              "title": "3.02 - Cadastro de Turnos, Tabelas de Horário Padrão e Escalas",
+              "status": "3",
+              "deadline": "2026-07-12T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9792",
+              "title": "3.03 - Atribuição de Turnos aos Funcionários",
+              "status": "2",
+              "deadline": "2026-07-15T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9794",
+              "title": "3.04 - Configuração das Regras de Apontamento",
+              "status": "2",
+              "deadline": "2026-07-20T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9796",
+              "title": "3.05 - Configuração do Banco de Horas e Horas Extras",
+              "status": "2",
+              "deadline": "2026-07-24T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9798",
+              "title": "3.06 - Cadastro de Motivos de Abono e Justificativas",
+              "status": "2",
+              "deadline": "2026-07-27T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9800",
+              "title": "3.07 - Configuração dos Eventos de Ponto e Vínculo com a Folha",
+              "status": "2",
+              "deadline": "2026-07-31T18:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 4 — Medicina e Segurança no Trabalho (SIGAMDT)",
           "progress": 0.0,
-          "task_count": 9
+          "task_count": 9,
+          "tasks": [
+            {
+              "id": "9804",
+              "title": "4.01 - Estruturação de Ambientes de Trabalho, Setores e Locais",
+              "status": "2",
+              "deadline": "2026-08-07T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9806",
+              "title": "4.02 - Reconhecimento e Mapeamento de Riscos",
+              "status": "2",
+              "deadline": "2026-08-12T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9808",
+              "title": "4.03 - Controle e Gestão de EPIs",
+              "status": "2",
+              "deadline": "2026-08-18T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9810",
+              "title": "4.04 - Cadastro de Rede Credenciada",
+              "status": "2",
+              "deadline": "2026-08-20T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9812",
+              "title": "4.05 - Configuração do PCMSO",
+              "status": "2",
+              "deadline": "2026-08-24T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9814",
+              "title": "4.06 - Implantação da Gestão de Atestados Médicos",
+              "status": "2",
+              "deadline": "2026-08-27T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9816",
+              "title": "4.07 - Parametrização do Evento S-2210",
+              "status": "2",
+              "deadline": "2026-08-28T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9818",
+              "title": "4.08 - Parametrização do Evento S-2220",
+              "status": "2",
+              "deadline": "2026-08-29T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9820",
+              "title": "4.09 - Parametrização do Evento S-2240",
+              "status": "2",
+              "deadline": "2026-08-31T18:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 5 — Homologação e Paralelismo",
           "progress": 0.0,
-          "task_count": 4
+          "task_count": 4,
+          "tasks": [
+            {
+              "id": "9824",
+              "title": "5.01 - Homologação Cadastral",
+              "status": "2",
+              "deadline": "2026-09-07T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9826",
+              "title": "5.02 - Testes Integrados Fim a Fim",
+              "status": "2",
+              "deadline": "2026-09-20T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9828",
+              "title": "5.03 - 1ª Folha Paralela",
+              "status": "2",
+              "deadline": "2026-10-05T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9830",
+              "title": "5.04 - 2ª Folha Paralela",
+              "status": "2",
+              "deadline": "2026-10-15T18:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 6 — Capacitação e Treinamento",
           "progress": 0.0,
-          "task_count": 3
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9834",
+              "title": "6.01 - Treinamento da Equipe de DP",
+              "status": "2",
+              "deadline": "2026-10-22T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9836",
+              "title": "6.02 - Treinamento de RH, Gestores e Operação",
+              "status": "2",
+              "deadline": "2026-10-26T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9838",
+              "title": "6.03 - Treinamento da Equipe SESMT e Segurança",
+              "status": "2",
+              "deadline": "2026-10-31T18:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 7 — Go-Live e Operação Assistida",
           "progress": 0.0,
-          "task_count": 4
+          "task_count": 4,
+          "tasks": [
+            {
+              "id": "9842",
+              "title": "7.01 - Corte do Sistema Legado",
+              "status": "2",
+              "deadline": "2026-11-05T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9844",
+              "title": "7.02 - Carga de Saldos Finais",
+              "status": "2",
+              "deadline": "2026-11-10T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9846",
+              "title": "7.03 - Entrada Oficial em Produção (Go-Live)",
+              "status": "2",
+              "deadline": "2026-11-20T18:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9848",
+              "title": "7.04 - Operação Assistida",
+              "status": "2",
+              "deadline": "2026-11-30T18:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
         }
       ],
       "activity": {
-        "last_update": "2026-04-23",
+        "last_update": "2026-05-26",
+        "days_without_update": 1
+      },
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "2 tarefa(s) com atraso leve/moderado (4% do total)"
+        ]
+      },
+      "health_score": 73.5,
+      "status": "attention",
+      "description": "Projeto gerenciado via Bitrix24 — 52 tarefas em 7 fase(s)."
+    },
+    {
+      "project_id": "282",
+      "name": "VEXNET-SAC-UNIFICAÇÃO-001",
+      "sector": "SAC",
+      "start_date": "2026-04-06",
+      "end_date": "2026-08-31",
+      "progress": 0.5556,
+      "expected_progress": 0.5,
+      "gap": 0.0556,
+      "tasks": {
+        "total": 18,
+        "completed": 10,
+        "in_progress": 1,
+        "overdue": 0
+      },
+      "phases": [
+        {
+          "name": "ETAPA 01 - Planejamento",
+          "progress": 1.0,
+          "task_count": 5,
+          "tasks": [
+            {
+              "id": "9256",
+              "title": "1.1 - Levantar problema atual",
+              "status": "5",
+              "deadline": "2026-04-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9258",
+              "title": "1.2 - Definir objetivo da melhoria",
+              "status": "5",
+              "deadline": "2026-04-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9260",
+              "title": "1.3 - Identificar causas (análise)",
+              "status": "5",
+              "deadline": "2026-04-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9262",
+              "title": "1.4 - Definir solução",
+              "status": "5",
+              "deadline": "2026-04-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9266",
+              "title": "1.5.1 - Enviar TAP para assinatura",
+              "status": "5",
+              "deadline": "2026-04-13T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 02 - Execução",
+          "progress": 1.0,
+          "task_count": 4,
+          "tasks": [
+            {
+              "id": "9270",
+              "title": "2.1 - Definir equipe",
+              "status": "5",
+              "deadline": "2026-05-20T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9272",
+              "title": "2.2 - Planejar execução",
+              "status": "5",
+              "deadline": "2026-05-20T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9274",
+              "title": "2.3 - Definir prazos",
+              "status": "5",
+              "deadline": "2026-05-20T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9276",
+              "title": "2.4 - Alinhar com envolvidos",
+              "status": "5",
+              "deadline": "2026-05-20T00:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 03 - Entrega",
+          "progress": 0.3333,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9278",
+              "title": "3.1 - Implementar melhoria",
+              "status": "5",
+              "deadline": "2026-06-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9280",
+              "title": "3.2 - Acompanhar execução",
+              "status": "3",
+              "deadline": "2026-06-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9282",
+              "title": "3.3 - Ajustar problemas",
+              "status": "2",
+              "deadline": "2026-06-30T00:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 04 - Validação",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9286",
+              "title": "4.1 - Testar melhoria",
+              "status": "2",
+              "deadline": "2026-07-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9288",
+              "title": "4.2 - Validar resultados",
+              "status": "2",
+              "deadline": "2026-07-30T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9290",
+              "title": "4.3 - Coletar feedback",
+              "status": "2",
+              "deadline": "2026-07-30T00:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 05 - Encerramento",
+          "progress": 0.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9294",
+              "title": "5.1 - Documentar melhoria",
+              "status": "2",
+              "deadline": "2026-08-31T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9296",
+              "title": "5.2 - Formalizar entrega",
+              "status": "2",
+              "deadline": "2026-08-31T00:00:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9298",
+              "title": "5.3 - Encerrar projeto",
+              "status": "2",
+              "deadline": "2026-08-31T00:00:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-05",
+        "days_without_update": 22
+      },
+      "risk": {
+        "level": "medium",
+        "reasons": [
+          "Sem atualizações há 22 dias"
+        ]
+      },
+      "health_score": 74.0,
+      "status": "attention",
+      "description": "Projeto gerenciado via Bitrix24 — 24 tarefas em 5 fase(s)."
+    },
+    {
+      "project_id": "288",
+      "name": "VEXNET-NOC-REDUNDANCIA-001",
+      "sector": "NOC",
+      "start_date": "2026-04-07",
+      "end_date": "2026-11-02",
+      "progress": 0.3,
+      "expected_progress": 0.2,
+      "gap": 0.1,
+      "tasks": {
+        "total": 10,
+        "completed": 3,
+        "in_progress": 0,
+        "overdue": 0
+      },
+      "phases": [
+        {
+          "name": "1.1 - Fase 1 - Planejamento",
+          "progress": 1.0,
+          "task_count": 2,
+          "tasks": [
+            {
+              "id": "9500",
+              "title": "1.1.1 - Levantamento das rotas atuais",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9502",
+              "title": "1.1.2 - Definição das redundâncias por localidade",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "1.2 - Fase 2 - Aquisição de Materiais",
+          "progress": 0.0,
+          "task_count": 1,
+          "tasks": [
+            {
+              "id": "9506",
+              "title": "2.1.1 - Compra de equipamentos (Datacom, Gbics, TMD)",
+              "status": "6",
+              "deadline": "2026-06-01T07:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "1.3 - Fase 3 - Implantação",
+          "progress": 0.1429,
+          "task_count": 7,
+          "tasks": [
+            {
+              "id": "9510",
+              "title": "1.3.1 - Ativação da Red. Canindezinho - Campos - Assentamento Vitoria e Sacramento",
+              "status": "6",
+              "deadline": "2026-06-22T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9512",
+              "title": "1.3.2 - Ativação da Red. Major Simplício -> Betânia dos Cruz",
+              "status": "6",
+              "deadline": "2026-07-13T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9514",
+              "title": "1.3.3 - Ativação da Red. Felipes -> Cachoeira Grande",
+              "status": "6",
+              "deadline": "2026-08-03T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9516",
+              "title": "1.3.4 - Ativação da Red. Salitre -> Catunda",
+              "status": "6",
+              "deadline": "2026-08-24T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9518",
+              "title": "1.3.5 - Ativação da Red. Morcego > Fazenda Santa Quitéria",
+              "status": "6",
+              "deadline": "2026-09-14T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9520",
+              "title": "1.3.6 - Conclusão Red. Sobral -> Umirim e Sobral -> Santa Quitéria",
+              "status": "5",
+              "deadline": "2026-11-02T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9522",
+              "title": "1.3.7 - Buscar Redundância  para Novo Oriente",
+              "status": "6",
+              "deadline": "2026-11-02T07:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-20",
+        "days_without_update": 7
+      },
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "Projeto no prazo e sem alertas"
+        ]
+      },
+      "health_score": 82.5,
+      "status": "healthy",
+      "description": "Projeto gerenciado via Bitrix24 — 13 tarefas em 3 fase(s)."
+    },
+    {
+      "project_id": "304",
+      "name": "VEXNET-TI-G4FLEX-001",
+      "sector": "TI",
+      "start_date": "2026-04-23",
+      "end_date": "2026-08-07",
+      "progress": 0.3448,
+      "expected_progress": 0.3103,
+      "gap": 0.0345,
+      "tasks": {
+        "total": 58,
+        "completed": 20,
+        "in_progress": 14,
+        "overdue": 1
+      },
+      "phases": [
+        {
+          "name": "ETAPA 1 - Cobrança",
+          "progress": 1.0,
+          "task_count": 14,
+          "tasks": [
+            {
+              "id": "10406",
+              "title": "1.01 - Levantamento de requisitos técnicos",
+              "status": "5",
+              "deadline": "2026-04-19T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10408",
+              "title": "1.02  - Solicitar acesso ao Meta Business Manager",
+              "status": "5",
+              "deadline": "2026-04-20T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10410",
+              "title": "1.03 -  Solicitar número oficial para WhatsApp API",
+              "status": "5",
+              "deadline": "2026-04-21T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10412",
+              "title": "1.04 - Configurar ambiente inicial do G4Flex",
+              "status": "5",
+              "deadline": "2026-04-22T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10414",
+              "title": "1.05 - Mapear fluxo atual de cobrança",
+              "status": "5",
+              "deadline": "2026-05-02T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10416",
+              "title": "1.06 - Configurar fluxo de cobrança no G4Flex",
+              "status": "5",
+              "deadline": "2026-05-05T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10418",
+              "title": "1.07 - Validar dados de inadimplência via Voalle",
+              "status": "5",
+              "deadline": "2026-05-06T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10420",
+              "title": "1.08 - Criar mensagens automáticas de cobrança",
+              "status": "5",
+              "deadline": "2026-05-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10422",
+              "title": "1.09 - Cadastrar templates e aprovações necessárias",
+              "status": "5",
+              "deadline": "2026-05-09T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10424",
+              "title": "1.10 - Configurar fila exclusiva da Cobrança",
+              "status": "5",
+              "deadline": "2026-05-10T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10426",
+              "title": "1.11 - Testar fluxo completo de cobrança",
+              "status": "5",
+              "deadline": "2026-05-11T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10428",
+              "title": "1.12 - Treinar equipe de Cobrança",
+              "status": "5",
+              "deadline": "2026-05-13T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10430",
+              "title": "1.13 - Realizar operação assistida da Cobrança",
+              "status": "5",
+              "deadline": "2026-05-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10624",
+              "title": "1.14 - Planejamento de Telefonia",
+              "status": "5",
+              "deadline": "2026-05-06T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 2 - Comercial",
+          "progress": 0.3846,
+          "task_count": 13,
+          "tasks": [
+            {
+              "id": "10434",
+              "title": "2.01 - Mapear processo atual de vendas",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10436",
+              "title": "2.02 - Configurar CRM comercial",
+              "status": "5",
+              "deadline": "2026-05-24T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10438",
+              "title": "2.03 - Definir pipeline de vendas",
+              "status": "5",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10440",
+              "title": "2.04 - Mapeamento dos canais de Entrada do Comercial e Fluxograma do Chatbot",
+              "status": "2",
+              "deadline": "2026-06-26T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10442",
+              "title": "2.05 - Configurar canais de entrada do Comercial",
+              "status": "2",
+              "deadline": "2026-06-05T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10444",
+              "title": "2.06 - Configurar distribuição de leads",
+              "status": "5",
+              "deadline": "2026-06-10T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10446",
+              "title": "2.13 - Criar automações comerciais",
+              "status": "3",
+              "deadline": "2026-06-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10448",
+              "title": "2.11 - Testar jornada do lead até oportunidade",
+              "status": "2",
+              "deadline": "2026-06-18T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10450",
+              "title": "2.12 - Treinar equipe Comercial",
+              "status": "2",
+              "deadline": "2026-06-22T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10452",
+              "title": "2.10 - Realizar operação assistida do Comercial",
+              "status": "2",
+              "deadline": "2026-06-26T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10628",
+              "title": "2.07 - Implantação de Telefonia",
+              "status": "3",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10630",
+              "title": "2.08 - Configuração de Filas de Atendimento",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10632",
+              "title": "2.09 - Habilitação e Testes de Chamadas",
+              "status": "2",
+              "deadline": "2026-05-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 3 - SAC",
+          "progress": 0.0,
+          "task_count": 9,
+          "tasks": [
+            {
+              "id": "10456",
+              "title": "3.01 - Mapear fluxo atual de atendimento do SAC",
+              "status": "3",
+              "deadline": "2026-07-04T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10458",
+              "title": "3.02 - Definir tipos e categorias de atendimento",
+              "status": "2",
+              "deadline": "2026-07-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10460",
+              "title": "3.03 - Configurar filas do SAC",
+              "status": "3",
+              "deadline": "2026-07-10T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10462",
+              "title": "3.04 - Configurar registro de protocolos",
+              "status": "2",
+              "deadline": "2026-07-13T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10464",
+              "title": "3.05 - Configurar SLA e regras de atendimento",
+              "status": "2",
+              "deadline": "2026-07-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10466",
+              "title": "3.06 - Criar scripts e respostas padrão do SAC",
+              "status": "2",
+              "deadline": "2026-07-19T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10468",
+              "title": "3.07 - Testar fluxo completo do SAC",
+              "status": "2",
+              "deadline": "2026-07-22T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10470",
+              "title": "3.08 - Treinar equipe do SAC",
+              "status": "2",
+              "deadline": "2026-07-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10472",
+              "title": "3.09 - Realizar operação assistida do SAC",
+              "status": "2",
+              "deadline": "2026-07-28T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 4 - Inteligência Artificial (IA)",
+          "progress": 0.0,
+          "task_count": 9,
+          "tasks": [
+            {
+              "id": "10476",
+              "title": "4.01 - Definir fluxos elegíveis para automação",
+              "status": "3",
+              "deadline": "2026-07-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10478",
+              "title": "4.02 - Desenhar árvore de atendimento da IA",
+              "status": "2",
+              "deadline": "2026-07-18T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10480",
+              "title": "4.03 - Configurar IA conversacional na plataforma",
+              "status": "2",
+              "deadline": "2026-07-20T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10482",
+              "title": "4.04 - Integrar IA ao WhatsApp e canais aplicáveis",
+              "status": "3",
+              "deadline": "2026-07-21T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10484",
+              "title": "4.05 - Elaborar respostas e intenções iniciais",
+              "status": "2",
+              "deadline": "2026-07-23T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10486",
+              "title": "4.06 - Definir fallback e transbordo para humano",
+              "status": "2",
+              "deadline": "2026-07-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10488",
+              "title": "4.07 - Executar testes de cenários reais",
+              "status": "3",
+              "deadline": "2026-07-26T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10490",
+              "title": "4.08 - Ajustar respostas e comportamento da IA",
+              "status": "3",
+              "deadline": "2026-07-28T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10492",
+              "title": "4.09 - Validar experiência do cliente com a IA",
+              "status": "2",
+              "deadline": "2026-07-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 5 - Treinamento e Adoção",
+          "progress": 0.1429,
+          "task_count": 7,
+          "tasks": [
+            {
+              "id": "10496",
+              "title": "5.01 - Criar plano de treinamento por área",
+              "status": "4",
+              "deadline": "2026-05-16T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10498",
+              "title": "5.02 - Produzir materiais de apoio",
+              "status": "3",
+              "deadline": "2026-06-27T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10500",
+              "title": "5.03 - Realizar treinamento da Cobrança",
+              "status": "5",
+              "deadline": "2026-06-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10502",
+              "title": "5.04 - Realizar treinamento do Comercial",
+              "status": "2",
+              "deadline": "2026-06-18T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10504",
+              "title": "5.05 - Realizar treinamento do SAC",
+              "status": "2",
+              "deadline": "2026-06-28T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10506",
+              "title": "5.06 - Acompanhar primeiros usos por área",
+              "status": "3",
+              "deadline": "2026-07-09T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10508",
+              "title": "5.07 - Coletar feedback e promover ajustes",
+              "status": "3",
+              "deadline": "2026-07-20T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 6 - Go Live, Monitoramento e Encerramento",
+          "progress": 0.0,
+          "task_count": 6,
+          "tasks": [
+            {
+              "id": "10512",
+              "title": "6.01 - Definir indicadores operacionais do projeto",
+              "status": "3",
+              "deadline": "2026-07-27T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10514",
+              "title": "6.02 - Configurar acompanhamento e dashboards",
+              "status": "3",
+              "deadline": "2026-07-29T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10516",
+              "title": "6.03 - Executar plano de Go Live",
+              "status": "2",
+              "deadline": "2026-07-31T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10518",
+              "title": "6.04 - Monitorar operação inicial",
+              "status": "2",
+              "deadline": "2026-08-02T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10520",
+              "title": "6.05 - Tratar ajustes e estabilização pós-implantação",
+              "status": "2",
+              "deadline": "2026-08-03T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10522",
+              "title": "6.06 - Formalizar encerramento do projeto",
+              "status": "2",
+              "deadline": "2026-08-05T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-26",
+        "days_without_update": 1
+      },
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "1 tarefa(s) em atraso (1% do total) — 1 com atraso crítico (> 7 dias)"
+        ]
+      },
+      "health_score": 83.4,
+      "status": "healthy",
+      "description": "Projeto gerenciado via Bitrix24 — 64 tarefas em 6 fase(s)."
+    },
+    {
+      "project_id": "286",
+      "name": "VEXNET-NOC-AUTOMACAO-001",
+      "sector": "NOC",
+      "start_date": "2026-04-07",
+      "end_date": "2026-10-31",
+      "progress": 0.4,
+      "expected_progress": 0.3,
+      "gap": 0.1,
+      "tasks": {
+        "total": 10,
+        "completed": 4,
+        "in_progress": 3,
+        "overdue": 0
+      },
+      "phases": [
+        {
+          "name": "1.1 - Fase 1",
+          "progress": 1.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9474",
+              "title": "1.1.1 - Auditoria do ambiente atual",
+              "status": "5",
+              "deadline": "2026-04-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9476",
+              "title": "1.1.2 - Implantação do NetBox",
+              "status": "5",
+              "deadline": "2026-05-04T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9478",
+              "title": "1.1.3 - Modelagem inicial (sites, devices, IPs)",
+              "status": "5",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "1.2 - Fase 2",
+          "progress": 0.1667,
+          "task_count": 6,
+          "tasks": [
+            {
+              "id": "9484",
+              "title": "1.2.2 - Criação do OpenSearch (logs)",
+              "status": "5",
+              "deadline": "2026-06-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9486",
+              "title": "1.2.1 -Integração Voalle (Radius) -> Concentradores -> Avisos",
+              "status": "3",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9488",
+              "title": "1.2.4 - Migração completa PHPIPAM - NETBOX",
+              "status": "3",
+              "deadline": "2026-08-31T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10812",
+              "title": "1.2.5 - Sistema Unificado e Analista de Backups de Ativo de Rede com IA",
+              "status": "2",
+              "deadline": "2026-07-31T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10814",
+              "title": "1.2.3 - Alimentação do Sistema OpenSearch com os Ativos de Rede e Implementação da I.A",
+              "status": "3",
+              "deadline": "2026-08-31T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "10816",
+              "title": "1.2.6 - Automações e Integrações dos Ativos de Rede e Netbox",
+              "status": "2",
+              "deadline": "2026-09-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "1.3 - Fase 3",
+          "progress": 0.0,
+          "task_count": 1,
+          "tasks": [
+            {
+              "id": "9496",
+              "title": "1.3.2 - Ajustes finos e otimização",
+              "status": "2",
+              "deadline": "2026-10-31T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        }
+      ],
+      "activity": {
+        "last_update": "2026-05-21",
         "days_without_update": 6
       },
       "risk": {
@@ -263,288 +2847,9 @@
           "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 76.1,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 52 tarefas em 7 fase(s)."
-    },
-    {
-      "project_id": "304",
-      "name": "VEXNET-TI-G4FLEX-001",
-      "sector": "TI",
-      "start_date": "2026-04-23",
-      "end_date": "2026-08-07",
-      "progress": 0.1724,
-      "expected_progress": 0.069,
-      "gap": 0.1034,
-      "tasks": {
-        "total": 58,
-        "completed": 10,
-        "in_progress": 3,
-        "overdue": 0
-      },
-      "phases": [
-        {
-          "name": "ETAPA 1 - Cobrança",
-          "progress": 0.7143,
-          "task_count": 14
-        },
-        {
-          "name": "ETAPA 2 - Comercial",
-          "progress": 0.0,
-          "task_count": 13
-        },
-        {
-          "name": "ETAPA 3 - SAC",
-          "progress": 0.0,
-          "task_count": 9
-        },
-        {
-          "name": "ETAPA 4 - Inteligência Artificial (IA)",
-          "progress": 0.0,
-          "task_count": 9
-        },
-        {
-          "name": "ETAPA 5 - Treinamento e Adoção",
-          "progress": 0.0,
-          "task_count": 7
-        },
-        {
-          "name": "ETAPA 6 - Go Live, Monitoramento e Encerramento",
-          "progress": 0.0,
-          "task_count": 6
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-29",
-        "days_without_update": 0
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "Projeto no prazo e sem alertas"
-        ]
-      },
-      "health_score": 79.3,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 65 tarefas em 6 fase(s)."
-    },
-    {
-      "project_id": "286",
-      "name": "VEXNET-NOC-AUTOMACAO-001",
-      "sector": "NOC",
-      "start_date": "2026-04-07",
-      "end_date": "2026-10-31",
-      "progress": 0.2,
-      "expected_progress": 0.1,
-      "gap": 0.1,
-      "tasks": {
-        "total": 10,
-        "completed": 2,
-        "in_progress": 2,
-        "overdue": 0
-      },
-      "phases": [
-        {
-          "name": "1.1 - Fase 1",
-          "progress": 0.5,
-          "task_count": 4
-        },
-        {
-          "name": "1.2 - Fase 2",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "1.3 - Fase 3",
-          "progress": 0.0,
-          "task_count": 3
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-29",
-        "days_without_update": 0
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "Projeto no prazo e sem alertas"
-        ]
-      },
-      "health_score": 80.0,
+      "health_score": 85.0,
       "status": "healthy",
       "description": "Projeto gerenciado via Bitrix24 — 13 tarefas em 3 fase(s)."
-    },
-    {
-      "project_id": "284",
-      "name": "VEXNET-RH-IMPLAT.CLI&ENG-001",
-      "sector": "RH",
-      "start_date": "2026-04-06",
-      "end_date": "2026-06-26",
-      "progress": 0.25,
-      "expected_progress": 0.25,
-      "gap": 0.0,
-      "tasks": {
-        "total": 8,
-        "completed": 2,
-        "in_progress": 0,
-        "overdue": 0
-      },
-      "phases": [
-        {
-          "name": "ETAPA 01 - Workshop de Elaboração do Plano de Ação do Clima Organizacional (Institucional e Líderes)",
-          "progress": 1.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 02 - Elaboração do Cronograma Anual de Endomarketing 2026",
-          "progress": 1.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 03 - Elaboração do Plano de Ação Corporativo de Cerimônias de Reconhecimento",
-          "progress": 0.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 04 - Elaboração do Plano de Comunicação e Disseminação de Cultura",
-          "progress": 0.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 05 - Acompanhamento das Ações da Liderança",
-          "progress": 0.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 06 - Estruturação da Metodologia de Pesquisa Pulsada",
-          "progress": 0.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 08 - Workshop de Elaboração do Plano de Ação do Clima Organizacional com base no Termômetro (Institucional e Líderes)",
-          "progress": 0.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 07 - Aplicação da Pesquisa Pulsada",
-          "progress": 0.0,
-          "task_count": 0
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-29",
-        "days_without_update": 0
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "Projeto no prazo e sem alertas"
-        ]
-      },
-      "health_score": 81.2,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 8 tarefas em 8 fase(s)."
-    },
-    {
-      "project_id": "280",
-      "name": "VEXNET-COM-REST.COM-001",
-      "sector": "Comercial",
-      "start_date": "2026-04-02",
-      "end_date": "2026-07-31",
-      "progress": 0.2759,
-      "expected_progress": 0.2874,
-      "gap": -0.0115,
-      "tasks": {
-        "total": 87,
-        "completed": 24,
-        "in_progress": 4,
-        "overdue": 1
-      },
-      "phases": [
-        {
-          "name": "Diagnóstico Comercial",
-          "progress": 0.1667,
-          "task_count": 18
-        },
-        {
-          "name": "Diagnóstico Retenção",
-          "progress": 0.1667,
-          "task_count": 6
-        },
-        {
-          "name": "Diagnóstico CS",
-          "progress": 0.1667,
-          "task_count": 6
-        },
-        {
-          "name": "Estruturação Comercial",
-          "progress": 0.0,
-          "task_count": 6
-        },
-        {
-          "name": "Estruturação Retenção",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Estruturação CS",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Implementação Comercial",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Implementação Retenção",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Implementação CS",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Otimização Comercial",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Otimização Retenção",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "Otimização CS",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "FASE PLANEJAMENTO",
-          "progress": 0.7308,
-          "task_count": 26
-        },
-        {
-          "name": "1.06 Estruturar nossa rotina e fortalecer o ritmo das entregas diárias",
-          "progress": 0.0,
-          "task_count": 0
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-29",
-        "days_without_update": 0
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "1 tarefa(s) com atraso leve/moderado (1% do total)"
-        ]
-      },
-      "health_score": 81.5,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 102 tarefas em 14 fase(s)."
     },
     {
       "project_id": "278",
@@ -552,49 +2857,299 @@
       "sector": "CX",
       "start_date": "2026-04-01",
       "end_date": "2026-09-28",
-      "progress": 0.2647,
-      "expected_progress": 0.2059,
-      "gap": 0.0588,
+      "progress": 0.4706,
+      "expected_progress": 0.4412,
+      "gap": 0.0294,
       "tasks": {
         "total": 34,
-        "completed": 9,
-        "in_progress": 0,
+        "completed": 16,
+        "in_progress": 4,
         "overdue": 0
       },
       "phases": [
         {
           "name": "ETAPA 1 - Diagnóstico e Direcionamento",
           "progress": 1.0,
-          "task_count": 9
+          "task_count": 9,
+          "tasks": [
+            {
+              "id": "9230",
+              "title": "1.1.1 Levantar cenário atual - SAC",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9232",
+              "title": "1.1.2 Levantar cenário atual - Cobrança",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9234",
+              "title": "1.1.3 Levantar cenário atual - Comercial",
+              "status": "5",
+              "deadline": "2026-04-08T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9236",
+              "title": "1.1.4 Levantar cenário atual - CX",
+              "status": "5",
+              "deadline": "2026-04-09T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9238",
+              "title": "1.1.5 Consolidar diagnóstico dos canais",
+              "status": "5",
+              "deadline": "2026-04-13T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9604",
+              "title": "1.2 Mapear jornada do cliente",
+              "status": "5",
+              "deadline": "2026-04-22T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9606",
+              "title": "1.3 Identificar problemas",
+              "status": "5",
+              "deadline": "2026-04-27T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9608",
+              "title": "1.4 Definir escopo e prioridades do projeto",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9610",
+              "title": "1.5 Validar diagnóstico e direcionamento",
+              "status": "5",
+              "deadline": "2026-05-04T07:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 2 - Estruturação do Atendimento Remoto",
-          "progress": 0.0,
-          "task_count": 8
+          "progress": 0.875,
+          "task_count": 8,
+          "tasks": [
+            {
+              "id": "9616",
+              "title": "2.1 Modelo omnichannel",
+              "status": "5",
+              "deadline": "2026-05-11T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9620",
+              "title": "2.2 Estruturar atendimento SAC",
+              "status": "5",
+              "deadline": "2026-05-25T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9622",
+              "title": "2.3 Estruturar atendimento Cobrança",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9624",
+              "title": "2.4 Estruturar atendimento Televendas",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9626",
+              "title": "2.5 Estruturar atendimento Retenção",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9628",
+              "title": "2.6 Estruturar atendimento Experiência do Cliente",
+              "status": "5",
+              "deadline": "2026-05-25T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9630",
+              "title": "2.7 Definir padrões de comunicação",
+              "status": "5",
+              "deadline": "2026-05-28T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9632",
+              "title": "2.8 Validação geral modelo de atendimento remoto",
+              "status": "3",
+              "deadline": "2026-06-01T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 3 - Estruturação do Atendimento Presencial",
           "progress": 0.0,
-          "task_count": 4
+          "task_count": 4,
+          "tasks": [
+            {
+              "id": "9636",
+              "title": "3.1 Definir padrão de atendimento em loja",
+              "status": "2",
+              "deadline": "2026-06-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9638",
+              "title": "3.2 Definir fluxo de atendimento presencial",
+              "status": "2",
+              "deadline": "2026-06-29T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9642",
+              "title": "3.3 Definir experiência do cliente em loja",
+              "status": "2",
+              "deadline": "2026-07-02T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9644",
+              "title": "3.4 Validar modelo de atendimento presencial",
+              "status": "2",
+              "deadline": "2026-07-06T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 4 - Estruturação do Atendimento Técnico",
           "progress": 0.0,
-          "task_count": 4
+          "task_count": 4,
+          "tasks": [
+            {
+              "id": "9648",
+              "title": "4.1 Definir fluxo de atendimento técnico em campo",
+              "status": "3",
+              "deadline": "2026-06-17T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9652",
+              "title": "4.2 Definir protocolos de atendimento técnico",
+              "status": "3",
+              "deadline": "2026-06-24T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9654",
+              "title": "4.3 Criar checklist técnico de atendimento",
+              "status": "3",
+              "deadline": "2026-07-01T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9656",
+              "title": "4.4 Validar modelo de atendimento técnico",
+              "status": "2",
+              "deadline": "2026-07-06T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 5 - Estrutura de Suporte (Dados, Conhecimento e Sistemas)",
           "progress": 0.0,
-          "task_count": 4
+          "task_count": 4,
+          "tasks": [
+            {
+              "id": "9664",
+              "title": "5.1 Definir indicadores de atendimento",
+              "status": "2",
+              "deadline": "2026-07-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9666",
+              "title": "5.2 Estruturar dashboards e relatórios",
+              "status": "2",
+              "deadline": "2026-07-23T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9668",
+              "title": "5.3 Criar base de conhecimento de atendimento",
+              "status": "2",
+              "deadline": "2026-07-29T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9672",
+              "title": "5.4 Definir ajustes e integrações em sistemas",
+              "status": "2",
+              "deadline": "2026-08-03T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
         },
         {
           "name": "ETAPA 6 - Treinamento e Implantação",
           "progress": 0.0,
-          "task_count": 5
+          "task_count": 5,
+          "tasks": [
+            {
+              "id": "9674",
+              "title": "6.1 Planejar treinamentos por área",
+              "status": "2",
+              "deadline": "2026-08-10T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9678",
+              "title": "6.2 Executar treinamentos",
+              "status": "2",
+              "deadline": "2026-08-31T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9680",
+              "title": "6.3 Realizar piloto controlado",
+              "status": "2",
+              "deadline": "2026-09-02T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9682",
+              "title": "6.4 Ajustar processos com base no piloto",
+              "status": "2",
+              "deadline": "2026-09-14T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9684",
+              "title": "6.5 Implantar modelo completo",
+              "status": "2",
+              "deadline": "2026-09-28T07:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
         }
       ],
       "activity": {
-        "last_update": "2026-04-29",
+        "last_update": "2026-05-27",
         "days_without_update": 0
       },
       "risk": {
@@ -603,123 +3158,31 @@
           "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 81.6,
+      "health_score": 86.8,
       "status": "healthy",
       "description": "Projeto gerenciado via Bitrix24 — 41 tarefas em 6 fase(s)."
-    },
-    {
-      "project_id": "262",
-      "name": "VEXNET-PRO-GEST.PROC-001",
-      "sector": "Processos",
-      "start_date": "2025-10-15",
-      "end_date": "2026-09-21",
-      "progress": 0.3125,
-      "expected_progress": 0.3125,
-      "gap": 0.0,
-      "tasks": {
-        "total": 32,
-        "completed": 10,
-        "in_progress": 2,
-        "overdue": 0
-      },
-      "phases": [
-        {
-          "name": "ETAPA 01 – Planejamento e Organização",
-          "progress": 1.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 02 – Execução por Processo",
-          "progress": 0.3103,
-          "task_count": 29
-        },
-        {
-          "name": "ETAPA 03 – Controle e Monitoramento",
-          "progress": 0.0,
-          "task_count": 0
-        },
-        {
-          "name": "ETAPA 04 – Fechamento",
-          "progress": 0.0,
-          "task_count": 0
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-29",
-        "days_without_update": 0
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "Projeto no prazo e sem alertas"
-        ]
-      },
-      "health_score": 82.8,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 35 tarefas em 4 fase(s)."
-    },
-    {
-      "project_id": "282",
-      "name": "VEXNET-SAC-UNIFICAÇÃO-001",
-      "sector": "SAC",
-      "start_date": "2026-04-06",
-      "end_date": "2026-08-31",
-      "progress": 0.5,
-      "expected_progress": 0.0556,
-      "gap": 0.4444,
-      "tasks": {
-        "total": 18,
-        "completed": 9,
-        "in_progress": 1,
-        "overdue": 0
-      },
-      "phases": [
-        {
-          "name": "ETAPA 01 - Planejamento",
-          "progress": 1.0,
-          "task_count": 5
-        },
-        {
-          "name": "ETAPA 02 - Execução",
-          "progress": 1.0,
-          "task_count": 4
-        },
-        {
-          "name": "ETAPA 03 - Entrega",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "ETAPA 04 - Validação",
-          "progress": 0.0,
-          "task_count": 3
-        },
-        {
-          "name": "ETAPA 05 - Encerramento",
-          "progress": 0.0,
-          "task_count": 3
-        }
-      ],
-      "activity": {
-        "last_update": "2026-04-29",
-        "days_without_update": 0
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "Projeto no prazo e sem alertas"
-        ]
-      },
-      "health_score": 87.5,
-      "status": "healthy",
-      "description": "Projeto gerenciado via Bitrix24 — 24 tarefas em 5 fase(s)."
     }
   ],
   "alerts": {
     "critical_projects": [
       {
+        "project_id": "302",
+        "name": "VEXNET-RH-IMPLANT.CAR&DES-001",
+        "health_score": 54.0
+      },
+      {
         "project_id": "290",
         "name": "VEXNET-FIN-PLANEJ.TRIB-001",
+        "health_score": 54.0
+      },
+      {
+        "project_id": "280",
+        "name": "VEXNET-COM-REST.COM-001",
+        "health_score": 54.0
+      },
+      {
+        "project_id": "262",
+        "name": "VEXNET-PRO-GEST.PROC-001",
         "health_score": 54.0
       }
     ],
@@ -727,18 +3190,48 @@
       {
         "project_id": "290",
         "name": "VEXNET-FIN-PLANEJ.TRIB-001",
-        "overdue_tasks": 4
+        "overdue_tasks": 3
       },
       {
         "project_id": "280",
         "name": "VEXNET-COM-REST.COM-001",
+        "overdue_tasks": 22
+      },
+      {
+        "project_id": "262",
+        "name": "VEXNET-PRO-GEST.PROC-001",
+        "overdue_tasks": 6
+      },
+      {
+        "project_id": "284",
+        "name": "VEXNET-RH-IMPLAT.CLI&ENG-001",
+        "overdue_tasks": 1
+      },
+      {
+        "project_id": "292",
+        "name": "VEXNET-TI-PROTHEUS(RH)-001",
+        "overdue_tasks": 2
+      },
+      {
+        "project_id": "304",
+        "name": "VEXNET-TI-G4FLEX-001",
         "overdue_tasks": 1
       }
     ],
     "inactive_projects": [
       {
-        "project_id": "288",
-        "name": "VEXNET-NOC-REDUNDANCIA-001",
+        "project_id": "302",
+        "name": "VEXNET-RH-IMPLANT.CAR&DES-001",
+        "days_without_update": 34
+      },
+      {
+        "project_id": "284",
+        "name": "VEXNET-RH-IMPLAT.CLI&ENG-001",
+        "days_without_update": 19
+      },
+      {
+        "project_id": "282",
+        "name": "VEXNET-SAC-UNIFICAÇÃO-001",
         "days_without_update": 22
       }
     ],

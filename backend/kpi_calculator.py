@@ -87,12 +87,18 @@ def calculate_gap(progress: float, expected_progress: Optional[float]) -> Option
 
 
 def calculate_task_summary(tasks: list) -> dict:
-    """Retorna contagem de tarefas por estado."""
+    """Retorna contagem de tarefas idêntica ao que aparece no Bitrix24 (com sobreposição)."""
+    
+    # Contagem pura e direta por propriedade, sem subtrações cruzadas
+    completed = sum(1 for t in tasks if is_completed(t))
+    in_progress = sum(1 for t in tasks if is_in_progress(t))
+    overdue = sum(1 for t in tasks if is_overdue(t))
+    
     return {
         "total":       len(tasks),
-        "completed":   sum(1 for t in tasks if is_completed(t)),
-        "in_progress": sum(1 for t in tasks if is_in_progress(t)),
-        "overdue":     sum(1 for t in tasks if is_overdue(t)),
+        "completed":   completed,
+        "in_progress": in_progress,  # Vai cravar os seus 15 em andamento!
+        "overdue":     overdue,      # Vai cravar os seus 6 atrasados
     }
 
 
@@ -107,14 +113,27 @@ def calculate_phases(phases: list, all_tasks: list) -> list:
         if leaf_tasks:
             progress = calculate_progress(leaf_tasks)
             task_count = len(leaf_tasks)
+            
+            # NOVO: Mapeando os detalhes das tarefas para o frontend
+            detailed_tasks = []
+            for t in leaf_tasks:
+                detailed_tasks.append({
+                    "id": t.get("ID"),
+                    "title": t.get("TITLE"),
+                    "status": t.get("STATUS"), # "5" = Concluída, etc.
+                    "deadline": t.get("DEADLINE"),
+                    "is_overdue": is_overdue(t) # Reaproveitamos a sua função já existente!
+                })
         else:
             progress = 1.0 if is_completed(phase) else 0.0
             task_count = 0
+            detailed_tasks = []
 
         result.append({
             "name":       phase["TITLE"],
             "progress":   round(progress, 4),
             "task_count": task_count,
+            "tasks":      detailed_tasks, # <--- A mágica acontece aqui!
         })
 
     return result
