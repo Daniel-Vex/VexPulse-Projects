@@ -33,6 +33,7 @@ from kpi_calculator import (
     calculate_health_score,
     calculate_risk,
     determine_status,
+    is_project_paused, # <--- IMPORTAÇÃO NOVA
 )
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
@@ -51,7 +52,6 @@ def build_project_data(project: dict, tasks: list) -> dict:
 
     # Tarefas de execução (filhas) são a unidade de progresso real.
     # Fases são containers — contá-las duplicaria o trabalho.
-    # execution_tasks = child_tasks if child_tasks else tasks
     execution_tasks = get_leaf_tasks(tasks)
     if not execution_tasks:
         execution_tasks = tasks
@@ -63,7 +63,6 @@ def build_project_data(project: dict, tasks: list) -> dict:
     expected = calculate_expected_progress(execution_tasks)
     gap      = calculate_gap(progress, expected)
 
-    # task_summary usa execution_tasks para não inflar overdue com prazos de fases
     task_summary = calculate_task_summary(execution_tasks)
     phases_data  = calculate_phases(phases_raw, tasks)
     activity     = calculate_activity(last_update)
@@ -75,6 +74,16 @@ def build_project_data(project: dict, tasks: list) -> dict:
         phases_data         = phases_data,
         days_without_update = activity["days_without_update"],
     )
+
+    # NOVO: Verifica se o projeto deve ser considerado Pausado
+    paused_flag = is_project_paused(execution_tasks)
+        
+    if paused_flag:
+        expected = 0.0  # Não esperamos mais nada dele agora
+        gap = 0.0       # Zera o atraso
+        health = 0.0    # Zera a pontuação (a badge cinza no React vai esconder este zero)
+        # Nota: Mantemos o `progress` real intacto para saber onde parou!
+    
     risk = calculate_risk(
         gap                 = gap,
         overdue_count       = task_summary["overdue"],
@@ -101,7 +110,8 @@ def build_project_data(project: dict, tasks: list) -> dict:
         "risk":              risk,
 
         "health_score":      health,
-        "status":            determine_status(health),
+        # NOVO: Passamos a flag para definir se o status vira "paused" ou segue o health score
+        "status":            determine_status(health, is_paused=paused_flag),
 
         "description": (
             f"Projeto gerenciado via Bitrix24 — "
@@ -122,20 +132,18 @@ def build_summary(projects_data: list) -> dict:
     healthy   = sum(1 for p in projects_data if p["status"] == "healthy")
     attention = sum(1 for p in projects_data if p["status"] == "attention")
     critical  = sum(1 for p in projects_data if p["status"] == "critical")
+    paused    = sum(1 for p in projects_data if p["status"] == "paused") # <--- NOVA CONTAGEM
 
     avg_progress = round(sum(p["progress"] for p in projects_data) / total, 2)
 
-    # Alinhado com o threshold de risco "moderado" em kpi_calculator (-0.15)
-    projects_with_delay = sum(
-        1 for p in projects_data
-        if p["gap"] is not None and p["gap"] < -0.15
-    )
+    projects_with_delay = sum(1 for p in projects_data if p["tasks"]["overdue"] > 0)
 
     return {
         "total_projects":      total,
         "healthy":             healthy,
         "attention":           attention,
         "critical":            critical,
+        "paused":              paused, # <--- ADICIONADO AO RETORNO
         "average_progress":    avg_progress,
         "projects_with_delay": projects_with_delay,
     }
@@ -144,39 +152,25 @@ def build_summary(projects_data: list) -> dict:
 def build_alerts(projects_data: list) -> dict:
     return {
         "critical_projects": [
-            {
-                "project_id":   p["project_id"],
-                "name":         p["name"],
-                "health_score": p["health_score"],
-            }
+            {"project_id": p["project_id"], "name": p["name"], "health_score": p["health_score"]}
             for p in projects_data if p["status"] == "critical"
         ],
         "overdue_projects": [
-            {
-                "project_id":   p["project_id"],
-                "name":         p["name"],
-                "overdue_tasks": p["tasks"]["overdue"],
-            }
+            {"project_id": p["project_id"], "name": p["name"], "overdue_tasks": p["tasks"]["overdue"]}
             for p in projects_data if p["tasks"]["overdue"] > 0
         ],
         "inactive_projects": [
-            {
-                "project_id":          p["project_id"],
-                "name":                p["name"],
-                "days_without_update": p["activity"]["days_without_update"],
-            }
-            for p in projects_data
-            if p["activity"]["days_without_update"] > 14
+            {"project_id": p["project_id"], "name": p["name"], "days_without_update": p["activity"]["days_without_update"]}
+            for p in projects_data if p["activity"]["days_without_update"] > 14
         ],
-        # Projetos cujo end_date já passou — prazo contratual estourado
         "overdue_deadline_projects": [
-            {
-                "project_id": p["project_id"],
-                "name":       p["name"],
-                "end_date":   p["end_date"],
-            }
-            for p in projects_data
-            if p["end_date"] and p["end_date"] < TODAY_STR
+            {"project_id": p["project_id"], "name": p["name"], "end_date": p["end_date"]}
+            for p in projects_data if p["end_date"] and p["end_date"] < TODAY_STR
+        ],
+        # <--- NOVO ALERTA PARA A LISTA DO DASHBOARD
+        "paused_projects": [
+            {"project_id": p["project_id"], "name": p["name"]}
+            for p in projects_data if p["status"] == "paused"
         ],
     }
 
@@ -216,7 +210,6 @@ if __name__ == "__main__":
     output_path.write_text(output, encoding="utf-8")
     logger.info("dashboard_output.json salvo em %s", output_path)
 
-    # folder_id vem do .env — nunca hardcoded no código
     folder_id = os.getenv("BITRIX_DRIVE_FOLDER_ID")
     if folder_id:
         try:
