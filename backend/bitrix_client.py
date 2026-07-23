@@ -30,42 +30,141 @@ if not BITRIX_WEBHOOK_BASE_URL:
 # ---------------------------------------------------------------------------
 
 def get_projects():
-    response = requests.get(
-        f"{BITRIX_WEBHOOK_BASE_URL}/sonet_group.get.json",
-        params={
-            "FILTER[ACTIVE]": "Y",
-            "FILTER[CLOSED]": "N",
-        },
-        timeout=15,
-    )
-    response.raise_for_status()
-    projects = response.json().get("result", [])
-    return normalize_projects(projects)
+    projects = []
+    start = 0
+
+    while True:
+        payload = {
+            "filter": {
+                "ACTIVE": "Y",
+                "CLOSED": "N",
+                "!KEYWORDS": "",
+                "%NAME": "VEXNET",
+                "TYPE": ["scrum", "project"],
+            },
+            "select": [
+                "ID",
+                "NAME",
+                "TYPE",
+                "DESCRIPTION",
+                "KEYWORDS",
+                "DATE_CREATE",
+                "DATE_UPDATE",
+                "DATE_ACTIVITY",
+                "OWNER_ID",
+                "PROJECT_DATE_START",
+                "PROJECT_DATE_FINISH",
+                "SCRUM_OWNER_ID",
+                "SCRUM_MASTER_ID",
+                "SCRUM_SPRINT_DURATION",
+                "SCRUM_TASK_RESPONSIBLE",
+            ],
+            "order": {"ID": "DESC"},
+            "start": start,
+        }
+
+        response = requests.post(
+            f"{BITRIX_WEBHOOK_BASE_URL}/socialnetwork.api.workgroup.list.json",
+            json=payload,
+            timeout=60,
+        )
+        response.raise_for_status()
+
+        data = response.json()
+        batch = data.get("result", {}).get("workgroups", [])
+
+        projects.extend(normalize_project(p) for p in batch)
+
+        next_start = data.get("next")
+        if next_start is None:
+            break
+
+        start = next_start
+
+    return projects
 
 
-def normalize_projects(projects):
-    normalized = []
-    for project in projects:
-        active = project.get("ACTIVE") or project.get("active")
-        closed = project.get("CLOSED") or project.get("closed")
-        name   = project.get("NAME")  or project.get("name") or ""
+def normalize_project(project: dict) -> dict:
+    project_type = str(
+        project.get("type")
+        or project.get("TYPE")
+        or "project"
+    ).lower()
 
-        if active and active != "Y":
-            continue
-        if closed and closed != "N":
-            continue
-        if not STRATEGIC_PROJECT_PATTERN.match(name):
-            continue
+    return {
+        "ID": str(project.get("id") or project.get("ID") or ""),
+        "NAME": project.get("name") or project.get("NAME") or "",
+        "TYPE": project_type,
+        "MANAGEMENT_TYPE": "scrum" if project_type == "scrum" else "traditional",
 
-        normalized.append({
-            "ID":            str(project.get("ID") or project.get("id")),
-            "NAME":          name,
-            "DATE_CREATE":   project.get("DATE_CREATE")   or project.get("dateCreate"),
-            "DATE_ACTIVITY": project.get("DATE_ACTIVITY") or project.get("dateActivity"),
-            "KEYWORDS":      project.get("KEYWORDS")      or project.get("keywords"),
-        })
+        "DESCRIPTION": (
+            project.get("description")
+            or project.get("DESCRIPTION")
+            or ""
+        ),
+        "KEYWORDS": (
+            project.get("keywords")
+            or project.get("KEYWORDS")
+            or ""
+        ),
 
-    return normalized
+        "DATE_CREATE": (
+            project.get("dateCreate")
+            or project.get("DATE_CREATE")
+        ),
+        "DATE_UPDATE": (
+            project.get("dateUpdate")
+            or project.get("DATE_UPDATE")
+        ),
+        "DATE_ACTIVITY": (
+            project.get("dateActivity")
+            or project.get("DATE_ACTIVITY")
+        ),
+
+        "OWNER_ID": str(
+            project.get("ownerId")
+            or project.get("OWNER_ID")
+            or ""
+        ),
+
+        "PROJECT_DATE_START": (
+            project.get("projectDateStart")
+            or project.get("PROJECT_DATE_START")
+        ),
+        "PROJECT_DATE_FINISH": (
+            project.get("projectDateFinish")
+            or project.get("PROJECT_DATE_FINISH")
+        ),
+
+        "SCRUM_OWNER_ID": (
+            str(project.get("scrumOwnerId"))
+            if project.get("scrumOwnerId") is not None
+            else None
+        ),
+        "SCRUM_MASTER_ID": (
+            str(project.get("scrumMasterId"))
+            if project.get("scrumMasterId") is not None
+            else None
+        ),
+        "SCRUM_SPRINT_DURATION": parse_optional_int(
+            project.get("scrumSprintDuration")
+            or project.get("SCRUM_SPRINT_DURATION")
+        ),
+        "SCRUM_TASK_RESPONSIBLE": (
+            project.get("scrumTaskResponsible")
+            or project.get("SCRUM_TASK_RESPONSIBLE")
+        ),
+    }
+
+
+def parse_optional_int(value):
+    if value in (None, ""):
+        return None
+
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
 
 
 def get_tasks():

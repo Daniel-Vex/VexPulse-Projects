@@ -129,15 +129,29 @@ def infer_sector(project_name: str) -> str:
 
 def get_project_dates(project: dict, tasks: list) -> tuple:
     """
-    Deriva start e end date do projeto.
+    Define as datas do projeto.
 
-    start = data de criação do projeto (DATE_CREATE)
-    end   = maior deadline entre todas as tarefas do projeto
+    Prioridade:
+    1. Datas oficiais do projeto, quando existirem;
+    2. Data de criação do grupo/projeto como início;
+    3. Maior prazo das tarefas como término.
     """
-    start = parse_date(project.get("DATE_CREATE"))
 
-    deadlines = [parse_date(t.get("DEADLINE")) for t in tasks if t.get("DEADLINE")]
-    end = max(deadlines) if deadlines else None
+    start = parse_date(project.get("PROJECT_DATE_START"))
+    end = parse_date(project.get("PROJECT_DATE_FINISH"))
+
+    if not start:
+        start = parse_date(project.get("DATE_CREATE"))
+
+    if not end:
+        deadlines = [
+            parse_date(task.get("DEADLINE"))
+            for task in tasks
+            if task.get("DEADLINE")
+        ]
+
+        valid_deadlines = [date for date in deadlines if date]
+        end = max(valid_deadlines) if valid_deadlines else None
 
     return start, end
 

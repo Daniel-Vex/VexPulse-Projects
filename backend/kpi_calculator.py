@@ -10,8 +10,6 @@ from typing import Optional
 
 from processor import parse_date, get_phase_children, build_children_map, get_descendants, get_leaf_tasks
 
-TODAY = datetime.today().replace(hour=0, minute=0, second=0, microsecond=0)
-
 # Bitrix24 STATUS field values
 _COMPLETED    = "5"
 _ALMOST_DONE  = "4"
@@ -37,12 +35,12 @@ def is_in_progress(task: dict) -> bool:
 def is_paused(task: dict) -> bool:
     return get_status(task) == _PAUSED
 
-def is_overdue(task: dict) -> bool:
+def is_overdue(task: dict, today: datetime) -> bool:
     """True quando o prazo passou e a tarefa não foi concluída."""
     if is_completed(task) or is_paused(task):
         return False
     deadline = parse_date(task.get("DEADLINE"))
-    return deadline is not None and deadline < TODAY
+    return deadline is not None and deadline < today
 
 def is_project_paused(tasks: list) -> bool:
     """
@@ -75,7 +73,7 @@ def calculate_progress(tasks: list) -> float:
         return 0.0
     return sum(1 for t in tasks if is_completed(t)) / len(tasks)
 
-def calculate_expected_progress(tasks: list) -> float:
+def calculate_expected_progress(tasks: list, today: datetime) -> float:
     """Expectativa de avanço baseada nos prazos das tarefas."""
     if not tasks:
         return 0.0
@@ -83,7 +81,7 @@ def calculate_expected_progress(tasks: list) -> float:
     expected_completed = 0
     for t in tasks:
         deadline = parse_date(t.get("DEADLINE"))
-        if deadline and deadline <= TODAY:
+        if deadline and deadline <= today:
             expected_completed += 1
 
     return expected_completed / len(tasks)
@@ -93,7 +91,7 @@ def calculate_gap(progress: float, expected_progress: Optional[float]) -> Option
         return None
     return round(progress - expected_progress, 4)
 
-def calculate_task_summary(tasks: list) -> dict:
+def calculate_task_summary(tasks: list, today: datetime) -> dict:
     """Conta tarefas seguindo a lógica real do Bitrix24."""
     counts = {"total": len(tasks), "completed": 0, "in_progress": 0, "paused": 0, "overdue": 0}
     
@@ -101,12 +99,12 @@ def calculate_task_summary(tasks: list) -> dict:
         counts["completed"] += 1 if is_completed(t) else 0
         counts["in_progress"] += 1 if is_in_progress(t) else 0
         counts["paused"] += 1 if is_paused(t) else 0
-        if is_overdue(t):
+        if is_overdue(t, today):
             counts["overdue"] += 1
             
     return counts
 
-def calculate_phases(phases: list, all_tasks: list) -> list:
+def calculate_phases(phases: list, all_tasks: list, today: datetime) -> list:
     result = []
     children_map = build_children_map(all_tasks)
 
@@ -125,7 +123,7 @@ def calculate_phases(phases: list, all_tasks: list) -> list:
                     "title": t.get("TITLE"),
                     "status": get_status(t), # Usando a função segura que procura o REAL_STATUS
                     "deadline": t.get("DEADLINE"),
-                    "is_overdue": is_overdue(t)
+                    "is_overdue": is_overdue(t, today)
                 })
         else:
             progress = 1.0 if is_completed(phase) else 0.0
@@ -141,12 +139,12 @@ def calculate_phases(phases: list, all_tasks: list) -> list:
 
     return result
 
-def calculate_activity(last_update: Optional[datetime]) -> dict:
+def calculate_activity(last_update: Optional[datetime], today: datetime) -> dict:
     """Retorna última atualização (ISO) e dias sem atividade."""
     if not last_update:
         return {"last_update": None, "days_without_update": 999}
 
-    days = max(0, (TODAY - last_update).days)
+    days = max(0, (today - last_update).days)
     return {
         "last_update":         last_update.strftime("%Y-%m-%d"),
         "days_without_update": days,
@@ -170,7 +168,7 @@ def _score_activity(days_without_update: int) -> float:
         return 25.0
     return 0.0
 
-def _score_overdue(tasks: list, total_tasks: int) -> tuple:
+def _score_overdue(tasks: list, total_tasks: int, today: datetime) -> tuple:
     penalty = 0.0
     overdue_count = 0
     critical_count = 0
@@ -185,8 +183,8 @@ def _score_overdue(tasks: list, total_tasks: int) -> tuple:
             continue
 
         deadline = parse_date(deadline_str)
-        if deadline and deadline < TODAY:
-            days_late = (TODAY - deadline).days
+        if deadline and deadline < today:
+            days_late = (today - deadline).days
             overdue_count += 1
 
             if days_late <= 2:
@@ -205,13 +203,13 @@ def _score_overdue(tasks: list, total_tasks: int) -> tuple:
 # ---------------------------------------------------------------------------
 
 def calculate_health_score(
-    progress: float, gap: float, tasks: list, phases_data: list, days_without_update: int,
+    progress: float, gap: float, tasks: list, phases_data: list, days_without_update: int, today: datetime
 ) -> float:
     total_tasks = len(tasks)
 
     progress_s             = progress * 100.0
     gap_s                  = _score_gap(gap)
-    overdue_s, overdue_count, critical_count = _score_overdue(tasks, total_tasks)
+    overdue_s, overdue_count, critical_count = _score_overdue(tasks, total_tasks, today)
     activity_s             = _score_activity(days_without_update)
 
     score = (
@@ -235,41 +233,74 @@ def calculate_health_score(
     return round(score, 1)
 
 def calculate_risk(
-    gap: float, overdue_count: int, health_score: float, days_without_update: int, progress: float, tasks: list,
+    gap: float,
+    overdue_count: int,
+    health_score: float,
+    days_without_update: int,
+    progress: float,
+    tasks: list,
+    today: datetime
 ) -> dict:
     reasons = []
     total_tasks = len(tasks)
 
     if days_without_update > 30:
-        reasons.append(f"Projeto inativo há {days_without_update} dias (risco de abandono)")
+        reasons.append(
+            f"Projeto inativo há {days_without_update} dias "
+            "(risco de abandono)"
+        )
     elif days_without_update > 14:
-        reasons.append(f"Sem atualizações há {days_without_update} dias")
+        reasons.append(
+            f"Sem atualizações há {days_without_update} dias"
+        )
 
     if overdue_count > 0:
         critical_count = 0
-        for t in tasks:
-            deadline_str = t.get("DEADLINE")
-            if deadline_str and get_status(t) != (_COMPLETED or _PAUSED):
-                deadline = parse_date(deadline_str)
-                if deadline and deadline < TODAY:
-                    if (TODAY - deadline).days > 7:
-                        critical_count += 1
 
-        overdue_ratio = overdue_count / total_tasks if total_tasks > 0 else 0
+        for task in tasks:
+            deadline_str = task.get("DEADLINE")
+            status = get_status(task)
+
+            if not deadline_str or status in {_COMPLETED, _PAUSED}:
+                continue
+
+            deadline = parse_date(deadline_str)
+
+            if deadline and deadline < today:
+                days_late = (today - deadline).days
+
+                if days_late > 7:
+                    critical_count += 1
+
+        overdue_ratio = (
+            overdue_count / total_tasks
+            if total_tasks > 0
+            else 0
+        )
         ratio_pct = int(overdue_ratio * 100)
 
         if critical_count > 0:
             reasons.append(
-                f"{overdue_count} tarefa(s) em atraso ({ratio_pct}% do total) — "
+                f"{overdue_count} tarefa(s) em atraso "
+                f"({ratio_pct}% do total) — "
                 f"{critical_count} com atraso crítico (> 7 dias)"
             )
         else:
-            reasons.append(f"{overdue_count} tarefa(s) com atraso leve/moderado ({ratio_pct}% do total)")
+            reasons.append(
+                f"{overdue_count} tarefa(s) com atraso "
+                f"leve/moderado ({ratio_pct}% do total)"
+            )
 
     if gap <= -0.30:
-        reasons.append(f"Atraso severo no cronograma (gap: {gap * 100:.0f}%)")
+        reasons.append(
+            f"Atraso severo no cronograma "
+            f"(gap: {gap * 100:.0f}%)"
+        )
     elif gap <= -0.15:
-        reasons.append(f"Atraso moderado no cronograma (gap: {gap * 100:.0f}%)")
+        reasons.append(
+            f"Atraso moderado no cronograma "
+            f"(gap: {gap * 100:.0f}%)"
+        )
 
     if health_score < 55:
         level = "high"
@@ -281,7 +312,10 @@ def calculate_risk(
     if level == "low" and not reasons:
         reasons.append("Projeto no prazo e sem alertas")
 
-    return {"level": level, "reasons": reasons}
+    return {
+        "level": level,
+        "reasons": reasons,
+    }
 
 def determine_status(health_score: float, is_paused: bool = False) -> str:
     """Retorna o estado do projeto. Se estiver pausado, sobrepõe o Health Score."""
