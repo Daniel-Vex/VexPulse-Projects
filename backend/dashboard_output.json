@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-07-23T14:53:44.202165",
+  "generated_at": "2026-07-25T07:55:37.396432",
   "summary": {
-    "total_projects": 13,
+    "total_projects": 14,
     "healthy": 7,
     "attention": 2,
-    "critical": 3,
+    "critical": 4,
     "paused": 1,
-    "average_progress": 0.58,
-    "projects_with_delay": 7
+    "average_progress": 0.54,
+    "projects_with_delay": 8
   },
   "projects": [
     {
       "project_id": "288",
       "name": "VEXNET-NOC-REDUNDANCIA-001",
-      "management_type": "traditional",
-      "sector": "noc-rede",
-      "start_date": "2026-04-06",
-      "end_date": "2026-10-31",
+      "sector": "NOC",
+      "start_date": "2026-04-07",
+      "end_date": "2026-11-02",
       "progress": 0.3,
       "expected_progress": 0.0,
       "gap": 0.0,
@@ -122,35 +121,33 @@
       ],
       "activity": {
         "last_update": "2026-06-30",
-        "days_without_update": 23
+        "days_without_update": 25
       },
       "risk": {
         "level": "high",
         "reasons": [
-          "Sem atualizações há 23 dias"
+          "Sem atualizações há 25 dias"
         ]
       },
       "health_score": 0.0,
       "status": "paused",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 13 tarefa(s) em 3 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 13 tarefas em 3 fase(s)."
     },
     {
       "project_id": "302",
       "name": "VEXNET-RH-IMPLANT.CAR&DES-001",
-      "management_type": "traditional",
-      "sector": "rh",
+      "sector": "RH",
       "start_date": "2026-04-20",
       "end_date": "2026-07-31",
       "progress": 0.0,
-      "expected_progress": 0.7273,
-      "gap": -0.7273,
+      "expected_progress": 0.8182,
+      "gap": -0.8182,
       "tasks": {
         "total": 11,
         "completed": 0,
         "in_progress": 0,
         "paused": 0,
-        "overdue": 8
+        "overdue": 9
       },
       "phases": [
         {
@@ -221,27 +218,266 @@
         }
       ],
       "activity": {
-        "last_update": "2026-07-17",
-        "days_without_update": 6
+        "last_update": "2026-07-24",
+        "days_without_update": 1
       },
       "risk": {
         "level": "high",
         "reasons": [
-          "8 tarefa(s) em atraso (72% do total) — 7 com atraso crítico (> 7 dias)",
-          "Atraso severo no cronograma (gap: -73%)"
+          "9 tarefa(s) em atraso (81% do total) — 8 com atraso crítico (> 7 dias)",
+          "Atraso severo no cronograma (gap: -82%)"
         ]
       },
-      "health_score": 41.0,
+      "health_score": 37.0,
       "status": "critical",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 11 tarefa(s) em 11 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 11 tarefas em 11 fase(s)."
+    },
+    {
+      "project_id": "316",
+      "name": "VEXNET-PRO-GEST.PROC-002",
+      "sector": "Processos",
+      "start_date": "2026-07-17",
+      "end_date": "2026-09-21",
+      "progress": 0.0,
+      "expected_progress": 0.2069,
+      "gap": -0.2069,
+      "tasks": {
+        "total": 29,
+        "completed": 0,
+        "in_progress": 13,
+        "paused": 0,
+        "overdue": 6
+      },
+      "phases": [
+        {
+          "name": "ETAPA 02 – Execução por Processo",
+          "progress": 0.0,
+          "task_count": 27,
+          "tasks": [
+            {
+              "id": "5908",
+              "title": "2.05 - Pós-venda (PE-VEX-CM-000)",
+              "status": "3",
+              "deadline": "2026-05-29T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "5912",
+              "title": "2.07 - Troca de titularidade (PE-VEX-CM-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5914",
+              "title": "2.08 - Suspensão temporária (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5920",
+              "title": "2.11 - Diretrizes técnicas (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5922",
+              "title": "2.12 - Retenção de cancelamento (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5924",
+              "title": "2.13 - Cancelamento de internet (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5926",
+              "title": "2.14 - Recolha de equipamento (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5928",
+              "title": "2.15 - Suporte por lentidão (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": "2026-05-08T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "5930",
+              "title": "2.16 - Suporte por oscilação (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": "2026-05-08T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "5932",
+              "title": "2.17 - Suporte por falta de conexão (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": "2026-05-08T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "5934",
+              "title": "2.18 - Negociação de débitos (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5936",
+              "title": "2.19 - Negativação (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5938",
+              "title": "2.20 - Retirada de materiais (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5940",
+              "title": "2.21 - Segunda via de boleto (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5942",
+              "title": "2.22 - Segunda via de notas fiscais (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5944",
+              "title": "2.23 - Liberação em confiança (PE-VEX-XX-000)",
+              "status": "3",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5946",
+              "title": "2.24 - Gestão de caixas de atendimento (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5948",
+              "title": "2.25 - Reativação contratual (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": "2026-06-30T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "5950",
+              "title": "2.26 - Liberação de materiais (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5952",
+              "title": "2.27 - Cotação e compras (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "5954",
+              "title": "2.28 - Solicitação e devolução de EPI’s e EPC’s (PE-VEX-XX-000)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10818",
+              "title": "2.05.01 - Pós-venda B2G",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10822",
+              "title": "2.30.01 - Faturamento de produtos e serviços avulsos (PE-VEX-CM-007)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10826",
+              "title": "2.31.01 - Acompanhamento de projetos B2B e B2G",
+              "status": "2",
+              "deadline": "2026-05-29T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "10832",
+              "title": "2.31.02 - Ações no CRM (PE-VEX-CM-00X)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10830",
+              "title": "2.32 - Link dedicado (PE-VEX-OP-00X)",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            },
+            {
+              "id": "10944",
+              "title": "2.33 - Faturamento de contratos",
+              "status": "2",
+              "deadline": null,
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 03 – Controle e Monitoramento",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 04 – Fechamento",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        }
+      ],
+      "activity": {
+        "last_update": "2026-07-20",
+        "days_without_update": 5
+      },
+      "risk": {
+        "level": "high",
+        "reasons": [
+          "6 tarefa(s) em atraso (20% do total) — 6 com atraso crítico (> 7 dias)",
+          "Atraso moderado no cronograma (gap: -21%)"
+        ]
+      },
+      "health_score": 54.0,
+      "status": "critical",
+      "description": "Projeto gerenciado via Bitrix24 — 32 tarefas em 3 fase(s)."
     },
     {
       "project_id": "280",
       "name": "VEXNET-COM-REST.COM-001",
-      "management_type": "traditional",
-      "sector": "comercial",
-      "start_date": "2026-04-07",
+      "sector": "Comercial",
+      "start_date": "2026-04-02",
       "end_date": "2026-07-31",
       "progress": 0.5652,
       "expected_progress": 0.9022,
@@ -871,7 +1107,7 @@
       ],
       "activity": {
         "last_update": "2026-07-16",
-        "days_without_update": 7
+        "days_without_update": 9
       },
       "risk": {
         "level": "high",
@@ -882,16 +1118,14 @@
       },
       "health_score": 54.0,
       "status": "critical",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 97 tarefa(s) em 62 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 97 tarefas em 62 fase(s)."
     },
     {
       "project_id": "262",
       "name": "VEXNET-PRO-GEST.PROC-001",
-      "management_type": "traditional",
-      "sector": "processos",
-      "start_date": "2025-09-23",
-      "end_date": "2026-09-22",
+      "sector": "Processos",
+      "start_date": "2025-10-15",
+      "end_date": "2026-05-25",
       "progress": 1.0,
       "expected_progress": 1.0,
       "gap": 0.0,
@@ -912,24 +1146,22 @@
       ],
       "activity": {
         "last_update": "2026-06-17",
-        "days_without_update": 36
+        "days_without_update": 38
       },
       "risk": {
         "level": "high",
         "reasons": [
-          "Projeto inativo há 36 dias (risco de abandono)"
+          "Projeto inativo há 38 dias (risco de abandono)"
         ]
       },
       "health_score": 54.0,
       "status": "critical",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 23 tarefa(s) em 1 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 23 tarefas em 1 fase(s)."
     },
     {
       "project_id": "310",
       "name": "VEXNET-TI-IMP.PROTHEUS-001",
-      "management_type": "traditional",
-      "sector": "ti",
+      "sector": "TI",
       "start_date": "2026-05-27",
       "end_date": "2026-09-30",
       "progress": 0.0,
@@ -1046,28 +1278,26 @@
       ],
       "activity": {
         "last_update": "2026-06-30",
-        "days_without_update": 23
+        "days_without_update": 25
       },
       "risk": {
         "level": "medium",
         "reasons": [
-          "Sem atualizações há 23 dias",
+          "Sem atualizações há 25 dias",
           "2 tarefa(s) em atraso (16% do total) — 2 com atraso crítico (> 7 dias)",
           "Atraso moderado no cronograma (gap: -17%)"
         ]
       },
       "health_score": 59.6,
       "status": "attention",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 15 tarefa(s) em 8 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 15 tarefas em 8 fase(s)."
     },
     {
       "project_id": "284",
       "name": "VEXNET-RH-IMPLAT.CLI&ENG-001",
-      "management_type": "traditional",
-      "sector": "rh",
-      "start_date": "2026-04-08",
-      "end_date": "2026-06-30",
+      "sector": "RH",
+      "start_date": "2026-04-06",
+      "end_date": "2026-06-26",
       "progress": 0.75,
       "expected_progress": 0.875,
       "gap": -0.125,
@@ -1130,26 +1360,24 @@
       ],
       "activity": {
         "last_update": "2026-06-26",
-        "days_without_update": 27
+        "days_without_update": 29
       },
       "risk": {
         "level": "medium",
         "reasons": [
-          "Sem atualizações há 27 dias",
+          "Sem atualizações há 29 dias",
           "1 tarefa(s) em atraso (12% do total) — 1 com atraso crítico (> 7 dias)"
         ]
       },
       "health_score": 74.0,
       "status": "attention",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 8 tarefa(s) em 8 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 8 tarefas em 8 fase(s)."
     },
     {
       "project_id": "286",
       "name": "VEXNET-NOC-AUTOMACAO-001",
-      "management_type": "traditional",
-      "sector": "noc-rede",
-      "start_date": "2026-04-06",
+      "sector": "NOC",
+      "start_date": "2026-04-07",
       "end_date": "2026-10-31",
       "progress": 0.4545,
       "expected_progress": 0.4545,
@@ -1263,7 +1491,7 @@
       ],
       "activity": {
         "last_update": "2026-07-22",
-        "days_without_update": 1
+        "days_without_update": 3
       },
       "risk": {
         "level": "low",
@@ -1273,14 +1501,12 @@
       },
       "health_score": 86.4,
       "status": "healthy",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 14 tarefa(s) em 3 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 14 tarefas em 3 fase(s)."
     },
     {
       "project_id": "282",
       "name": "VEXNET-SAC-UNIFICAÇÃO-001",
-      "management_type": "traditional",
-      "sector": "sac",
+      "sector": "SAC",
       "start_date": "2026-04-06",
       "end_date": "2026-08-31",
       "progress": 0.6316,
@@ -1465,7 +1691,7 @@
       ],
       "activity": {
         "last_update": "2026-07-22",
-        "days_without_update": 1
+        "days_without_update": 3
       },
       "risk": {
         "level": "low",
@@ -1473,25 +1699,379 @@
           "1 tarefa(s) com atraso leve/moderado (5% do total)"
         ]
       },
-      "health_score": 88.8,
+      "health_score": 88.6,
       "status": "healthy",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 25 tarefa(s) em 5 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 25 tarefas em 5 fase(s)."
+    },
+    {
+      "project_id": "290",
+      "name": "VEXNET-FIN-PLANEJ.TRIB-001",
+      "sector": "Financeiro",
+      "start_date": "2026-04-07",
+      "end_date": "2026-09-30",
+      "progress": 0.8387,
+      "expected_progress": 0.9032,
+      "gap": -0.0645,
+      "tasks": {
+        "total": 31,
+        "completed": 26,
+        "in_progress": 0,
+        "paused": 0,
+        "overdue": 2
+      },
+      "phases": [
+        {
+          "name": "ETAPA 01 - Diagnóstico",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 02 - Planejamento Tributário",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "ETAPA 03 -Estruturação Societária",
+          "progress": 1.0,
+          "task_count": 3,
+          "tasks": [
+            {
+              "id": "9582",
+              "title": "03.1 - Abertura do CNPJ - Vex Gerenciadora",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9584",
+              "title": "03.2 - Abertura do CNPJ - Vexnet Serviços",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9586",
+              "title": "03.3 - Atualização do quadro Societário (VEXNET TELECON)",
+              "status": "5",
+              "deadline": "2026-04-07T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 04 - Implementação Operacional",
+          "progress": 1.0,
+          "task_count": 21,
+          "tasks": [
+            {
+              "id": "9634",
+              "title": "04.1.1 - Transferência dos Contratos",
+              "status": "5",
+              "deadline": "2026-04-14T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9640",
+              "title": "04.1.2 - Homologação com 7az",
+              "status": "5",
+              "deadline": "2026-04-13T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9862",
+              "title": "04.1.3.1 - Cadastro Plataforma - Caju",
+              "status": "5",
+              "deadline": "2026-04-20T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9864",
+              "title": "04.1.3.2 - Migração das contas bancárias",
+              "status": "5",
+              "deadline": "2026-04-20T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9650",
+              "title": "04.1.4 - Organização das Despesas",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9912",
+              "title": "04.1.5.1 - Cadastro - Quixeramobim",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9914",
+              "title": "04.1.5.2 - Cadastro - Quixadá",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9916",
+              "title": "04.1.5.3 - Cadastro - Pentecostes",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9918",
+              "title": "04.1.5.4 - Cadastro - Fortaleza",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9920",
+              "title": "04.1.5.5 - Cadastro - Eusébio",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9922",
+              "title": "04.1.5.6 - Cadastro - Santana do Acaraú",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9924",
+              "title": "04.1.5.7 - Cadastro - Sobral",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9926",
+              "title": "04.1.5.8 - Cadastro - Morrinhos",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9928",
+              "title": "04.1.5.9 - Cadastro - Paracuru",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9934",
+              "title": "04.1.5.10 - Cadastro - Milhã",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9936",
+              "title": "04.1.5.11 - Cadastro - Solonópole",
+              "status": "5",
+              "deadline": "2026-04-16T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9660",
+              "title": "04.1.6 - Cadastro dos Fornecedores",
+              "status": "5",
+              "deadline": "2026-04-30T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9662",
+              "title": "04.2.1 - Transferência dos Contratos",
+              "status": "5",
+              "deadline": "2026-05-15T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9670",
+              "title": "04.2.2 - Homologação com 7az - Santander",
+              "status": "5",
+              "deadline": "2026-05-11T07:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9676",
+              "title": "04.2.4 - Comunicado Clientes",
+              "status": "5",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9688",
+              "title": "04.2.3 - Ajuste de Títulos (PRÉ NOTAS)",
+              "status": "5",
+              "deadline": "2026-05-15T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 06 - Enquadramento Fiscal",
+          "progress": 0.0,
+          "task_count": 2,
+          "tasks": [
+            {
+              "id": "9612",
+              "title": "06.1 - Pletear Convênio do ICMS",
+              "status": "2",
+              "deadline": "2026-08-31T17:30:00-03:00",
+              "is_overdue": false
+            },
+            {
+              "id": "9614",
+              "title": "06.2 - Pletear SUDENE",
+              "status": "2",
+              "deadline": "2026-09-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 07 - Monitoramento e Ajustes",
+          "progress": 0.0,
+          "task_count": 1,
+          "tasks": [
+            {
+              "id": "9602",
+              "title": "07.1 - Monitoramento dos Faturamentos",
+              "status": "2",
+              "deadline": "2026-09-30T17:30:00-03:00",
+              "is_overdue": false
+            }
+          ]
+        },
+        {
+          "name": "ETAPA 05 - Homologações Bancárias",
+          "progress": 0.0,
+          "task_count": 2,
+          "tasks": [
+            {
+              "id": "11606",
+              "title": "05.1 - Vex Gerenciadora (Sicoob)",
+              "status": "2",
+              "deadline": "2026-07-07T17:30:00-03:00",
+              "is_overdue": true
+            },
+            {
+              "id": "11608",
+              "title": "05.2 - Vexnet Serviços (Sicoob)",
+              "status": "2",
+              "deadline": "2026-07-14T17:30:00-03:00",
+              "is_overdue": true
+            }
+          ]
+        }
+      ],
+      "activity": {
+        "last_update": "2026-07-15",
+        "days_without_update": 10
+      },
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "2 tarefa(s) em atraso (6% do total) — 2 com atraso crítico (> 7 dias)"
+        ]
+      },
+      "health_score": 89.2,
+      "status": "healthy",
+      "description": "Projeto gerenciado via Bitrix24 — 40 tarefas em 7 fase(s)."
+    },
+    {
+      "project_id": "314",
+      "name": "VEXNET-PRO-GMV.BI-002",
+      "sector": "Processos",
+      "start_date": "2026-07-08",
+      "end_date": null,
+      "progress": 0.5714,
+      "expected_progress": 0.0,
+      "gap": 0.5714,
+      "tasks": {
+        "total": 7,
+        "completed": 4,
+        "in_progress": 0,
+        "paused": 1,
+        "overdue": 0
+      },
+      "phases": [
+        {
+          "name": "TESTE pendente",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "TESTE concluída",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "TESTE Pausa",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "TESTE backlog",
+          "progress": 0.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "Revisar a lógica dos indicadores para o Power BI",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "Levantamento de requisitos para indicadores técnicos",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        },
+        {
+          "name": "Estruturar regras e fórmulas",
+          "progress": 1.0,
+          "task_count": 0,
+          "tasks": []
+        }
+      ],
+      "activity": {
+        "last_update": "2026-07-21",
+        "days_without_update": 4
+      },
+      "risk": {
+        "level": "low",
+        "reasons": [
+          "Projeto no prazo e sem alertas"
+        ]
+      },
+      "health_score": 89.3,
+      "status": "healthy",
+      "description": "Projeto gerenciado via Bitrix24 — 7 tarefas em 7 fase(s)."
     },
     {
       "project_id": "304",
       "name": "VEXNET-TI-G4FLEX-001",
-      "management_type": "traditional",
-      "sector": "ti",
-      "start_date": "2026-04-01",
-      "end_date": "2026-08-10",
-      "progress": 0.6557,
-      "expected_progress": 0.7049,
-      "gap": -0.0492,
+      "sector": "TI",
+      "start_date": "2026-04-23",
+      "end_date": "2026-08-07",
+      "progress": 0.7049,
+      "expected_progress": 0.7213,
+      "gap": -0.0164,
       "tasks": {
         "total": 61,
-        "completed": 40,
-        "in_progress": 17,
+        "completed": 43,
+        "in_progress": 14,
         "paused": 0,
         "overdue": 3
       },
@@ -1603,7 +2183,7 @@
         },
         {
           "name": "ETAPA 2 - Comercial",
-          "progress": 0.7692,
+          "progress": 0.9231,
           "task_count": 13,
           "tasks": [
             {
@@ -1679,7 +2259,7 @@
             {
               "id": "10628",
               "title": "2.07 - Implantação de Telefonia",
-              "status": "3",
+              "status": "5",
               "deadline": "2026-07-30T17:30:00-03:00",
               "is_overdue": false
             },
@@ -1693,7 +2273,7 @@
             {
               "id": "10632",
               "title": "2.09 - Habilitação e Testes de Chamadas",
-              "status": "3",
+              "status": "5",
               "deadline": "2026-07-30T17:30:00-03:00",
               "is_overdue": false
             }
@@ -1960,13 +2540,13 @@
         },
         {
           "name": "ETAPA 4.1 - TELEFONIA",
-          "progress": 0.0,
+          "progress": 1.0,
           "task_count": 1,
           "tasks": [
             {
               "id": "11730",
               "title": "4.1.1 -  Telefonia G4",
-              "status": "3",
+              "status": "5",
               "deadline": "2026-07-31T17:30:00-03:00",
               "is_overdue": false
             }
@@ -1974,8 +2554,8 @@
         }
       ],
       "activity": {
-        "last_update": "2026-07-23",
-        "days_without_update": 0
+        "last_update": "2026-07-24",
+        "days_without_update": 1
       },
       "risk": {
         "level": "low",
@@ -1983,593 +2563,22 @@
           "3 tarefa(s) em atraso (4% do total) — 2 com atraso crítico (> 7 dias)"
         ]
       },
-      "health_score": 89.2,
+      "health_score": 91.5,
       "status": "healthy",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 73 tarefa(s) em 7 fase(s).",
-      "scrum": null
-    },
-    {
-      "project_id": "290",
-      "name": "VEXNET-FIN-PLANEJ.TRIB-001",
-      "management_type": "traditional",
-      "sector": "financeiro",
-      "start_date": "2025-07-01",
-      "end_date": "2026-09-30",
-      "progress": 0.8387,
-      "expected_progress": 0.9032,
-      "gap": -0.0645,
-      "tasks": {
-        "total": 31,
-        "completed": 26,
-        "in_progress": 0,
-        "paused": 0,
-        "overdue": 2
-      },
-      "phases": [
-        {
-          "name": "ETAPA 01 - Diagnóstico",
-          "progress": 1.0,
-          "task_count": 0,
-          "tasks": []
-        },
-        {
-          "name": "ETAPA 02 - Planejamento Tributário",
-          "progress": 1.0,
-          "task_count": 0,
-          "tasks": []
-        },
-        {
-          "name": "ETAPA 03 -Estruturação Societária",
-          "progress": 1.0,
-          "task_count": 3,
-          "tasks": [
-            {
-              "id": "9582",
-              "title": "03.1 - Abertura do CNPJ - Vex Gerenciadora",
-              "status": "5",
-              "deadline": "2026-04-07T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9584",
-              "title": "03.2 - Abertura do CNPJ - Vexnet Serviços",
-              "status": "5",
-              "deadline": "2026-04-07T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9586",
-              "title": "03.3 - Atualização do quadro Societário (VEXNET TELECON)",
-              "status": "5",
-              "deadline": "2026-04-07T17:30:00-03:00",
-              "is_overdue": false
-            }
-          ]
-        },
-        {
-          "name": "ETAPA 04 - Implementação Operacional",
-          "progress": 1.0,
-          "task_count": 21,
-          "tasks": [
-            {
-              "id": "9634",
-              "title": "04.1.1 - Transferência dos Contratos",
-              "status": "5",
-              "deadline": "2026-04-14T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9640",
-              "title": "04.1.2 - Homologação com 7az",
-              "status": "5",
-              "deadline": "2026-04-13T07:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9862",
-              "title": "04.1.3.1 - Cadastro Plataforma - Caju",
-              "status": "5",
-              "deadline": "2026-04-20T07:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9864",
-              "title": "04.1.3.2 - Migração das contas bancárias",
-              "status": "5",
-              "deadline": "2026-04-20T07:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9650",
-              "title": "04.1.4 - Organização das Despesas",
-              "status": "5",
-              "deadline": "2026-04-30T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9912",
-              "title": "04.1.5.1 - Cadastro - Quixeramobim",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9914",
-              "title": "04.1.5.2 - Cadastro - Quixadá",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9916",
-              "title": "04.1.5.3 - Cadastro - Pentecostes",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9918",
-              "title": "04.1.5.4 - Cadastro - Fortaleza",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9920",
-              "title": "04.1.5.5 - Cadastro - Eusébio",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9922",
-              "title": "04.1.5.6 - Cadastro - Santana do Acaraú",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9924",
-              "title": "04.1.5.7 - Cadastro - Sobral",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9926",
-              "title": "04.1.5.8 - Cadastro - Morrinhos",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9928",
-              "title": "04.1.5.9 - Cadastro - Paracuru",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9934",
-              "title": "04.1.5.10 - Cadastro - Milhã",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9936",
-              "title": "04.1.5.11 - Cadastro - Solonópole",
-              "status": "5",
-              "deadline": "2026-04-16T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9660",
-              "title": "04.1.6 - Cadastro dos Fornecedores",
-              "status": "5",
-              "deadline": "2026-04-30T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9662",
-              "title": "04.2.1 - Transferência dos Contratos",
-              "status": "5",
-              "deadline": "2026-05-15T07:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9670",
-              "title": "04.2.2 - Homologação com 7az - Santander",
-              "status": "5",
-              "deadline": "2026-05-11T07:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9676",
-              "title": "04.2.4 - Comunicado Clientes",
-              "status": "5",
-              "deadline": "2026-05-15T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9688",
-              "title": "04.2.3 - Ajuste de Títulos (PRÉ NOTAS)",
-              "status": "5",
-              "deadline": "2026-05-15T17:30:00-03:00",
-              "is_overdue": false
-            }
-          ]
-        },
-        {
-          "name": "ETAPA 06 - Enquadramento Fiscal",
-          "progress": 0.0,
-          "task_count": 2,
-          "tasks": [
-            {
-              "id": "9612",
-              "title": "06.1 - Pletear Convênio do ICMS",
-              "status": "2",
-              "deadline": "2026-08-31T17:30:00-03:00",
-              "is_overdue": false
-            },
-            {
-              "id": "9614",
-              "title": "06.2 - Pletear SUDENE",
-              "status": "2",
-              "deadline": "2026-09-30T17:30:00-03:00",
-              "is_overdue": false
-            }
-          ]
-        },
-        {
-          "name": "ETAPA 07 - Monitoramento e Ajustes",
-          "progress": 0.0,
-          "task_count": 1,
-          "tasks": [
-            {
-              "id": "9602",
-              "title": "07.1 - Monitoramento dos Faturamentos",
-              "status": "2",
-              "deadline": "2026-09-30T17:30:00-03:00",
-              "is_overdue": false
-            }
-          ]
-        },
-        {
-          "name": "ETAPA 05 - Homologações Bancárias",
-          "progress": 0.0,
-          "task_count": 2,
-          "tasks": [
-            {
-              "id": "11606",
-              "title": "05.1 - Vex Gerenciadora (Sicoob)",
-              "status": "2",
-              "deadline": "2026-07-07T17:30:00-03:00",
-              "is_overdue": true
-            },
-            {
-              "id": "11608",
-              "title": "05.2 - Vexnet Serviços (Sicoob)",
-              "status": "2",
-              "deadline": "2026-07-14T17:30:00-03:00",
-              "is_overdue": true
-            }
-          ]
-        }
-      ],
-      "activity": {
-        "last_update": "2026-07-15",
-        "days_without_update": 8
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "2 tarefa(s) em atraso (6% do total) — 2 com atraso crítico (> 7 dias)"
-        ]
-      },
-      "health_score": 89.2,
-      "status": "healthy",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 40 tarefa(s) em 7 fase(s).",
-      "scrum": null
-    },
-    {
-      "project_id": "314",
-      "name": "VEXNET-PRO-GMV.BI-002",
-      "management_type": "scrum",
-      "sector": "processos",
-      "start_date": "2026-03-02",
-      "end_date": "2026-09-30",
-      "progress": 0.5714,
-      "expected_progress": 0.0,
-      "gap": 0.5714,
-      "tasks": {
-        "total": 7,
-        "completed": 4,
-        "in_progress": 0,
-        "paused": 1,
-        "overdue": 0
-      },
-      "phases": [],
-      "activity": {
-        "last_update": "2026-07-21",
-        "days_without_update": 2
-      },
-      "risk": {
-        "level": "low",
-        "reasons": [
-          "Projeto no prazo e sem alertas"
-        ]
-      },
-      "health_score": 89.3,
-      "status": "healthy",
-      "description": "Projeto Scrum gerenciado via Bitrix24 — 7 tarefa(s).",
-      "scrum": {
-        "master_id": "1",
-        "owner_id": null,
-        "sprint_duration_seconds": 1209600,
-        "sprint_duration_days": 14.0,
-        "task_responsible_mode": "A",
-        "current_sprint": {
-          "id": "10",
-          "name": "Módulo Comercial",
-          "status": "active",
-          "goal": "",
-          "start_date": "2026-07-08T06:00:00+03:00",
-          "end_date": "2026-07-22T06:00:00+03:00",
-          "tasks": [
-            {
-              "id": "11738",
-              "title": "TESTE Pausa",
-              "status": "6",
-              "responsible_id": "1",
-              "deadline": null,
-              "entity_id": "10",
-              "epic_id": null,
-              "story_points": null
-            }
-          ],
-          "epics": [],
-          "summary": {
-            "total": 1,
-            "completed": 0,
-            "in_progress": 0,
-            "paused": 1,
-            "remaining": 1,
-            "completion": 0.0,
-            "story_points": {
-              "total": 0.0,
-              "completed": 0.0,
-              "remaining": 0.0
-            }
-          },
-          "progress": 0.0
-        },
-        "planned_sprints": [
-          {
-            "id": "12",
-            "name": "Módulo Operacional",
-            "status": "planned",
-            "goal": "",
-            "start_date": "2026-07-22T13:38:54+03:00",
-            "end_date": "2026-08-05T13:38:54+03:00",
-            "tasks": [
-              {
-                "id": "11736",
-                "title": "TESTE concluída",
-                "status": "5",
-                "responsible_id": "1",
-                "deadline": null,
-                "entity_id": "12",
-                "epic_id": null,
-                "story_points": null
-              },
-              {
-                "id": "11776",
-                "title": "Revisar a lógica dos indicadores para o Power BI",
-                "status": "5",
-                "responsible_id": "78",
-                "deadline": null,
-                "entity_id": "12",
-                "epic_id": null,
-                "story_points": null
-              },
-              {
-                "id": "11778",
-                "title": "Levantamento de requisitos para indicadores técnicos",
-                "status": "5",
-                "responsible_id": "78",
-                "deadline": null,
-                "entity_id": "12",
-                "epic_id": null,
-                "story_points": null
-              },
-              {
-                "id": "11780",
-                "title": "Estruturar regras e fórmulas",
-                "status": "5",
-                "responsible_id": "66",
-                "deadline": null,
-                "entity_id": "12",
-                "epic_id": null,
-                "story_points": null
-              }
-            ],
-            "epics": [],
-            "summary": {
-              "total": 4,
-              "completed": 4,
-              "in_progress": 0,
-              "paused": 0,
-              "remaining": 0,
-              "completion": 1.0,
-              "story_points": {
-                "total": 0.0,
-                "completed": 0.0,
-                "remaining": 0.0
-              }
-            },
-            "progress": 1.0
-          },
-          {
-            "id": "14",
-            "name": "Módulo Financeiro",
-            "status": "planned",
-            "goal": "",
-            "start_date": "2026-08-05T13:38:54+03:00",
-            "end_date": "2026-08-19T13:38:54+03:00",
-            "tasks": [
-              {
-                "id": "11684",
-                "title": "TESTE pendente",
-                "status": "2",
-                "responsible_id": "1",
-                "deadline": null,
-                "entity_id": "14",
-                "epic_id": "2",
-                "story_points": null
-              }
-            ],
-            "epics": [
-              {
-                "id": "2",
-                "name": "New epic",
-                "description": "",
-                "color": "#69dafc",
-                "tasks": [
-                  {
-                    "id": "11684",
-                    "title": "TESTE pendente",
-                    "status": "2",
-                    "responsible_id": "1",
-                    "deadline": null,
-                    "entity_id": "14",
-                    "epic_id": "2",
-                    "story_points": null
-                  }
-                ],
-                "summary": {
-                  "total": 1,
-                  "completed": 0,
-                  "in_progress": 0,
-                  "paused": 0,
-                  "remaining": 1,
-                  "completion": 0.0,
-                  "story_points": {
-                    "total": 0.0,
-                    "completed": 0.0,
-                    "remaining": 0.0
-                  }
-                }
-              }
-            ],
-            "summary": {
-              "total": 1,
-              "completed": 0,
-              "in_progress": 0,
-              "paused": 0,
-              "remaining": 1,
-              "completion": 0.0,
-              "story_points": {
-                "total": 0.0,
-                "completed": 0.0,
-                "remaining": 0.0
-              }
-            },
-            "progress": 0.0
-          }
-        ],
-        "completed_sprints": [],
-        "backlog": {
-          "id": "8",
-          "tasks": [
-            {
-              "id": "11742",
-              "title": "TESTE backlog",
-              "status": "2",
-              "responsible_id": "1",
-              "deadline": null,
-              "entity_id": "8",
-              "epic_id": null,
-              "story_points": null
-            }
-          ],
-          "summary": {
-            "total": 1,
-            "completed": 0,
-            "in_progress": 0,
-            "paused": 0,
-            "remaining": 1,
-            "completion": 0.0,
-            "story_points": {
-              "total": 0.0,
-              "completed": 0.0,
-              "remaining": 0.0
-            }
-          }
-        },
-        "epics": [
-          {
-            "id": "2",
-            "name": "New epic",
-            "description": "",
-            "color": "#69dafc",
-            "tasks": [
-              {
-                "id": "11684",
-                "title": "TESTE pendente",
-                "status": "2",
-                "responsible_id": "1",
-                "deadline": null,
-                "entity_id": "14",
-                "epic_id": "2",
-                "story_points": null
-              }
-            ],
-            "summary": {
-              "total": 1,
-              "completed": 0,
-              "in_progress": 0,
-              "paused": 0,
-              "remaining": 1,
-              "completion": 0.0,
-              "story_points": {
-                "total": 0.0,
-                "completed": 0.0,
-                "remaining": 0.0
-              }
-            }
-          }
-        ],
-        "unassigned_tasks": [],
-        "summary": {
-          "total": 7,
-          "completed": 4,
-          "in_progress": 0,
-          "paused": 1,
-          "remaining": 3,
-          "completion": 0.5714,
-          "story_points": {
-            "total": 0.0,
-            "completed": 0.0,
-            "remaining": 0.0
-          }
-        },
-        "velocity": null
-      }
+      "description": "Projeto gerenciado via Bitrix24 — 73 tarefas em 7 fase(s)."
     },
     {
       "project_id": "278",
       "name": "VEXNET-CX-PAD.ATEND-001",
-      "management_type": "traditional",
-      "sector": "cx",
+      "sector": "CX",
       "start_date": "2026-04-01",
-      "end_date": "2026-09-30",
-      "progress": 0.7647,
+      "end_date": "2026-09-28",
+      "progress": 0.7941,
       "expected_progress": 0.7941,
-      "gap": -0.0294,
+      "gap": 0.0,
       "tasks": {
         "total": 34,
-        "completed": 26,
+        "completed": 27,
         "in_progress": 0,
         "paused": 0,
         "overdue": 0
@@ -2780,7 +2789,7 @@
         },
         {
           "name": "ETAPA 5 - Estrutura de Suporte (Dados, Conhecimento e Sistemas)",
-          "progress": 0.25,
+          "progress": 0.5,
           "task_count": 4,
           "tasks": [
             {
@@ -2793,7 +2802,7 @@
             {
               "id": "9666",
               "title": "5.2 Estruturar dashboards e relatórios",
-              "status": "2",
+              "status": "5",
               "deadline": "2026-07-23T17:30:00-03:00",
               "is_overdue": false
             },
@@ -2857,8 +2866,8 @@
         }
       ],
       "activity": {
-        "last_update": "2026-07-22",
-        "days_without_update": 1
+        "last_update": "2026-07-23",
+        "days_without_update": 2
       },
       "risk": {
         "level": "low",
@@ -2866,16 +2875,14 @@
           "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 93.1,
+      "health_score": 94.9,
       "status": "healthy",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 41 tarefa(s) em 6 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 41 tarefas em 6 fase(s)."
     },
     {
       "project_id": "312",
       "name": "VEXNET-PRO-GMV.BI-001",
-      "management_type": "traditional",
-      "sector": "processos",
+      "sector": "Processos",
       "start_date": "2026-06-17",
       "end_date": "2026-06-20",
       "progress": 1.0,
@@ -2926,7 +2933,7 @@
       ],
       "activity": {
         "last_update": "2026-07-17",
-        "days_without_update": 6
+        "days_without_update": 8
       },
       "risk": {
         "level": "low",
@@ -2934,10 +2941,9 @@
           "Projeto no prazo e sem alertas"
         ]
       },
-      "health_score": 100.0,
+      "health_score": 96.2,
       "status": "healthy",
-      "description": "Projeto tradicional gerenciado via Bitrix24 — 5 tarefa(s) em 2 fase(s).",
-      "scrum": null
+      "description": "Projeto gerenciado via Bitrix24 — 5 tarefas em 2 fase(s)."
     }
   ],
   "alerts": {
@@ -2945,7 +2951,12 @@
       {
         "project_id": "302",
         "name": "VEXNET-RH-IMPLANT.CAR&DES-001",
-        "health_score": 41.0
+        "health_score": 37.0
+      },
+      {
+        "project_id": "316",
+        "name": "VEXNET-PRO-GEST.PROC-002",
+        "health_score": 54.0
       },
       {
         "project_id": "280",
@@ -2962,7 +2973,12 @@
       {
         "project_id": "302",
         "name": "VEXNET-RH-IMPLANT.CAR&DES-001",
-        "overdue_tasks": 8
+        "overdue_tasks": 9
+      },
+      {
+        "project_id": "316",
+        "name": "VEXNET-PRO-GEST.PROC-002",
+        "overdue_tasks": 6
       },
       {
         "project_id": "280",
@@ -2985,43 +3001,48 @@
         "overdue_tasks": 1
       },
       {
-        "project_id": "304",
-        "name": "VEXNET-TI-G4FLEX-001",
-        "overdue_tasks": 3
-      },
-      {
         "project_id": "290",
         "name": "VEXNET-FIN-PLANEJ.TRIB-001",
         "overdue_tasks": 2
+      },
+      {
+        "project_id": "304",
+        "name": "VEXNET-TI-G4FLEX-001",
+        "overdue_tasks": 3
       }
     ],
     "inactive_projects": [
       {
         "project_id": "288",
         "name": "VEXNET-NOC-REDUNDANCIA-001",
-        "days_without_update": 23
+        "days_without_update": 25
       },
       {
         "project_id": "262",
         "name": "VEXNET-PRO-GEST.PROC-001",
-        "days_without_update": 36
+        "days_without_update": 38
       },
       {
         "project_id": "310",
         "name": "VEXNET-TI-IMP.PROTHEUS-001",
-        "days_without_update": 23
+        "days_without_update": 25
       },
       {
         "project_id": "284",
         "name": "VEXNET-RH-IMPLAT.CLI&ENG-001",
-        "days_without_update": 27
+        "days_without_update": 29
       }
     ],
     "overdue_deadline_projects": [
       {
+        "project_id": "262",
+        "name": "VEXNET-PRO-GEST.PROC-001",
+        "end_date": "2026-05-25"
+      },
+      {
         "project_id": "284",
         "name": "VEXNET-RH-IMPLAT.CLI&ENG-001",
-        "end_date": "2026-06-30"
+        "end_date": "2026-06-26"
       },
       {
         "project_id": "312",
