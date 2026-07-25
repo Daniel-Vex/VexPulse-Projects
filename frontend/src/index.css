@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Vexnet Design System
+   Brand colors:
+   - Vexnet Blue:   #005BAA -> 209 100% 33%
+   - Vexnet Teal:   #09BBB5 -> 178 91% 38%
+   - Vexnet LBlue:  #70A6FF -> 218 100% 72%
+   - Vexnet Red:    #FF5757 -> 0 100% 67%
+   - Vexnet Orange: #FFAB57 -> 28 100% 67%
+*/
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Primary = Vexnet Blue */
+    --primary: 209 100% 33%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 209 100% 95%;
+    --accent-foreground: 209 100% 33%;
+
+    --destructive: 0 100% 67%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 209 100% 33%;
+
+    --radius: 0.85rem;
+
+    /* Vexnet brand tokens */
+    --vexnet-blue: 209 100% 33%;
+    --vexnet-blue-foreground: 0 0% 100%;
+    --vexnet-teal: 178 91% 38%;
+    --vexnet-teal-foreground: 0 0% 100%;
+    --vexnet-light-blue: 218 100% 72%;
+    --vexnet-light-blue-foreground: 222 47% 11%;
+    --vexnet-red: 0 100% 67%;
+    --vexnet-red-foreground: 0 0% 100%;
+    --vexnet-orange: 28 100% 67%;
+    --vexnet-orange-foreground: 222 47% 11%;
+
+    /* Status semantic */
+    --status-healthy: var(--vexnet-teal);
+    --status-attention: var(--vexnet-orange);
+    --status-critical: var(--vexnet-red);
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--vexnet-blue)), hsl(var(--vexnet-light-blue)));
+    --gradient-teal: linear-gradient(135deg, hsl(var(--vexnet-teal)), hsl(var(--vexnet-light-blue)));
+    --gradient-header: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 40% 98%));
+
+    /* Shadows */
+    --shadow-card: 0 1px 2px 0 hsl(222 47% 11% / 0.04), 0 4px 16px -4px hsl(222 47% 11% / 0.06);
+    --shadow-elevated: 0 8px 32px -8px hsl(209 100% 33% / 0.18);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 218 100% 72%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 100% 67%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 218 100% 72%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
