@@ -57,7 +57,7 @@ export const fetchDashboard = async (): Promise<DashboardData> => {
       // AMBIENTE LOCAL (Fora do Bitrix24):
       // Retorna o JSON estático para não quebrar o seu "npm run dev"
       console.warn("⚠️ BX24 não detectado. Carregando dados estáticos (Local).");
-      resolve(dashboardJson as DashboardData);
+      resolve(dashboardJson as unknown as DashboardData);
     }
   });
 };
