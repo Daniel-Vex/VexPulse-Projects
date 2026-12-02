@@ -10,6 +10,7 @@ A prova técnica está preservada em [experiments/bitrix-local-static](experimen
 
 - [Fases de entrega](docs/fases.md)
 - [Metodologia de gestão v0.1](docs/metodologia-v0.1.md)
+- [TAP e plano inicial do VexProjects](docs/tap-planejamento-vexprojects.md)
 - [Planejamento com o TAP VEXNET](docs/planejamento-v0.1.md)
 - [Ficha do plano inicial do piloto](docs/modelos/plano-inicial.md)
 - [Ficha e critérios do primeiro piloto](docs/piloto.md)

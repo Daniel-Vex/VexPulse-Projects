@@ -1,6 +1,6 @@
 # Primeiro piloto da metodologia
 
-O piloto será um projeto novo aberto no VexProjects. A ficha será preenchida no painel na primeira entrega funcional. Use as seguintes perguntas para escolher um projeto que tenha escopo claro, um gestor disponível e um resultado que possa ser observado em poucas revisões.
+O piloto de uso será um projeto novo aberto no VexProjects. O [plano do produto VexProjects](tap-planejamento-vexprojects.md) descreve o trabalho de construção da ferramenta e é separado do projeto de negócio que servirá para validar o painel. A ficha será preenchida no painel na primeira entrega funcional. Use as seguintes perguntas para escolher um projeto que tenha escopo claro, um gestor disponível e um resultado que possa ser observado em poucas revisões.
 
 | Campo | Informação esperada na abertura |
 |---|---|
