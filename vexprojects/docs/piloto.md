@@ -20,6 +20,10 @@ O piloto será um projeto novo aberto no VexProjects. A ficha será preenchida n
 4. O gestor usa o projeto em duas revisões e registra os campos que ajudaram a decidir uma ação.
 5. No incremento de integração, comparar os IDs de tarefas do Bitrix24 com os exibidos pelo painel para as mesmas contas. Medir a cobertura de backlog e sprint somente quando esses dados fizerem parte da entrega.
 
+## Planejamento do piloto
+
+Após a autorização do planejamento, o gestor usa o [TAP VEXNET](planejamento-v0.1.md) e preenche a [ficha do plano inicial](modelos/plano-inicial.md) com a equipe. No incremento de planejamento, o patrocinador aprova ou devolve a proposta. Depois da aprovação, uma revisão deve preservar a consulta à versão anterior e registrar autor, data e justificativa.
+
 ## Evidência anterior
 
 No teste de 02/12/2026, o aplicativo local 300 leu as tarefas do projeto 316, migrado para Scrum. A conta de teste via o projeto e retornava zero tarefas. Após entrar como membro comum, ela retornou os mesmos 77 IDs únicos da conta administradora. Essa evidência cobre a consulta do projeto e de suas tarefas no recorte observado.

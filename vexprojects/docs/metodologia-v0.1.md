@@ -5,7 +5,7 @@ Proposta para o primeiro piloto. O método define pontos de decisão para a gest
 | Etapa | Registro mínimo | Decisão |
 |---|---|---|
 | Abertura | Problema ou oportunidade, resultado esperado, gestor e proposta de escopo | Autorizar o planejamento ou devolver o termo para ajuste |
-| Planejamento | Marcos, exclusões, critério de aceite, riscos, indicador de sucesso e estimativa de custo quando aplicável | Aprovar a linha de base e autorizar execução |
+| Planejamento | [TAP detalhado](planejamento-v0.1.md) com entregáveis, aceite, exclusões, marcos, riscos, capacidade, custo quando aplicável e indicador de sucesso | Aprovar a linha de base e autorizar execução ou devolver o plano para ajustes |
 | Execução | Data da revisão, próximo marco, situação, impedimentos, riscos e decisões pendentes | Ajustar o plano por mudança registrada ou seguir a linha aprovada |
 | Encerramento | Entrega aceita, pendências com responsável, custo final quando aplicável e lições | Registrar o aceite e definir o acompanhamento do benefício |
 

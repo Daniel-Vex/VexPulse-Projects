@@ -6,7 +6,7 @@ O primeiro piloto de metodologia começa com um projeto novo criado dentro do Ve
 |---|---|---|---|
 | 0. Fundação | Código da prova preservado, Git, documentação, política de segurança e proposta visual | Base identificada no Git e decisões acessíveis para revisão | Em revisão |
 | 1. Abertura | Criar e consultar um rascunho compartilhado no painel | A conta autorizada cria um projeto e consegue reabri-lo em outra sessão. A conta sem acesso é bloqueada pelo servidor. Há registro de criação e tratamento de duplicidade | Planejada |
-| 2. Planejamento | Termo aprovado, responsável, marcos, risco inicial e indicador de sucesso | Gestor e patrocinador completam o primeiro ciclo. A versão aprovada permanece consultável após uma mudança | Planejada |
+| 2. Planejamento | [Plano a partir do TAP](planejamento-v0.1.md) com entregas, aceite, marcos, riscos, capacidade, custos aplicáveis e indicador de sucesso | O gestor submete o plano e o patrocinador pode aprovar ou devolver. A versão aprovada permanece consultável após uma mudança | Planejada |
 | 3. Execução integrada | Vincular ou provisionar a execução no Bitrix24 após definir a regra de negócio | As duas contas enxergam somente as tarefas autorizadas. Uma falha de integração é mostrada como tal e pode ser repetida sem duplicar projeto ou tarefas | Planejada |
 | 4. Aprendizado | Revisar o piloto e decidir o próximo incremento | Evidência de uso, lacunas registradas e decisão sobre orçamento, programas ou portfólio | Planejada |
 
