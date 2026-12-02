@@ -4,6 +4,6 @@ import react from "@vitejs/plugin-react-swc";
 export default defineConfig({
   base: "./",
   plugins: [react()],
-  server: { host: "0.0.0.0" },
-  preview: { host: "0.0.0.0" },
+  server: { host: "127.0.0.1" },
+  preview: { host: "127.0.0.1" },
 });
