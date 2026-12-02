@@ -1,5 +1,7 @@
 # Desenvolvimento e versões
 
+Siga o [processo de mudanças](docs/processo-de-mudancas.md) em cada entrega, inclusive quando a alteração for apenas de documentação.
+
 - Trabalhe em branches `codex/vexprojects-*` ou em branches da equipe com escopo equivalente. Mantenha as mudanças do produto na pasta `vexprojects/`.
 - Revise o diff e faça commits pequenos com mensagens como `feat(vexprojects): salva rascunho de projeto`. Anexe ao PR a mudança, os critérios atendidos e as evidências de validação.
 - Atualize a metodologia, o glossário e as decisões técnicas quando mudar uma regra de negócio. O código e os documentos devem contar a mesma história.

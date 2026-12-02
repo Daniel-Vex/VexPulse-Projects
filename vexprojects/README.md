@@ -16,5 +16,6 @@ A prova técnica está preservada em [experiments/bitrix-local-static](experimen
 - [Identidade visual](design/README.md)
 - [Política de segurança](SECURITY.md)
 - [Como contribuir e publicar versões](CONTRIBUTING.md)
+- [Processo de mudanças: pasta, Git, servidor e Bitrix24](docs/processo-de-mudancas.md)
 
 O VexProjects ocupa esta pasta no repositório VexPulse Projects. Seus marcos usam tags com prefixo `vexprojects/`, a começar por `vexprojects/v0.0.1-prova-tecnica`.
