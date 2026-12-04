@@ -1,0 +1,8 @@
+/* VexProjects · paleta VEXNET de referência (manual da marca). O símbolo usa só --vp-azul e --vp-turquesa. */
+:root {
+  --vp-azul: #005BAA;      /* cor principal: ações, navegação ativa, símbolo */
+  --vp-turquesa: #09BBB5;  /* progresso confirmado, braço do marco no símbolo */
+  --vp-azul-claro: #70A6FF;  /* referência, planos, estados informativos */
+  --vp-coral: #FF5757;    /* erro, risco crítico */
+  --vp-laranja: #FFAB57; /* atenção, decisão pendente */
+}

@@ -1,6 +1,12 @@
 # Identidade visual do VexProjects
 
-O VexProjects herda a linguagem visual do VexPulse Projects: superfícies claras, azul para ações e tabelas com densidade suficiente para acompanhamento. O ponto focal da abertura é a relação entre o resultado esperado, o gestor e a próxima decisão.
+Esta pasta define a linguagem visual do VexProjects: interface clara, paleta VEXNET e informação organizada para acompanhar resultado, responsável e próxima decisão. O VexPulse Projects serve como referência de interface; a identidade do VexProjects está sendo desenvolvida como uma direção própria.
+
+## Direção de identidade em avaliação
+
+O kit [Identidade visual v1.0](identidade/README.md) apresenta o conceito “01 · Paralelo exato”, com símbolo V bicolor e assinaturas. É uma **proposta para avaliação do PMO**, ainda sem aprovação formal nem busca de anterioridade. O símbolo sugere V, mas não mostra o P com clareza; confirmar se isso atende ao briefing antes de aprovar. Até lá, não substituir a marca atual do produto por esse kit.
+
+[Abrir o guia de uso](identidade/guia-de-uso.png) · [Arquivos exportados](identidade/)
 
 ## Paleta VEXNET
 
@@ -16,7 +22,7 @@ Use as cores de apoio em indicadores e fundos com texto escuro ou tons funcionai
 
 ## Tipografia e assinatura
 
-O manual da VEXNET prevê Gotham Rounded. Para o produto, adotar a fonte de marca somente quando houver arquivo licenciado para web. A direção inicial usa Inter com fontes de sistema como fallback, em pesos regulares e semibold para dados e títulos. O protótipo usa o [símbolo branco oficial](assets/x-vex.png) sobre fundo azul. Preserve proporção, cor e área de proteção. `VexProjects` é o nome do produto em texto separado.
+O manual da VEXNET prevê Gotham Rounded. Para o produto, adotar a fonte de marca somente quando houver arquivo licenciado para web. A direção inicial usa Inter com fontes de sistema como fallback, em pesos regulares e semibold para dados e títulos. O protótipo usa o [símbolo branco oficial](assets/x-vex.png) sobre fundo azul até a aprovação da identidade própria. Preserve proporção, cor e área de proteção. `VexProjects` é o nome do produto em texto separado.
 
 ## Primeira tela
 

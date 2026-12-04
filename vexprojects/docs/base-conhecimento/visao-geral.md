@@ -8,6 +8,10 @@ Este resumo operacional complementa o [overview do produto](../overview-do-produ
 
 A prova técnica de leitura de projetos e tarefas no Bitrix24 foi concluída. A metodologia inicial e a interface de abertura estão documentadas. A primeira versão funcional de abertura compartilhada será validada com um projeto novo criado pelo painel.
 
+## Identidade visual
+
+O kit “01 · Paralelo exato” v1.0 está disponível em `design/identidade/` como **proposta para avaliação do PMO**. A aprovação formal e a busca de anterioridade ainda estão pendentes; portanto, o kit não está liberado para substituir a marca atual do produto nem para registro. O [guia visual](../../design/identidade/guia-de-uso.png) registra cores, contrastes, tamanhos e aplicações. O símbolo comunica V; confirmar se a ausência de um P explícito atende ao briefing. Até a aprovação, o protótipo continua usando o símbolo oficial da VEXNET.
+
 ## Fluxo de trabalho
 
 1. Abertura: registre o nome do projeto, o resultado esperado e o gestor. Complete o termo antes de aprovar a abertura.
