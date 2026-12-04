@@ -62,3 +62,13 @@ No detalhe de **Evolução do portal do cliente**, abra **Tarefas do projeto** e
 O avatar abre o perfil de demonstração. O botão de lua ou sol alterna o tema na mesma tela e tem área de 44 × 44 px. Na implementação, o controle precisa de nome acessível que indique a ação, como “Ativar tema claro”. Os 19 estados de tela têm versões clara e escura no Figma.
 
 [Portfólios](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-163) · [Programas](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-580) · [Nova tarefa](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-4710) · [Perfil](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-5825)
+
+## Revisão 0.5 — cadastro e vínculos
+
+O protótipo ganhou formulários em temas claro e escuro para criar portfólios e programas, associar projetos a programas e cadastrar orçamento, risco e indicador de sucesso. O portfólio recebe objetivo estratégico, patrocinador, responsável e ciclo; o programa recebe seu portfólio pai e benefício esperado. A seleção de projetos demonstra associação múltipla. O orçamento separa aprovado, previsão e realizado. O risco registra probabilidade, impacto, responsável e resposta. O indicador separa unidade, sentido desejado, linha de base, atual e meta, além da frequência e fonte.
+
+As telas mantêm o grid desktop anterior e mostram apenas a interface VexProjects. Ações e dados são protótipos estáticos: não navegam entre frames, não persistem registros e não implementam integração com o Bitrix24. O arquivo de design e as quatro prévias exportadas estão listados em [design/README.md](../../design/README.md).
+
+[Criar portfólio — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-8) · [Criar portfólio — escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-193) · [Criar programa — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-379) · [Criar programa — escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-571)
+
+[Vincular projetos — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-764) · [Orçamento — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1097) · [Risco — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1532) · [Indicador — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1933)

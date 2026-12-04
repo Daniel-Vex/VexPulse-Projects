@@ -61,3 +61,22 @@ No detalhe de **Evolução do portal do cliente**, abra **Tarefas do projeto** e
 O avatar abre o perfil de demonstração. O botão de lua ou sol alterna o tema na mesma tela e tem área de 44 × 44 px. Na implementação, o controle precisa de nome acessível que indique a ação, como “Ativar tema claro”. Os 19 estados de tela têm versões clara e escura no Figma.
 
 [Portfólios](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-163) · [Programas](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-580) · [Nova tarefa](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-4710) · [Perfil](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-5825)
+
+## Revisão 0.5 — cadastro de portfólios, programas e controles
+
+Foram acrescentados seis formulários em versões clara e escura, na mesma moldura desktop de 1600 × 1000 px e na mesma área útil de 1280 px. O cabeçalho, a navegação do produto, os campos, o cartão de orientação e os botões mantêm os eixos e espaçamentos da grade anterior. As listas exibem ações correspondentes aos novos fluxos. O alternador por ícone permanece no cabeçalho de cada tela.
+
+### Formulários cobertos
+
+| Fluxo | Campos principais | Claro | Escuro |
+|---|---|---|---|
+| Criar portfólio | Nome, objetivo estratégico, patrocinador, responsável, período e critério de priorização | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-8) · [PNG](mockups/cadastrar-portfolio-claro-v0.5.png) | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-193) · [PNG](mockups/cadastrar-portfolio-escuro-v0.5.png) |
+| Criar programa | Portfólio pai, benefício esperado, patrocinador, gerente e período | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-379) | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-571) |
+| Vincular projetos | Programa e seleção múltipla de projetos, com responsável e orçamento de referência | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-764) | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-930) |
+| Registrar orçamento | Contexto, aprovado, previsão, realizado, período e justificativa | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1097) · [PNG](mockups/cadastrar-orcamento-claro-v0.5.png) | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1314) |
+| Registrar risco | Contexto, categoria, probabilidade, impacto, responsável, revisão e resposta | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1532) | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1732) |
+| Cadastrar indicador de sucesso | Contexto, unidade, sentido, linha de base, valor atual, meta, frequência, responsável e fonte | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1933) | [Abrir](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-2147) · [PNG](mockups/cadastrar-indicador-escuro-v0.5.png) |
+
+O formulário de orçamento distingue a linha de base aprovada, a previsão ao término e o realizado. O risco solicita resposta e responsável para permitir revisão periódica. O indicador explicita unidade e sentido desejado e separa linha de base, medição atual e meta. A seleção de projetos no programa mostra valores de demonstração e não altera os registros existentes.
+
+Os frames e botões descrevem o fluxo, mas o Figma MCP usado nesta sessão não oferece gravação de interações de protótipo. Portanto, as ações **Cancelar**, **Criar**, **Vincular** e **Salvar** são controles visuais e ainda não navegam nem persistem dados. Os valores, pessoas e projetos mostrados são demonstrativos. Esta revisão não modifica a aplicação funcional nem define integração, permissões ou modelo de dados.
