@@ -2,7 +2,7 @@
 
 **Data da decisão:** 4 de dezembro de 2026
 
-**Estado:** logo oficial adotado pelo PMO; mockup e aplicação na interface ainda não iniciados.
+**Estado:** logo oficial adotado; mockup estático da visão geral criado no Figma; implementação funcional e revisão do PMO pendentes.
 
 ## Decisão registrada
 
@@ -12,21 +12,21 @@ A busca de anterioridade no INPI e em outras bases não foi feita. Isso não imp
 
 ## Objetivo do trabalho restante
 
-Levar a identidade aprovada ao layout e à interface do VexProjects, mantendo a leitura clara dentro do Bitrix24 e preparando os principais fluxos de gestão de projetos, programas e portfólios.
+Levar a identidade aprovada ao VexProjects, com interface própria do produto, sem elementos visuais do Bitrix24. Preparar os principais fluxos de gestão de projetos, programas e portfólios.
 
 ## Fases propostas
 
-### 1. Mockup do layout no Figma
+### 1. Mockup inicial do layout no Figma — concluído
 
-Criar o mockup da aplicação VexProjects no arquivo Figma existente, como layout de produto — não como modal de diálogo.
+O mockup inicial é um layout estático do produto — não um modal de diálogo nem um fluxo funcional.
 
-- Começar pela **Visão geral do portfólio**, com navegação para Portfólios, Programas, Projetos, Orçamentos, Riscos e Indicadores.
-- Mostrar o contexto Bitrix24 no shell da aplicação e usar o logo oficial do VexProjects nas variantes adequadas.
-- Usar dados de demonstração identificados como tais; não incluir dados reais de projetos na arte de apresentação.
-- Considerar o fluxo de abertura de projeto e os detalhes do projeto como telas seguintes, sem tentar resolver todos os módulos em uma única tela.
-- Usar o MVP e as referências Figma já ligadas em `design/README.md` como ponto de partida visual.
+- A tela mostra a **Visão geral do portfólio** e os módulos Portfólios, Programas, Projetos, Orçamentos, Riscos e Indicadores. Os itens de navegação são visuais, sem comportamento implementado.
+- A tela usa somente a identidade do VexProjects: sem nome, logo, barra, status de conexão ou componentes visuais do Bitrix24. Aplica a marca oficial do produto na variante adequada.
+- Foram usados dados de demonstração identificados como tais; não há dados reais de projetos na arte de apresentação.
+- O fluxo de abertura de projeto e os detalhes do projeto permanecem como telas seguintes, fora do escopo deste mockup.
+- O MVP e as referências Figma listadas em `design/README.md` serviram como ponto de partida visual.
 
-**Saída:** tela principal e primeiro fluxo navegável, preparados para revisão do PMO antes da implementação.
+**Saída:** tela estática da visão geral pronta para revisão do PMO. O mockup não representa um fluxo navegável nem uma implementação.
 
 ### 2. Sistema visual da interface
 
@@ -40,9 +40,9 @@ Criar o mockup da aplicação VexProjects no arquivo Figma existente, como layou
 ### 3. Revisão do mockup e requisitos de uso
 
 - Revisar o layout com o PMO e representantes dos perfis gestor e colaborador.
-- Confirmar hierarquia, informação visível por perfil, navegação, busca, estados vazios, carregamento, erro e acesso a tarefas do Bitrix24.
-- Verificar comportamento na área embutida do Bitrix24 e em larguras menores.
-- Rever orçamento, riscos e indicadores de sucesso como objetos de gestão do VexProjects, mantendo a integração com projetos e tarefas do Bitrix.
+- Confirmar hierarquia, informação por perfil, navegação, busca, estados vazios, carregamento, erro e apresentação das tarefas integradas como informação do VexProjects, sem marca ou chrome do Bitrix24.
+- Verificar ajuste ao contêiner onde o produto será aberto e comportamento em larguras menores, mantendo a interface exclusivamente VexProjects.
+- Rever orçamento, riscos e indicadores como objetos de gestão do VexProjects. A sincronização técnica com tarefas e projetos do Bitrix é uma regra de integração, não um elemento visual do painel.
 
 **Saída:** mockup aprovado e requisitos da primeira implementação registrados.
 
@@ -57,7 +57,7 @@ Criar o mockup da aplicação VexProjects no arquivo Figma existente, como layou
 
 ### 5. Validação de interface e aplicações
 
-- Conferir assinaturas e ícones em fundos claros, escuros e azuis, tamanhos mínimos, navegação dentro do Bitrix24 e navegadores suportados.
+- Conferir assinaturas e ícones em fundos claros, escuros e azuis, tamanhos mínimos, abertura no contêiner hospedeiro e navegadores suportados, sem incorporar elementos visuais do hospedeiro ao painel.
 - Verificar contraste, zoom, teclado, foco, estados e leitura sem depender somente da cor.
 - Testar impressão/CMYK e aplicações fotográficas antes de produzir materiais impressos ou institucionais.
 - Fazer busca de anterioridade antes de iniciar eventual registro da marca.
@@ -66,12 +66,21 @@ Criar o mockup da aplicação VexProjects no arquivo Figma existente, como layou
 
 ## Critérios de aceite do mockup
 
-1. A tela principal representa gestão de portfólio e encaminha claramente para projetos, programas, orçamento, riscos e indicadores.
+1. A tela apresenta a visão do portfólio e deixa claros os módulos de projetos, programas, orçamento, riscos e indicadores; a navegação ainda é estática.
 2. A marca oficial é aplicada sem distorção e com a variante prevista para cada fundo; o nome é omitido quando não puder ser lido no tamanho disponível.
 3. A interface usa a paleta VEXNET, mantém texto legível e identifica status com texto além da cor.
-4. O layout mostra que o produto é acessado pelo Bitrix24, sem sugerir que o mockup já está integrado ou persistindo dados.
+4. A tela usa somente a identidade visual do VexProjects; não mostra marca, chrome ou status do Bitrix24. O mockup estático não sugere integração ou persistência já implementadas.
 5. Os perfis e as permissões mostrados no mockup correspondem a requisitos confirmados; itens ainda indefinidos aparecem como decisão pendente.
 6. O mockup é revisado antes de começar a implementação correspondente.
+
+## Registro do mockup da visão geral
+
+- **Figma:** [VexProjects · Painel do portfólio](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9).
+- **Dimensão:** frame de 1600 × 1000 px, com camadas nativas editáveis.
+- **Conteúdo:** navegação VexProjects, KPIs de orçamento e risco, tabela de projetos e revisão de riscos e indicadores de sucesso, com dados demonstrativos.
+- **Identidade:** assinatura oficial do produto, paleta VEXNET e tipografia Inter. Nenhum elemento visual do Bitrix24 aparece no painel.
+- **QA visual:** hierarquia e legibilidade conferidas na captura; contraste verificado nos estados apresentados. O turquesa claro da paleta fica restrito a acentos sem texto pequeno; progresso e estados usam tons escuros para manter contraste.
+- **Limites:** é uma composição estática. Não valida responsividade, navegação, interação, integração, persistência, autorização nem uso com participantes.
 
 ## Decisões que continuam abertas
 
@@ -81,6 +90,6 @@ Criar o mockup da aplicação VexProjects no arquivo Figma existente, como layou
 - **Entrega:** prazo, responsável de implementação, custo e ambiente de validação ainda não foram definidos; este plano não presume esses valores.
 - **Registro da marca:** fazer a busca de anterioridade e obter orientação apropriada antes de protocolar o pedido.
 
-## Registro da próxima mudança
+## Próxima mudança
 
-O mockup no Figma é a próxima entrega visual. Depois da revisão, registrar escopo aprovado, decisões pendentes, telas incluídas e revisão do Figma no histórico do projeto antes de aplicar o desenho ao painel.
+Revisar o mockup com o PMO, definir os ajustes e completar os estados responsivos e os fluxos prioritários antes de atualizar a interface funcional. Registrar as decisões e a revisão do Figma no histórico do projeto.

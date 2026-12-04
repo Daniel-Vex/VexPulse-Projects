@@ -4,7 +4,7 @@ Esta pasta define a linguagem visual do VexProjects: interface clara, paleta VEX
 
 ## Logo oficial
 
-O PMO adotou oficialmente em 4 de dezembro de 2026 o símbolo “01 · Paralelo exato” e o kit v1.0 de assinaturas e ícones para uso no VexProjects. O desenho comunica V, sem tentar formar um P; essa foi a solução aprovada. Consulte o [kit e suas regras de uso](identidade/README.md) e o [guia visual](identidade/guia-de-uso.png). A busca de anterioridade segue pendente e será necessária antes de solicitar registro. O mockup e a aplicação na interface ainda estão planejados.
+O PMO adotou oficialmente em 4 de dezembro de 2026 o símbolo “01 · Paralelo exato” e o kit v1.0 de assinaturas e ícones para uso no VexProjects. O desenho comunica V, sem tentar formar um P; essa foi a solução aprovada. Consulte o [kit e suas regras de uso](identidade/README.md) e o [guia visual](identidade/guia-de-uso.png). A busca de anterioridade segue pendente e será necessária antes de solicitar registro. O mockup visual da visão geral foi criado no Figma; a interface funcional ainda não foi alterada.
 
 [Arquivos oficiais da identidade](identidade/)
 
@@ -22,12 +22,14 @@ Use as cores de apoio em indicadores e fundos com texto escuro ou tons funcionai
 
 ## Tipografia e assinatura
 
-O wordmark oficial v1.0 usa Quicksand Bold em contornos; Gotham Rounded permanece uma possibilidade se houver arquivo licenciado. Na interface, a direção inicial usa Inter com fontes de sistema como fallback, em pesos regulares e semibold para dados e títulos. O protótipo ainda usa o [símbolo branco oficial da VEXNET](assets/x-vex.png); a troca para os assets oficiais do VexProjects será parte da implementação planejada. Preserve proporção, cor e área de proteção. `VexProjects` é o nome do produto em texto separado.
+O wordmark oficial v1.0 usa Quicksand Bold em contornos; Gotham Rounded permanece uma possibilidade se houver arquivo licenciado. Na interface, a direção inicial usa Inter com fontes de sistema como fallback, em pesos regulares e semibold para dados e títulos. O mockup do Figma usa o símbolo e a assinatura oficiais do VexProjects. O protótipo funcional existente não foi alterado e ainda usa o [símbolo branco oficial da VEXNET](assets/x-vex.png). Preserve proporção, cor e área de proteção. `VexProjects` é o nome do produto em texto separado.
 
 O plano de mockup, aplicação e validação está em [plano de identidade e interface](plano-de-identidade-e-interface.md).
 
-## Primeira tela
+## Mockup da visão geral do portfólio
 
-O painel lista projetos abertos, mostra fase e gestor e dá acesso direto a **Novo projeto**. A abertura solicita nome, resultado esperado e gestor. O usuário salva como rascunho. Aprovação, planejamento detalhado e vínculo de execução são etapas posteriores. Em largura pequena, os campos e as informações de contexto ficam em uma única coluna.
+O painel apresenta exclusivamente o VexProjects. Não exibe nome, logo, barra, status de conexão nem outros componentes visuais do Bitrix24. A integração com o Bitrix pode existir nos bastidores, mas não compõe a identidade ou o conteúdo visual da interface.
 
-[Abertura de projeto no Figma](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=2-18) · [Paleta e tipografia no Figma](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=2-67)
+O frame de 1600 × 1000 px reúne navegação do produto, resumo do portfólio, projetos, orçamento, riscos e indicadores. Os dados são demonstrativos. O mockup é estático: não comprova persistência, integração, permissões ou navegação funcional. A interface funcional não foi modificada.
+
+[Visão geral do portfólio no Figma](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Captura PNG](mockups/visao-geral-portfolio-v0.1.png) · [Paleta e tipografia no Figma](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=2-67)

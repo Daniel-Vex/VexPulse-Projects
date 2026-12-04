@@ -6,13 +6,13 @@ Este resumo operacional complementa o [overview do produto](../overview-do-produ
 
 ## Situação atual
 
-A prova técnica de leitura de projetos e tarefas no Bitrix24 foi concluída. A metodologia inicial e a interface de abertura estão documentadas. A primeira versão funcional de abertura compartilhada será validada com um projeto novo criado pelo painel.
+A prova técnica de leitura de projetos e tarefas do Bitrix24 foi concluída. O mockup estático da visão geral foi criado no Figma com identidade exclusiva do VexProjects, sem logo, barra, nome ou status visual do Bitrix24. O desenho não comprova integração, persistência nem controle de acesso; a interface funcional continua pendente.
 
 ## Identidade visual
 
-O PMO adotou oficialmente o logo “01 · Paralelo exato” e o kit v1.0 de assinaturas e ícones para uso no VexProjects em 4 de dezembro de 2026. O símbolo comunica V e não forma um P; essa solução foi aceita para a versão atual. O [guia de uso](../../design/identidade/guia-de-uso.png) traz as versões, cores, contrastes, tamanhos e aplicações. A busca de anterioridade ainda não foi feita; a adoção interna não libera registro ou alegação de exclusividade. O mockup e a aplicação do logo no painel estão planejados como próximos passos.
+O PMO adotou oficialmente o logo “01 · Paralelo exato” e o kit v1.0 de assinaturas e ícones para uso no VexProjects em 4 de dezembro de 2026. O símbolo comunica V e não forma um P; essa solução foi aceita para a versão atual. O [guia de uso](../../design/identidade/guia-de-uso.png) traz as versões, cores, contrastes, tamanhos e aplicações. A busca de anterioridade ainda não foi feita; a adoção interna não libera registro ou alegação de exclusividade. A identidade já está aplicada ao mockup estático do Figma; o painel funcional continua sem essa atualização.
 
-O sequenciamento do mockup, da aplicação e das validações está no [plano de identidade e interface](../../design/plano-de-identidade-e-interface.md).
+O [plano de identidade e interface](../../design/plano-de-identidade-e-interface.md) registra o mockup, os critérios de revisão e as próximas etapas. A integração técnica com o Bitrix é tratada nos bastidores e não deve introduzir marca ou controles visuais do Bitrix no painel.
 
 ## Fluxo de trabalho
 
