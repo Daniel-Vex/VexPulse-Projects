@@ -15,7 +15,7 @@ O Bitrix24 continua aplicando os escopos do webhook e as permissões do usuário
 - Dependências e lockfile: `tools/bitrix-webhook-mcp/package.json` e `package-lock.json`.
 - Nome da credencial genérica: `Bitrix-webhook-mcp`.
 - Nome de usuário esperado na credencial: `BitrixMCP`.
-- Registro global do Codex: `vexprojects-bitrix`.
+- Registro global do Codex: `bitrix-webhook`.
 
 O PowerShell lê a credencial com a API do Windows Credential Manager e entrega a URL ao processo Node apenas no ambiente do processo em execução. O endereço não é salvo no `config.toml`, no repositório, em argumentos de linha de comando ou em logs. O servidor verifica HTTPS e o host `vexnet.bitrix24.com.br`, remove a variável de ambiente ao iniciar e mascara o token caso ele apareça em uma resposta.
 
@@ -43,7 +43,7 @@ Para consultar projetos, use `sonet_group.get`; para criar um projeto, `sonet_gr
 Pré-requisitos: Node.js 20 ou superior, PowerShell e a credencial genérica configurada no Windows Credential Manager. Instale as dependências na pasta desta integração com `npm ci` e registre ou atualize o servidor no Codex:
 
 ```powershell
-codex mcp add vexprojects-bitrix -- powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "<caminho-do-repositorio>\vexprojects\tools\bitrix-webhook-mcp\start-bitrix-mcp.ps1"
+codex mcp add bitrix-webhook -- powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "<caminho-do-repositorio>\vexprojects\tools\bitrix-webhook-mcp\start-bitrix-mcp.ps1"
 ```
 
 Confira o registro com `codex mcp list`. A configuração MCP do Codex CLI também é usada pelo Codex Desktop. Para descobrir a conexão dentro de uma conversa já aberta, reinicie o Codex ou abra uma conversa nova depois do registro.

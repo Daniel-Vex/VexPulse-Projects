@@ -25,6 +25,6 @@ A pasta do servidor `/home/vexnet/projetos-processos/VexProjects` espelha a árv
 
 ## MCP local do Codex para Bitrix24
 
-O Codex deste usuário tem o MCP global `vexprojects-bitrix`, que usa o webhook salvo no Windows Credential Manager. A ferramenta `bitrix_rest_call` aceita qualquer método REST permitido pelo Bitrix24 e pela conta proprietária do webhook. Métodos documentados em `/rest/` usam a rota `standard`; métodos documentados em `/rest/api/`, como `note.document.get` e `note.document.update`, usam `routeFamily: "api"`. A chamada genérica pode ler, criar, alterar ou excluir conforme as permissões do Bitrix. O MCP oficial `bitrix-actions` continua separado e inalterado.
+O MCP `bitrix-webhook` está configurado globalmente no perfil do Codex e pode ser usado nos projetos deste usuário. Ele usa o webhook salvo no Windows Credential Manager. A ferramenta `bitrix_rest_call` aceita qualquer método REST permitido pelo Bitrix24 e pela conta proprietária do webhook. Métodos documentados em `/rest/` usam a rota `standard`; métodos documentados em `/rest/api/`, como `note.document.get` e `note.document.update`, usam `routeFamily: "api"`. A chamada genérica pode ler, criar, alterar ou excluir conforme as permissões do Bitrix. O MCP oficial `bitrix-actions` continua separado e inalterado.
 
 O MCP roda localmente no Codex e não é parte do aplicativo VexProjects. A URL do webhook não deve ser copiada para o repositório, o `config.toml`, o navegador ou o aplicativo. A revisão inicial está registrada no Git e nesta Base de Conhecimento.

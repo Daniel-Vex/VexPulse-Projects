@@ -109,7 +109,7 @@ async function callBitrix(method, parameters = {}, routeFamily = "standard") {
 
 function createServer() {
   const server = new McpServer({
-    name: "vexprojects-bitrix-webhook",
+    name: "bitrix-webhook",
     version: "1.0.0",
   });
 

@@ -1,5 +1,5 @@
 {
-  "name": "vexprojects-bitrix-webhook-mcp",
+  "name": "bitrix-webhook-mcp",
   "private": true,
   "type": "module",
   "engines": {
