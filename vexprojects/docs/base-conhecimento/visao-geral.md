@@ -2,6 +2,8 @@
 
 O VexProjects é a iniciativa da VEXNET para apoiar a gestão de projetos, programas e portfólios. O Bitrix24 reúne a identidade dos colaboradores e as tarefas de execução. A gestão do projeto começa no VexProjects, com o registro de objetivo, responsável e resultado esperado.
 
+Este resumo operacional complementa o [overview do produto](../overview-do-produto.md), preparado para contextualizar decisões de produto e design.
+
 ## Situação atual
 
 A prova técnica de leitura de projetos e tarefas no Bitrix24 foi concluída. A metodologia inicial e a interface de abertura estão documentadas. A primeira versão funcional de abertura compartilhada será validada com um projeto novo criado pelo painel.
