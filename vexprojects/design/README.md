@@ -51,3 +51,13 @@ O botão **Tema escuro** no cabeçalho alterna a aparência da tela atual. **Tem
 **Ver todos os projetos** abre a lista. A primeira linha abre o detalhe do projeto de demonstração. **Novo projeto** abre o formulário. O fluxo foi desenhado e conferido no Figma para desktop.
 
 [Portfólio claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Portfólio escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=41-334) · [Lista de projetos](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=41-73)
+
+## Revisão 0.4 — portfólios, programas, tarefas e perfil
+
+O menu lateral abre as sete áreas do protótipo desktop. A partir de Portfólios, selecione **Portfólio estratégico**, abra um dos dois programas e selecione um projeto. A distribuição do orçamento usa os valores aprovados dos projetos vinculados. Orçamentos, Riscos e Indicadores apresentam os dados de demonstração consolidados.
+
+No detalhe de **Evolução do portal do cliente**, abra **Tarefas do projeto** e **Nova tarefa**. O formulário de exemplo apresenta título, responsável, prazo e critério de conclusão. **Criar tarefa** abre o detalhe simulado e **Ver tarefas** exibe a lista com a nova linha. A edição de campos, a persistência e a sincronização são etapas de implementação.
+
+O avatar abre o perfil de demonstração. O botão de lua ou sol alterna o tema na mesma tela e tem área de 44 × 44 px. Na implementação, o controle precisa de nome acessível que indique a ação, como “Ativar tema claro”. Os 19 estados de tela têm versões clara e escura no Figma.
+
+[Portfólios](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-163) · [Programas](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-580) · [Nova tarefa](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-4710) · [Perfil](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=43-5825)
