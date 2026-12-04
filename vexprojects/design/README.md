@@ -41,3 +41,13 @@ No portfólio, cabeçalho e linhas compartilham seis colunas, com 12 px entre as
 No protótipo desktop, **Novo projeto** abre o formulário de nome, resultado esperado e gestor. A primeira linha da tabela abre o detalhe de **Evolução do portal do cliente**, com orçamento, prazo, progresso, indicador e riscos. **Cancelar** e **Visão geral** permitem voltar ao portfólio. A navegação é demonstrativa e o salvamento do rascunho segue previsto para a implementação.
 
 [Portfólio](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Novo projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-8) · [Detalhe do projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-266)
+
+## Revisão 0.3 — grade do portfólio e temas
+
+A busca, o título e a tabela começam no mesmo eixo. A área de conteúdo tem 1280 px no desenho de desktop. Quatro cartões de 308 px formam a primeira linha de indicadores. Riscos e indicadores de sucesso ocupam dois cartões de 632 × 230 px abaixo da tabela, com 16 px de intervalo.
+
+O botão **Tema escuro** no cabeçalho alterna a aparência da tela atual. **Tema claro** retorna à aparência inicial. O protótipo mantém o tema ao navegar entre portfólio, lista, abertura e detalhe. A preferência entre sessões pertence à implementação futura.
+
+**Ver todos os projetos** abre a lista. A primeira linha abre o detalhe do projeto de demonstração. **Novo projeto** abre o formulário. O fluxo foi desenhado e conferido no Figma para desktop.
+
+[Portfólio claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Portfólio escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=41-334) · [Lista de projetos](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=41-73)
