@@ -60,8 +60,15 @@ function redact(value) {
   return value;
 }
 
-async function callBitrix(method, parameters = {}) {
-  const endpoint = new URL(`${method}.json`, webhookBase);
+async function callBitrix(method, parameters = {}, routeFamily = "standard") {
+  const methodBase =
+    routeFamily === "api"
+      ? webhookBase.replace(/\/rest\/(?!api\/)/, "/rest/api/")
+      : webhookBase.replace(/\/rest\/api\//, "/rest/");
+  const endpoint = new URL(
+    routeFamily === "api" ? method : `${method}.json`,
+    methodBase,
+  );
   let response;
   let payload;
 
@@ -119,6 +126,12 @@ function createServer() {
           .max(128)
           .regex(/^[A-Za-z][A-Za-z0-9_.]*$/)
           .describe("Bitrix24 REST method, for example tasks.task.list"),
+        routeFamily: z
+          .enum(["standard", "api"])
+          .optional()
+          .describe(
+            "REST route family: standard uses /rest/; api uses /rest/api/. Follow the endpoint shown in the method documentation.",
+          ),
         parameters: z
           .record(z.string(), z.unknown())
           .optional()
@@ -130,7 +143,8 @@ function createServer() {
         openWorldHint: true,
       },
     },
-    async ({ method, parameters }) => callBitrix(method, parameters ?? {}),
+    async ({ method, parameters, routeFamily }) =>
+      callBitrix(method, parameters ?? {}, routeFamily ?? "standard"),
   );
 
   server.registerTool(

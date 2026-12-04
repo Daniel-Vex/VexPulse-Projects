@@ -21,11 +21,14 @@ O PowerShell lê a credencial com a API do Windows Credential Manager e entrega 
 
 ## Como chamar
 
-Use `bitrix_rest_call` com o nome do método Bitrix e o objeto de parâmetros documentado para aquele método. Por exemplo, para listar tarefas:
+Use `bitrix_rest_call` com o nome do método Bitrix e o objeto de parâmetros documentado para aquele método. O campo opcional `routeFamily` escolhe a rota usada pela documentação: `standard` para `/rest/` (padrão) e `api` para `/rest/api/`.
+
+Exemplo de listagem de tarefas pela rota padrão:
 
 ```json
 {
   "method": "tasks.task.list",
+  "routeFamily": "standard",
   "parameters": {
     "filter": { "GROUP_ID": 316 },
     "select": ["ID", "TITLE", "STATUS", "RESPONSIBLE_ID"]
@@ -33,7 +36,7 @@ Use `bitrix_rest_call` com o nome do método Bitrix e o objeto de parâmetros do
 }
 ```
 
-Para consultar projetos, use `sonet_group.get`; para criar um projeto, `sonet_group.create`; para criar tarefa, `tasks.task.add`. Os nomes e parâmetros variam conforme os métodos da API. A documentação oficial de cada método é a referência para compor a chamada.
+Para consultar projetos, use `sonet_group.get`; para criar um projeto, `sonet_group.create`; para criar tarefa, `tasks.task.add`. Para atualizar a Base de Conhecimento, os métodos `note.document.get` e `note.document.update` usam `routeFamily: "api"` conforme a documentação atual. Os nomes e parâmetros variam conforme os métodos da API. A documentação oficial de cada método é a referência para compor a chamada.
 
 ## Instalação e atualização
 
@@ -61,5 +64,7 @@ O MCP oficial `bitrix-actions` é independente e permanece inalterado. Se o webh
 - [Bitrix24 REST: `sonet_group.get`](https://apidocs.bitrix24.com/api-reference/sonet-group/sonet-group-get.html)
 - [Bitrix24 REST: `sonet_group.create`](https://apidocs.bitrix24.com/api-reference/sonet-group/sonet-group-create.html)
 - [Bitrix24 REST: `tasks.task.list`](https://apidocs.bitrix24.com/api-reference/tasks/tasks-task-list.html)
+- [Bitrix24 REST: `note.document.get`](https://apidocs.bitrix24.com/api-reference/note/document/note-document-get.html)
+- [Bitrix24 REST: `note.document.update`](https://apidocs.bitrix24.com/api-reference/note/document/note-document-update.html)
 - [Codex: Docs MCP e configuração compartilhada CLI/Desktop](https://developers.openai.com/learn/docs-mcp)
 - [MCP TypeScript SDK: stdio](https://github.com/modelcontextprotocol/typescript-sdk/blob/main/docs/serving/stdio.md)
