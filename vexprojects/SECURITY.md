@@ -24,3 +24,7 @@ Tratar como bloqueador do piloto: acesso entre usuários, projetos ou portais se
 O experimento em `experiments/bitrix-local-static/` demonstra leitura e guarda apenas exemplos na persistência local. O servidor de desenvolvimento usa loopback nesta branch. O snapshot histórico da prova técnica escuta em todas as interfaces. Os controles desta política para a próxima versão ainda precisam de implementação e evidência, inclusive com contas de papéis diferentes.
 
 Referências: [Autorização OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) e [Logs OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html).
+
+## MCP local do Codex
+
+O conector local documentado em [MCP global Bitrix24 para o Codex](docs/integracoes/mcp-bitrix-webhook.md) usa uma credencial pessoal do Windows e pode chamar qualquer método REST disponível para o webhook. Ele é uma ferramenta administrativa do usuário, não parte do aplicativo web. O endereço do webhook não pode ser enviado ao navegador, incorporado no aplicativo VexProjects ou reutilizado como autorização de colaboradores. O risco e o alcance das operações são os escopos do webhook somados às permissões do usuário no Bitrix24.

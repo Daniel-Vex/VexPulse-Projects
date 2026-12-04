@@ -15,6 +15,7 @@ A prova técnica está preservada em [experiments/bitrix-local-static](experimen
 - [Ficha do plano inicial do piloto](docs/modelos/plano-inicial.md)
 - [Ficha e critérios do primeiro piloto](docs/piloto.md)
 - [Limites da integração](docs/adr/0001-fontes-de-dados-e-integracao.md)
+- [MCP local do Codex para a API Bitrix24](docs/integracoes/mcp-bitrix-webhook.md)
 - [Glossário](GLOSSARY.md)
 - [Identidade visual](design/README.md)
 - [Política de segurança](SECURITY.md)
