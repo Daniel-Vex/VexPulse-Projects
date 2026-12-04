@@ -4,7 +4,7 @@ O VexProjects é a iniciativa da VEXNET para apoiar a gestão de projetos, progr
 
 Este resumo operacional complementa o [overview do produto](../overview-do-produto.md) e o [prompt de identidade visual](../../design/prompt-claude-identidade-visual.md), preparados para contextualizar decisões de produto e design.
 
-## Situação atual
+## Situação na revisão 0.1
 
 A prova técnica de leitura de projetos e tarefas do Bitrix24 foi concluída. O mockup estático da visão geral foi criado no Figma com identidade exclusiva do VexProjects, sem logo, barra, nome ou status visual do Bitrix24. O desenho não comprova integração, persistência nem controle de acesso; a interface funcional continua pendente.
 
@@ -34,3 +34,11 @@ A pasta do servidor `/home/vexnet/projetos-processos/VexProjects` espelha a árv
 O MCP `bitrix-webhook` está configurado globalmente no perfil do Codex e pode ser usado nos projetos deste usuário. Ele usa o webhook salvo no Windows Credential Manager. A ferramenta `bitrix_rest_call` aceita qualquer método REST permitido pelo Bitrix24 e pela conta proprietária do webhook. Métodos documentados em `/rest/` usam a rota `standard`; métodos documentados em `/rest/api/`, como `note.document.get` e `note.document.update`, usam `routeFamily: "api"`. A chamada genérica pode ler, criar, alterar ou excluir conforme as permissões do Bitrix. O MCP oficial `bitrix-actions` continua separado e inalterado.
 
 O MCP roda localmente no Codex e não é parte do aplicativo VexProjects. A URL do webhook não deve ser copiada para o repositório, o `config.toml`, o navegador ou o aplicativo. A revisão inicial está registrada no Git e nesta Base de Conhecimento.
+
+## Revisão 0.2 do painel e das telas de projeto
+
+No portfólio, cabeçalho e linhas compartilham seis colunas, com 12 px entre as células. A faixa do cabeçalho e os divisores ocupam os 848 px internos do cartão de 850 px. Selos e barras ficam centralizados verticalmente em cada linha.
+
+No protótipo desktop, **Novo projeto** abre o formulário de nome, resultado esperado e gestor. A primeira linha da tabela abre o detalhe de **Evolução do portal do cliente**, com orçamento, prazo, progresso, indicador e riscos. **Cancelar** e **Visão geral** permitem voltar ao portfólio. A navegação é demonstrativa e o salvamento do rascunho segue previsto para a implementação.
+
+[Portfólio](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Novo projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-8) · [Detalhe do projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-266)

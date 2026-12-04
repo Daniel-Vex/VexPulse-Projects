@@ -26,10 +26,18 @@ O wordmark oficial v1.0 usa Quicksand Bold em contornos; Gotham Rounded permanec
 
 O plano de mockup, aplicação e validação está em [plano de identidade e interface](plano-de-identidade-e-interface.md).
 
-## Mockup da visão geral do portfólio
+## Primeira composição do portfólio (0.1)
 
 O painel apresenta exclusivamente o VexProjects. Não exibe nome, logo, barra, status de conexão nem outros componentes visuais do Bitrix24. A integração com o Bitrix pode existir nos bastidores, mas não compõe a identidade ou o conteúdo visual da interface.
 
 O frame de 1600 × 1000 px reúne navegação do produto, resumo do portfólio, projetos, orçamento, riscos e indicadores. Os dados são demonstrativos. O mockup é estático: não comprova persistência, integração, permissões ou navegação funcional. A interface funcional não foi modificada.
 
 [Visão geral do portfólio no Figma](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Captura PNG](mockups/visao-geral-portfolio-v0.1.png) · [Paleta e tipografia no Figma](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=2-67)
+
+## Revisão 0.2 do painel e das telas de projeto
+
+No portfólio, cabeçalho e linhas compartilham seis colunas, com 12 px entre as células. A faixa do cabeçalho e os divisores ocupam os 848 px internos do cartão de 850 px. Selos e barras ficam centralizados verticalmente em cada linha.
+
+No protótipo desktop, **Novo projeto** abre o formulário de nome, resultado esperado e gestor. A primeira linha da tabela abre o detalhe de **Evolução do portal do cliente**, com orçamento, prazo, progresso, indicador e riscos. **Cancelar** e **Visão geral** permitem voltar ao portfólio. A navegação é demonstrativa e o salvamento do rascunho segue previsto para a implementação.
+
+[Portfólio](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Novo projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-8) · [Detalhe do projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-266)

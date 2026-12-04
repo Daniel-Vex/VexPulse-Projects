@@ -14,7 +14,7 @@ A busca de anterioridade no INPI e em outras bases não foi feita. Isso não imp
 
 Levar a identidade aprovada ao VexProjects, com interface própria do produto, sem elementos visuais do Bitrix24. Preparar os principais fluxos de gestão de projetos, programas e portfólios.
 
-## Fases propostas
+## Plano inicial (revisão 0.1)
 
 ### 1. Mockup inicial do layout no Figma — concluído
 
@@ -93,3 +93,11 @@ O mockup inicial é um layout estático do produto — não um modal de diálogo
 ## Próxima mudança
 
 Revisar o mockup com o PMO, definir os ajustes e completar os estados responsivos e os fluxos prioritários antes de atualizar a interface funcional. Registrar as decisões e a revisão do Figma no histórico do projeto.
+
+## Revisão 0.2 do painel e das telas de projeto
+
+No portfólio, cabeçalho e linhas compartilham seis colunas, com 12 px entre as células. A faixa do cabeçalho e os divisores ocupam os 848 px internos do cartão de 850 px. Selos e barras ficam centralizados verticalmente em cada linha.
+
+No protótipo desktop, **Novo projeto** abre o formulário de nome, resultado esperado e gestor. A primeira linha da tabela abre o detalhe de **Evolução do portal do cliente**, com orçamento, prazo, progresso, indicador e riscos. **Cancelar** e **Visão geral** permitem voltar ao portfólio. A navegação é demonstrativa e o salvamento do rascunho segue previsto para a implementação.
+
+[Portfólio](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=20-9) · [Novo projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-8) · [Detalhe do projeto](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=38-266)
