@@ -10,7 +10,9 @@ A prova técnica de leitura de projetos e tarefas no Bitrix24 foi concluída. A 
 
 ## Identidade visual
 
-O kit “01 · Paralelo exato” v1.0 está disponível em `design/identidade/` como **proposta para avaliação do PMO**. A aprovação formal e a busca de anterioridade ainda estão pendentes; portanto, o kit não está liberado para substituir a marca atual do produto nem para registro. O [guia visual](../../design/identidade/guia-de-uso.png) registra cores, contrastes, tamanhos e aplicações. O símbolo comunica V; confirmar se a ausência de um P explícito atende ao briefing. Até a aprovação, o protótipo continua usando o símbolo oficial da VEXNET.
+O PMO adotou oficialmente o logo “01 · Paralelo exato” e o kit v1.0 de assinaturas e ícones para uso no VexProjects em 4 de dezembro de 2026. O símbolo comunica V e não forma um P; essa solução foi aceita para a versão atual. O [guia de uso](../../design/identidade/guia-de-uso.png) traz as versões, cores, contrastes, tamanhos e aplicações. A busca de anterioridade ainda não foi feita; a adoção interna não libera registro ou alegação de exclusividade. O mockup e a aplicação do logo no painel estão planejados como próximos passos.
+
+O sequenciamento do mockup, da aplicação e das validações está no [plano de identidade e interface](../../design/plano-de-identidade-e-interface.md).
 
 ## Fluxo de trabalho
 

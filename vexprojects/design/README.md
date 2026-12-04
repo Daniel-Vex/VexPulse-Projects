@@ -1,12 +1,12 @@
 # Identidade visual do VexProjects
 
-Esta pasta define a linguagem visual do VexProjects: interface clara, paleta VEXNET e informação organizada para acompanhar resultado, responsável e próxima decisão. O VexPulse Projects serve como referência de interface; a identidade do VexProjects está sendo desenvolvida como uma direção própria.
+Esta pasta define a linguagem visual do VexProjects: interface clara, paleta VEXNET e informação organizada para acompanhar resultado, responsável e próxima decisão. O VexPulse Projects serve como referência de interface; o VexProjects tem identidade própria.
 
-## Direção de identidade em avaliação
+## Logo oficial
 
-O kit [Identidade visual v1.0](identidade/README.md) apresenta o conceito “01 · Paralelo exato”, com símbolo V bicolor e assinaturas. É uma **proposta para avaliação do PMO**, ainda sem aprovação formal nem busca de anterioridade. O símbolo sugere V, mas não mostra o P com clareza; confirmar se isso atende ao briefing antes de aprovar. Até lá, não substituir a marca atual do produto por esse kit.
+O PMO adotou oficialmente em 4 de dezembro de 2026 o símbolo “01 · Paralelo exato” e o kit v1.0 de assinaturas e ícones para uso no VexProjects. O desenho comunica V, sem tentar formar um P; essa foi a solução aprovada. Consulte o [kit e suas regras de uso](identidade/README.md) e o [guia visual](identidade/guia-de-uso.png). A busca de anterioridade segue pendente e será necessária antes de solicitar registro. O mockup e a aplicação na interface ainda estão planejados.
 
-[Abrir o guia de uso](identidade/guia-de-uso.png) · [Arquivos exportados](identidade/)
+[Arquivos oficiais da identidade](identidade/)
 
 ## Paleta VEXNET
 
@@ -22,7 +22,9 @@ Use as cores de apoio em indicadores e fundos com texto escuro ou tons funcionai
 
 ## Tipografia e assinatura
 
-O manual da VEXNET prevê Gotham Rounded. Para o produto, adotar a fonte de marca somente quando houver arquivo licenciado para web. A direção inicial usa Inter com fontes de sistema como fallback, em pesos regulares e semibold para dados e títulos. O protótipo usa o [símbolo branco oficial](assets/x-vex.png) sobre fundo azul até a aprovação da identidade própria. Preserve proporção, cor e área de proteção. `VexProjects` é o nome do produto em texto separado.
+O wordmark oficial v1.0 usa Quicksand Bold em contornos; Gotham Rounded permanece uma possibilidade se houver arquivo licenciado. Na interface, a direção inicial usa Inter com fontes de sistema como fallback, em pesos regulares e semibold para dados e títulos. O protótipo ainda usa o [símbolo branco oficial da VEXNET](assets/x-vex.png); a troca para os assets oficiais do VexProjects será parte da implementação planejada. Preserve proporção, cor e área de proteção. `VexProjects` é o nome do produto em texto separado.
+
+O plano de mockup, aplicação e validação está em [plano de identidade e interface](plano-de-identidade-e-interface.md).
 
 ## Primeira tela
 

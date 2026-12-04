@@ -108,3 +108,6 @@ Há explorações vetoriais preliminares em `design/concepts/rodada-08-vp/`. Nen
 - Método inicial: `docs/metodologia-v0.1.md`
 - Piloto e critérios de aprendizagem: `docs/piloto.md`
 - Processo de mudanças: `docs/processo-de-mudancas.md`
+# Brief histórico — anterior à adoção do logo
+
+Este prompt registrou a fase de exploração e foi escrito antes da decisão do PMO de 4 de dezembro de 2026. As instruções abaixo que dizem que nenhum conceito foi aprovado ou pedem novos conceitos não representam o estado atual. O logo “01 · Paralelo exato” e o kit v1.0 foram adotados oficialmente para o VexProjects. Para continuidade, consulte [o kit oficial](identidade/README.md) e o [plano de identidade e interface](plano-de-identidade-e-interface.md). Só reabra a exploração de logos se o usuário solicitar uma revisão da marca.

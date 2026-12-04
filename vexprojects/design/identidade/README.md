@@ -2,7 +2,7 @@
 
 4 de dezembro de 2026. Kit da identidade do VexProjects, construído sobre o símbolo **01 · Paralelo exato** da [rodada 12](../concepts/rodada-12-claude/README.md) (uma sequência que começou na [rodada 09](../concepts/rodada-09-claude/README.md)).
 
-**Estado:** proposta visual v1.0 para avaliação do PMO. O conceito “Paralelo exato” foi selecionado para desenvolvimento em 4 de dezembro de 2026, mas **a identidade ainda não foi formalmente aprovada**. Não houve busca de anterioridade; a marca **não está liberada para registro** nem para substituir a marca atual do produto.
+**Estado:** logo oficial do VexProjects, adotado pelo PMO em 4 de dezembro de 2026. A decisão aprova o símbolo “01 · Paralelo exato” e o kit v1.0 de assinaturas e ícones para uso no produto e nos materiais do VexProjects. A tipografia Quicksand Bold é a solução em uso nesta versão; aprimorá-la é trabalho posterior, não uma condição da adoção. **Ainda não houve busca de anterioridade**, portanto a adoção interna não libera registro ou alegação de exclusividade.
 
 Guia visual resumido: [guia-de-uso.png](guia-de-uso.png) · [SVG](guia-de-uso.svg).
 
@@ -14,7 +14,7 @@ Construção: grade 100×100, caixa útil de 88×92 u. Braços de 28 u no topo, 
 
 ## Arquivos
 
-Todos os SVGs usam contornos (nenhuma fonte instalada é necessária).
+Os SVGs do símbolo, das assinaturas e dos ícones usam contornos (nenhuma fonte instalada é necessária). No SVG do guia, a linha de adoção e a nota tipográfica permanecem como texto editável.
 
 | Pasta | Conteúdo |
 |---|---|
@@ -61,26 +61,28 @@ O símbolo usa **só azul e turquesa**. Contrastes medidos (relação de luminâ
 
 ## Limitações e pendências
 
-1. **Tipografia provisória.** O nome está em **Quicksand Bold** (SIL OFL), em contornos. O manual da VEXNET prevê Gotham Rounded Bold, sem arquivo licenciado disponível. Trocar o nome nas assinaturas quando houver a fonte; o símbolo não depende dela. As assinaturas v1.0 devem ser consideradas provisórias por esse motivo.
-2. **Sem aprovação formal do PMO** e **sem busca de anterioridade** (INPI e bases de marcas). Sem comparação com marcas existentes de V bicolor; o risco de lembrar o check (braço longo à esquerda) foi reduzido, mas não eliminado, e não foi verificado com pessoas.
-3. **Não testados:** impressão e CMYK/Pantone; daltonismo; fundos fotográficos; aplicação na interface real do VexProjects, no cabeçalho ou na navegação do Bitrix24.
-4. **Ícones:** o `.ico` tem PNGs de 16, 32 e 48 px embutidos; não foi aberto em Windows nem em navegadores reais, apenas validado como arquivo ICO com PNGs.
-5. **Leitura do símbolo:** a forma comunica um V bicolor com clareza; o P de “VexProjects” não aparece de modo explícito. Confirmar se essa interpretação atende ao briefing V/P antes da aprovação.
+1. **Tipografia da assinatura.** O nome está em **Quicksand Bold** (SIL OFL), em contornos. O manual da VEXNET prevê Gotham Rounded Bold, sem arquivo licenciado disponível. Quicksand compõe a assinatura oficial v1.0; se a fonte de marca licenciada for localizada ou outra tipografia for escolhida, revisar e versionar a assinatura. O símbolo não depende da fonte.
+2. **Anterioridade e registro.** A busca no INPI e em outras bases de marcas ainda não foi feita. A decisão do PMO autoriza a adoção interna e o uso do logo no produto VexProjects, mas não representa parecer jurídico, liberação para registro ou exclusividade sobre a marca.
+3. **Validações futuras:** impressão e CMYK/Pantone; daltonismo; fundos fotográficos; aplicação na interface real do VexProjects e no cabeçalho/navegação do Bitrix24.
+4. **Ícones:** o `.ico` tem PNGs de 16, 32 e 48 px embutidos; foi validado estruturalmente, mas não aberto em Windows nem em navegadores reais.
+5. **Leitura do símbolo:** o logo oficial comunica um V bicolor; ele não representa graficamente o P. O PMO adotou essa solução para a versão 1.0.
 
 ## Revisão visual e técnica preliminar
 
-Revisão feita em 4 de dezembro de 2026 com a folha de prova em escala, fundos, monocromia, inversão, desfoque, favicon e contextos de interface. É uma avaliação interna do artefato, não uma pesquisa de reconhecimento com usuários nem uma aprovação de marca.
+Revisão feita em 4 de dezembro de 2026 com a folha de prova em escala, fundos, monocromia, inversão, desfoque, favicon e contextos de interface. É uma avaliação interna do artefato, não uma pesquisa de reconhecimento com usuários.
 
 | Critério | Nota (1–5) | Observação |
 |---|---:|---|
 | Leitura do símbolo | 4 | O V bicolor permanece reconhecível em tamanhos pequenos; a leitura do P não é evidente. |
 | Versatilidade | 4 | Há assinaturas horizontal e vertical, versões monocromáticas, reversas e ícones. O lockup horizontal não serve para espaços estreitos. |
 | Aderência à paleta VEXNET | 5 | As versões usam as cores de marca previstas; as limitações de contraste estão documentadas. |
-| Distintividade e adequação final | 2 | Ainda sem comparação de anterioridade, aplicação real no VexProjects ou avaliação com pessoas. |
+| Distintividade e prontidão jurídica | 2 | Sem busca de anterioridade ou avaliação externa; essa nota não revoga a decisão de adoção interna do PMO. |
+
+O PMO adotou oficialmente o logo v1.0 para uso no VexProjects. A nota de prontidão jurídica indica apenas a busca pendente, não uma condição para usar internamente o logo aprovado.
 
 Verificações: o símbolo principal passou a auditoria estrutural SVG sem apontamentos; as assinaturas tiveram aviso de complexidade (440 pontos de ancoragem, devido ao texto convertido em contornos); o favicon teve apenas aviso informativo sobre o fundo de ícone. Os contrastes calculados nesta revisão coincidem com os valores da tabela. O cabeçalho `.ico` declara três imagens PNG embutidas. As pontuações de prontidão da ferramenta são heurísticas, não certificação.
 
-**Três próximos ajustes antes de aprovar:** simplificar os contornos do nome sem alterar seu desenho; testar a assinatura na interface real e em aplicações impressas; validar com pessoas se a marca comunica o produto e se a ausência de um P explícito é aceitável. Busca de anterioridade e aprovação do PMO continuam obrigatórias para liberar a identidade.
+**Próximas melhorias após a adoção:** avaliar a assinatura com Gotham Rounded licenciado ou manter Quicksand como solução permanente; aplicar o kit ao mockup e à interface do produto; validar tamanhos, contraste, impressão e fundos fotográficos. Fazer a busca de anterioridade antes de qualquer pedido de registro.
 
 ## Referências
 
