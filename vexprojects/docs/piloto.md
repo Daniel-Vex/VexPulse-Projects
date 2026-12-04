@@ -1,6 +1,6 @@
 # Primeiro piloto da metodologia
 
-O piloto de uso será um projeto novo aberto no VexProjects. O [plano do produto VexProjects](tap-planejamento-vexprojects.md) descreve o trabalho de construção da ferramenta e é separado do projeto de negócio que servirá para validar o painel. A ficha será preenchida no painel na primeira entrega funcional. Use as seguintes perguntas para escolher um projeto que tenha escopo claro, um gestor disponível e um resultado que possa ser observado em poucas revisões.
+O VexProjects é o próprio projeto acompanhado pela versão inicial da ferramenta e o primeiro caso de uso do gerenciador. Na fase inicial, o PMO acumula os papéis de gestão, produto, patrocínio e validação, tomando as decisões como PMO. O produto atende a projetos, programas e portfólios em espaços lógicos com permissões por vínculo e perfil. A criação e o acompanhamento partem do painel. A integração Bitrix24 considera usuários, projetos e tarefas. A decisão sobre criar objetos Bitrix24 automaticamente ou por escolha será validada no TAP. O grupo 316 permanece somente como evidência técnica.
 
 | Campo | Informação esperada na abertura |
 |---|---|

@@ -1,36 +1,26 @@
-# TAP e plano inicial do VexProjects
+# TAP e visão de produto do VexProjects
 
-**Estado:** rascunho para validação do patrocinador. Ainda não aprova execução, orçamento ou prazo.
+**Estado:** rascunho de alinhamento. O PMO VEXNET acumula patrocínio, gerência, Product Owner, governança e decisões da fase inicial. Estimativas, prazo, custo, primeira entrega e regras de sincronização permanecem em definição.
 
-O VexProjects é uma iniciativa da VEXNET para acrescentar gestão de projeto, orçamento, risco, indicadores de sucesso e decisões ao fluxo de tarefas e identidade já usados no Bitrix24. O aplicativo será aberto dentro do Bitrix24. A hospedagem da aplicação é prevista em infraestrutura da VEXNET, sujeita a validação. Não há contratação de servidor VibeCode planejada.
+O VexProjects é um gerenciador próprio de projetos, programas e portfólios, aberto pelo Bitrix24. A equipe do PMO toma as decisões e desempenha conjuntamente os papéis de gestão e produto. Recursos técnicos contribuem com estimativas e validações para que o PMO decida.
 
-## Objetivo do MVP
+Os espaços de projeto, programa e portfólio têm acesso conforme papel e vínculo do usuário. O Bitrix24 integra identidades, usuários, projetos e tarefas. O VexProjects mantém planejamento ampliado, como TAP, riscos, orçamento, indicadores, baselines, aprovações e visão executiva.
 
-Entregar e validar um fluxo que permita abrir e recuperar um novo projeto, controlar acesso por usuário, preencher e aprovar um plano baseado no TAP e consultar tarefas do Bitrix24 em modo somente leitura. O piloto será avaliado em um projeto novo criado pelo painel e em duas revisões semanais.
+## Autogestão inicial
 
-## Abordagem proposta
+A evolução do VexProjects será o primeiro projeto acompanhado no próprio painel. Essa passagem depende da primeira entrega de persistência e autorização. Até lá, o TAP permanece na documentação e o trabalho técnico segue nos recursos atuais. O projeto Bitrix24 316 continua sendo evidência técnica, não o piloto.
 
-Gestão híbrida, com o TAP e as autorizações como marcos formais e a construção do produto por incrementos validados. O patrocinador confirmará método, prazo e cadência após a equipe e sua capacidade serem definidas.
+## Decisões de integração
 
-## Entregas planejadas
+A integração com usuários, projetos e tarefas é requisito. O PMO decidirá se a criação no VexProjects sempre gera o objeto correspondente no Bitrix24 ou se o usuário escolhe entre criar e vincular. Também definirá fontes oficiais dos campos, atualização, exclusão, falhas, repetição e reconciliação.
 
-1. Aprovar este TAP, a equipe, o orçamento ou a capacidade e o ambiente.
-2. Validar identidade, permissões, arquitetura e jornadas.
-3. Implementar abertura persistente, consulta e autorização.
-4. Implementar campos do plano, versões e aprovação.
-5. Integrar tarefas do Bitrix24 em modo somente leitura.
-6. Conduzir o piloto e decidir próximos incrementos com base em evidência.
+## Evolução por etapas
 
-O desenvolvimento de gestão completa de programas e portfólios está fora do primeiro piloto.
+1. Definir espaços lógicos, perfis e permissões.
+2. Implementar acesso Bitrix24, persistência e isolamento.
+3. Gerir o projeto VexProjects no próprio painel.
+4. Integrar criação ou vínculo de projetos e tarefas Bitrix24.
+5. Fazer duas revisões do projeto VexProjects.
+6. Priorizar programa e portfólio a partir das evidências.
 
-## Como medir
-
-- Todos os campos aplicáveis obrigatórios devem estar preenchidos antes de aprovar o plano.
-- Nenhum cenário sem vínculo deve receber dados do projeto durante os testes de acesso.
-- A pessoa autorizada deve recuperar o mesmo registro após nova sessão. Repetir o envio não deve gerar duplicata.
-- As decisões do piloto ficam rastreáveis por autor, data, justificativa e ação.
-- O gestor e a equipe farão duas revisões semanais. O esforço e o valor dos campos serão observados nesse período.
-
-## Decisões pendentes
-
-O patrocinador, o gerente, o Product Owner, a área e nomenclatura, a equipe e sua capacidade, o prazo, o limite de custo e a arquitetura de hospedagem ainda não foram confirmados. O plano detalhado e versionado está no documento tap-planejamento-vexprojects.md, na pasta docs do repositório VexProjects. A publicação na Base de Conhecimento indica a revisão exata utilizada.
+O plano completo está no documento tap-planejamento-vexprojects.md, na pasta docs do repositório.

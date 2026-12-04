@@ -1,6 +1,6 @@
 # Prompt para Claude — identidade visual VexProjects
 
-Use este prompt com acesso à pasta local do VexProjects. Se o Claude não conseguir abrir arquivos locais, envie também o arquivo `docs/overview-do-produto.md` e o manual de marca da VEXNET.
+Use este prompt com acesso à raiz do projeto, definida como a pasta que contém `AGENTS.md`, `README.md`, `docs/` e `design/`. No servidor, essa raiz é `/home/vexnet/projetos-processos/VexProjects`. Se Claude não puder abrir os arquivos locais, envie `docs/overview-do-produto.md` e `design/references/VEXNET-Manual-de-uso-da-Marca.pdf`.
 
 ---
 
@@ -8,9 +8,9 @@ Atue como designer sênior de identidade visual e marcas de produto digital. Cri
 
 ## Antes de desenhar
 
-1. Leia `vexprojects/docs/overview-do-produto.md`, o TAP `vexprojects/docs/tap-planejamento-vexprojects.md` e o ADR de integração `vexprojects/docs/adr/0001-fontes-de-dados-e-integracao.md`.
-2. Leia o `AGENTS.md` disponível no repositório e consulte o manual de marca e os ativos em `C:\Users\VEXNET\Documents\Bitrix24\Processos _ Qualidade\Imagens`.
-3. Examine a rodada anterior em `vexprojects/design/concepts/rodada-08-vp/` e use-a apenas para entender o que já foi tentado. **Não altere nem sobrescreva essa rodada.** Nenhum conceito de logo está aprovado.
+1. Leia `docs/overview-do-produto.md`, o TAP `docs/tap-planejamento-vexprojects.md` e o ADR de integração `docs/adr/0001-fontes-de-dados-e-integracao.md`.
+2. Leia o `AGENTS.md` disponível no repositório e consulte o manual de marca e os ativos em `design/references/VEXNET-Manual-de-uso-da-Marca.pdf` e `design/assets/`.
+3. Examine a rodada anterior em `design/concepts/rodada-08-vp/` e use-a apenas para entender o que já foi tentado. **Não altere nem sobrescreva essa rodada.** Nenhum conceito de logo está aprovado.
 4. Se consultar referências externas, use-as para reconhecer padrões e evitar soluções genéricas; não copie marcas existentes. Identifique as referências utilizadas. Não alegue que a marca está liberada para registro.
 
 Se algum caminho não estiver acessível, não invente o conteúdo do arquivo: use o overview incorporado a este pedido e anote a limitação no README da rodada.
@@ -36,7 +36,7 @@ O nome deve aparecer exatamente como **VexProjects**. A identidade é original e
 2. Compare as ideias por clareza, originalidade, simplicidade, relevância para o produto e leitura em tamanho pequeno. Selecione **três conceitos bem diferentes entre si**, e explique por que cada um responde ao briefing e qual risco visual ainda precisa ser testado.
 3. Construa os três em vetor, começando em uma cor sólida antes de aplicar a paleta. Use formas simples e geometria deliberada; evite efeitos, gradientes e detalhes finos que escondam um conceito fraco. Se a ferramenta permitir, use contornos/path para não depender de fontes instaladas.
 4. Faça uma prancha comparativa com símbolo e nome, teste em fundos claro/escuro, uma cor e em 64, 32 e 16 px. Renderize e inspecione as saídas; registre honestamente os testes que não puder executar.
-5. Salve tudo em uma pasta nova `vexprojects/design/concepts/rodada-09-claude/`, com os SVGs, prancha PNG/SVG e um `README.md` que descreva a ideia, construção, paleta, referências e limitações de cada conceito.
+5. Salve tudo em uma pasta nova `design/concepts/rodada-09-claude/`, com os SVGs, prancha PNG/SVG e um `README.md` que descreva a ideia, construção, paleta, referências e limitações de cada conceito.
 6. Preserve o restante do repositório. Não mude a aplicação, o manual oficial, o TAP, arquivos da rodada anterior ou outras áreas do produto. Não faça commit, push, publicação no Bitrix24 ou kit final de marca nesta etapa.
 
 ## Ponto de revisão
@@ -95,7 +95,7 @@ Paleta de referência VEXNET:
 - Coral: `#FF5757`
 - Laranja: `#FFAB57`
 
-Consultar o manual de marca e os arquivos oficiais em `C:\Users\VEXNET\Documents\Bitrix24\Processos _ Qualidade\Imagens`. Usar poucos tons na marca e manter versões monocromática, reversa e legível em tamanho pequeno.
+Consultar o manual de marca e os arquivos oficiais em `design/references/VEXNET-Manual-de-uso-da-Marca.pdf` e `design/assets/`. Usar poucos tons na marca e manter versões monocromática, reversa e legível em tamanho pequeno.
 
 ## Estado do trabalho de marca
 
@@ -103,8 +103,8 @@ Há explorações vetoriais preliminares em `design/concepts/rodada-08-vp/`. Nen
 
 ## Fontes de trabalho
 
-- TAP e escopo do produto: `tap-planejamento-vexprojects.md`
-- Fontes e integração: `adr/0001-fontes-de-dados-e-integracao.md`
-- Método inicial: `metodologia-v0.1.md`
-- Piloto e critérios de aprendizagem: `piloto.md`
-- Processo de mudanças: `processo-de-mudancas.md`
+- TAP e escopo do produto: `docs/tap-planejamento-vexprojects.md`
+- Fontes e integração: `docs/adr/0001-fontes-de-dados-e-integracao.md`
+- Método inicial: `docs/metodologia-v0.1.md`
+- Piloto e critérios de aprendizagem: `docs/piloto.md`
+- Processo de mudanças: `docs/processo-de-mudancas.md`

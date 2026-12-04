@@ -47,16 +47,17 @@ Paleta de referência VEXNET:
 - Coral: `#FF5757`
 - Laranja: `#FFAB57`
 
-Consultar o manual de marca e os arquivos oficiais em `C:\Users\VEXNET\Documents\Bitrix24\Processos _ Qualidade\Imagens`. Usar poucos tons na marca e manter versões monocromática, reversa e legível em tamanho pequeno.
+O Manual de Uso da Marca VEXNET acompanha o pacote em `design/references/VEXNET-Manual-de-uso-da-Marca.pdf`; o símbolo oficial de referência está em `design/assets/x-vex.png`. Esses caminhos são relativos à raiz do projeto. Usar poucos tons na marca e manter versões monocromática, reversa e legível em tamanho pequeno.
 
 ## Estado do trabalho de marca
 
-Há explorações vetoriais preliminares em `design/concepts/rodada-08-vp/`. Nenhuma direção foi aprovada. As reações anteriores foram majoritariamente negativas; um dos estudos recebeu preferência apenas relativa. Tratar todo o material como referência de aprendizagem, não como decisão de identidade. Preservar os arquivos existentes e criar uma nova rodada separada.
+Na raiz do projeto, há explorações vetoriais preliminares em `design/concepts/rodada-08-vp/`. Nenhuma direção foi aprovada. As reações anteriores foram majoritariamente negativas; um dos estudos recebeu preferência apenas relativa. Tratar todo o material como referência de aprendizagem, não como decisão de identidade. Preservar os arquivos existentes e criar uma nova rodada separada.
 
 ## Fontes de trabalho
 
-- TAP e escopo do produto: `tap-planejamento-vexprojects.md`
-- Fontes e integração: `adr/0001-fontes-de-dados-e-integracao.md`
-- Método inicial: `metodologia-v0.1.md`
-- Piloto e critérios de aprendizagem: `piloto.md`
-- Processo de mudanças: `processo-de-mudancas.md`
+- [TAP e escopo do produto](tap-planejamento-vexprojects.md)
+- [Fontes e integração](adr/0001-fontes-de-dados-e-integracao.md)
+- [Método inicial](metodologia-v0.1.md)
+- [Piloto e critérios de aprendizagem](piloto.md)
+- [Processo de mudanças](processo-de-mudancas.md)
+- [Prompt para Claude da identidade visual](../design/prompt-claude-identidade-visual.md)

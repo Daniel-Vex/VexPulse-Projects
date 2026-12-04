@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 256" role="img" aria-labelledby="title">
+  <title id="title">VexProjects — assinatura de apresentação Limiar</title>
+  <g transform="translate(18 18) scale(.86)">
+    <path fill="#000000" d="M32 32H128V72H72V128H32Z M128 32H224V128H184V72H128Z M32 128H72V184H224V224H32Z"/>
+  </g>
+  <text x="254" y="150" font-family="Arial, sans-serif" font-size="66" font-weight="700" fill="#000000">VexProjects</text>
+</svg>
