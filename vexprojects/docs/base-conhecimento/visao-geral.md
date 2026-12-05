@@ -114,3 +114,9 @@ O VexProjects é o painel principal para operar e gerir tarefas, projetos e Scru
 O inventário funcional define a referência de cobertura. Cada capacidade entra no planejamento com estado próprio. Um atalho para a interface do Bitrix pode apoiar a transição, mas não conta como operação disponível no VP. A ordem do piloto indica prioridade de entrega. As capacidades que exigem homologação da REST continuam no escopo de produto.
 
 O VP mantém a sincronização nos dois sentidos para os dados operacionais compartilhados que forem homologados. O TAP, as linhas de base, o orçamento, os riscos, as metas, os indicadores e o aceite fazem parte da governança do VP.
+
+## Alternativa de integração para o piloto
+
+Em avaliação. O VP pode ser a única fonte de projetos, tarefas e Scrum e continuar integrado aos usuários, às notificações e ao Drive do Bitrix. Nesse cenário, a equipe cria e conclui o trabalho no VP. Uma notificação no Bitrix abre o item correspondente. Os arquivos do Drive permanecem vinculados ao VP e sujeitos às permissões.
+
+A recomendação para um projeto piloto novo é avaliar esse modo primeiro. A edição bidirecional dos registros operacionais permanece como opção quando um fluxo da equipe precisar da tela nativa ou de uma automação do Bitrix. Essa escolha trata de onde os dados ficam e como circulam. A meta de paridade funcional do VP continua a mesma.
