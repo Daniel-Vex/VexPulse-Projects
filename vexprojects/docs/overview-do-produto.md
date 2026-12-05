@@ -18,20 +18,19 @@ Cada pessoa deve ver e editar informações de acordo com seu papel e vínculo c
 
 ## O que o produto acrescenta
 
-O Bitrix24 é a porta de entrada e um dos sistemas integrados para colaboração e execução. O VexProjects concentra a camada ampliada de gestão: TAP e plano, escopo e entregas, marcos, orçamento e previsão, riscos, indicadores de sucesso, baselines, decisões, aprovações e visões executivas.
+O VP é o painel principal para operar e gerir tarefas, projetos e Scrum. O objetivo é cobrir todas as capacidades pertinentes a esse recorte do Bitrix24, melhorar a experiência das equipes e acrescentar gestão de programas e portfólios. As prioridades do piloto orientam a sequência de entrega. O [levantamento funcional do Bitrix24](integracoes/levantamento-bitrix24-tarefas-projetos-scrum.md) é a referência de paridade.
+
+A qualidade será avaliada no fluxo completo de trabalho de GP, participante e PMO. Esperamos que cada papel consiga concluir suas ações no contexto do projeto, com menos troca de tela, menos retrabalho e mais clareza sobre responsáveis, decisões e pendências. Uma capacidade entra como disponível quando o fluxo pode ser concluído no VP. Durante a transição, atalhos para a interface nativa do Bitrix podem ajudar em ações ainda pendentes.
+
+O VP também inclui TAP e plano, escopo e entregas, marcos, orçamento e previsão, riscos, metas e indicadores de sucesso, linhas de base, decisões, aprovações e visões executivas por projeto, programa e portfólio.
 
 A conclusão de tarefas mede execução; indicadores de sucesso medem se o resultado esperado foi alcançado. O produto precisa tornar essa diferença visível.
 
 ## Relação com o Bitrix24
 
-O VexProjects será aberto dentro do Bitrix24, atualmente pelo aplicativo local de id 300. A integração deve considerar identidade, usuários, projetos e tarefas do portal. A operação de gestão acontece no painel VexProjects, com informações mais completas que os objetos operacionais correspondentes no Bitrix24.
+O VexProjects será aberto dentro do Bitrix24 pelo aplicativo local. O Bitrix pode continuar fornecendo identidade, documentos, chat e outros serviços de colaboração. A gestão parte do VP. Alterações operacionais autorizadas podem ocorrer nos dois sistemas e os campos compartilhados são sincronizados conforme o [contrato de dados proposto](integracoes/contrato-vp-bitrix24.md).
 
-**Requisitos e decisões ainda não fechadas:**
-
-- O painel deve permitir criar ou associar itens de execução do Bitrix24 conforme uma regra a ser aprovada.
-- Ainda não foi decidido se cada novo projeto ou tarefa cria automaticamente um objeto Bitrix24 ou se a pessoa escolhe criar ou vincular.
-- A fonte oficial de cada campo, as regras de atualização nos dois sentidos, exclusão, repetição, falhas e conflitos também precisam ser definidas antes da escrita integrada.
-- Não apresentar como existente uma sincronização bidirecional completa. A prova anterior foi de leitura de dados em um recorte específico.
+O contrato propõe rascunho no VP, criação ou vínculo com o Bitrix ao iniciar a execução e tratamento de falhas e conflitos por operação. A escrita bidirecional segue para homologação. As lacunas do contrato REST são lacunas de integração a resolver ou contornar. O escopo do produto continua incluindo a capacidade funcional correspondente.
 
 ## Direção de identidade
 

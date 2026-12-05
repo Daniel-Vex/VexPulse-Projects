@@ -106,3 +106,11 @@ Uma tarefa concluída no Bitrix aparece como concluída na execução quando o V
 Mudanças independentes podem ser combinadas. Edições incompatíveis são comparadas com o último valor confirmado, preservam as duas propostas e pedem decisão do responsável autorizado. A fase de homologação precisa provar leitura, escrita, permissões, conflitos, recuperação sem duplicidade e movimentação Scrum.
 
 A proposta e a matriz por campo estão no [contrato de dados](../integracoes/contrato-vp-bitrix24.md).
+
+## Direção de produto do VP
+
+O VexProjects é o painel principal para operar e gerir tarefas, projetos e Scrum. A meta de produto é cobrir todas as capacidades pertinentes desse recorte do Bitrix24, melhorar a experiência de quem executa e gere o trabalho e acrescentar a governança de projetos, programas e portfólios.
+
+O inventário funcional define a referência de cobertura. Cada capacidade entra no planejamento com estado próprio. Um atalho para a interface do Bitrix pode apoiar a transição, mas não conta como operação disponível no VP. A ordem do piloto indica prioridade de entrega. As capacidades que exigem homologação da REST continuam no escopo de produto.
+
+O VP mantém a sincronização nos dois sentidos para os dados operacionais compartilhados que forem homologados. O TAP, as linhas de base, o orçamento, os riscos, as metas, os indicadores e o aceite fazem parte da governança do VP.

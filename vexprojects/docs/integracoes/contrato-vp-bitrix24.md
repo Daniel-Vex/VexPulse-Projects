@@ -4,6 +4,8 @@ Decisão de produto proposta para revisão, em 05/12/2026. Aplica-se a projetos,
 
 ## Regra do produto
 
+O VP deve cobrir a gestão completa de tarefas, projetos e Scrum correspondente ao recorte do Bitrix24 e ampliar a governança. As classificações de sincronização abaixo indicam como cada dado circula e o que já pode entrar na primeira entrega. A [direção do produto](../overview-do-produto.md) define a paridade funcional a alcançar.
+
 O **VexProjects (VP)** é o lugar indicado para gerir o projeto. Dentro do escopo integrado, a equipe pode executar ações operacionais no Bitrix24 e essas ações voltam para o VP. A edição de um campo compartilhado no VP é publicada no Bitrix e confirmada por leitura. O Bitrix registra o estado operacional confirmado. O VP guarda sua projeção desse estado, a alteração local em trânsito e os dados de gestão.
 
 O Bitrix permanece fonte de identidade e permissões do próprio portal. O VP decide o acesso aos dados e ações de governança. O vínculo com o Bitrix não transfere permissões para orçamento, riscos, decisões, programas ou portfólios. Os campos exclusivos do VP não são necessários para abrir, ler ou concluir uma tarefa operacional no Bitrix.
