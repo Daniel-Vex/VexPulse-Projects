@@ -1,0 +1,13 @@
+**
+!pilot/
+!pilot/package.json
+!pilot/src/
+!pilot/src/*.mjs
+!pilot/public/
+!pilot/public/app.js
+!pilot/public/index.html
+!pilot/public/styles.css
+!design/
+!design/identidade/
+!design/identidade/assinatura/
+!design/identidade/assinatura/vexprojects-horizontal-branco.svg

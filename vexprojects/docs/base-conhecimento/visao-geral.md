@@ -142,3 +142,7 @@ Participante seleciona evidência no Drive [claro](https://www.figma.com/design/
 O primeiro incremento funcional da abertura foi implementado em `pilot/`. O VP valida a identidade com o aplicativo local server-side do Bitrix24, mantém a sessão no servidor e permite que o PMO crie um único rascunho chamado VexProjects. O GP edita, o participante vinculado consulta e a conta sem vínculo não recebe o projeto. O registro permanece após reabrir o painel e as mudanças de abertura e acesso deixam trilha de auditoria.
 
 O TAP foi atualizado para manter projetos, tarefas, Scrum e governança no VP. Usuários, avisos, calendário e arquivos do Drive fazem parte da integração do piloto. A abertura já foi verificada localmente com identidades simuladas e banco temporário. O login real no portal, a ativação do serviço no domínio de homologação e a criação do registro real ainda precisam de validação.
+
+## Execução inicial no Docker
+
+O piloto persistente tem uma imagem com Node.js 24 e um serviço Compose, com o SQLite em volume próprio. O teste inicial roda no Docker Desktop e publica a porta apenas no computador de teste. A integração real depende de uma URL HTTPS que encaminhe para o serviço, da configuração do aplicativo local no Bitrix24 e da validação com contas reais.

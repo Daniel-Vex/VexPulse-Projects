@@ -1,0 +1,36 @@
+name: vexprojects-pilot
+
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: pilot/Dockerfile
+    env_file:
+      - path: ${VP_ENV_FILE:-.env}
+        format: raw
+    environment:
+      VP_BIND_HOST: 0.0.0.0
+      VP_PORT: "4177"
+      VP_DB_PATH: /var/lib/vexprojects/pilot.sqlite
+    ports:
+      - "127.0.0.1:${VP_HOST_PORT:-4177}:4177"
+    volumes:
+      - pilot-data:/var/lib/vexprojects
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:4177/', { method: 'HEAD' }).then(r => { if (!r.ok) process.exitCode = 1 }).catch(() => { process.exitCode = 1 })"
+      interval: 5s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  pilot-data:

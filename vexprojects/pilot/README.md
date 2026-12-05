@@ -11,6 +11,26 @@ Primeiro incremento funcional do piloto. O painel abre dentro de um aplicativo l
 
 Na criação, o PMO autenticado é o gestor inicial. Para transferir a gestão ou incluir um participante, a outra pessoa abre o painel pelo Bitrix24 uma vez. O PMO informa o ID corporativo exibido para essa pessoa. A busca no diretório e os fluxos de notificação, calendário, Drive e tarefas estão fora deste incremento.
 
+## Primeira execução no Docker Desktop
+
+A imagem inclui Node.js 24 e serve a interface e a API do piloto. O Compose publica a porta 4177 apenas no computador que executa o Docker. O volume nomeado `pilot-data` mantém o SQLite quando o contêiner é recriado.
+
+Dentro de `pilot/`, em PowerShell, execute o teste local com a configuração fictícia incluída no repositório:
+
+```powershell
+$env:VP_ENV_FILE = 'docker-smoke.env'
+docker compose -p vexprojects-pilot-local up -d --build --wait
+Remove-Item Env:VP_ENV_FILE
+```
+
+Abra `http://127.0.0.1:4177/` para conferir a tela de acesso. Sem lançamento do Bitrix24, a API de sessão responde `401`. O teste local usa seu próprio volume e não autentica contas do portal. Se a porta estiver ocupada, defina `VP_HOST_PORT` antes de executar o Compose.
+
+A imagem foi verificada no Docker Desktop com Node.js 24.23.0. A página e seus arquivos retornaram `200`, a sessão anônima retornou `401` e um lançamento incompleto retornou `403`. Após recriar o contêiner, o SQLite permaneceu disponível no mesmo volume.
+
+Para homologar com contas reais, use o projeto padrão do Compose com os valores reais no `.env` local, fora do Git. Num proxy ou túnel aprovado, termine o HTTPS e encaminhe a URL da aplicação para `http://127.0.0.1:4177`, preservando o método, a rota e o corpo do POST do Bitrix24. Configure `VP_ORIGIN` com a origem HTTPS do proxy e a URL do handler com o sufixo `/bitrix/launch`. Valide o acesso pela conta PMO e pelos demais perfis antes de substituir o endereço do protótipo. Caso o teste local esteja ligado na mesma porta, ele deve ser parado antes da homologação ou executado em outra porta.
+
+[Volumes do Docker](https://docs.docker.com/engine/storage/volumes/) · [Portas locais no Docker](https://docs.docker.com/engine/network/port-publishing/)
+
 ## Execução em homologação
 
 Use Node.js 24 ou superior e um domínio HTTPS do VP diferente do domínio Bitrix. A aplicação usa os módulos nativos de HTTP e SQLite, sem dependências npm de execução. O processo escuta em loopback por padrão. Coloque um proxy HTTPS à frente, em uma instância de homologação, sem registrar corpos de requisição. Mantenha a pasta do banco fora da raiz pública, com acesso restrito ao usuário do serviço e backup. Nesta etapa, use uma instância da aplicação com um arquivo SQLite local. Antes de qualquer escala horizontal, escolher o banco compartilhado e reavaliar migrações e recuperação.
