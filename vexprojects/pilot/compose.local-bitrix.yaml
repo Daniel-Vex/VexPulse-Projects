@@ -1,0 +1,11 @@
+services:
+  web:
+    environment:
+      VP_BITRIX_INSTALLATION_FILE: /run/secrets/bitrix-installation.json
+    volumes:
+      - type: bind
+        source: ${VP_INSTALLATION_FILE:?Informe o caminho da referência criada pelo vínculo local}
+        target: /run/secrets/bitrix-installation.json
+        read_only: true
+        bind:
+          create_host_path: false

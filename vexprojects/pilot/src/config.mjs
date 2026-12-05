@@ -1,4 +1,5 @@
 import { resolve } from 'node:path';
+import { readFileSync } from 'node:fs';
 
 export const USER_ID_PATTERN = /^[1-9][0-9]{0,19}$/;
 
@@ -26,7 +27,14 @@ export function loadConfig(env = process.env) {
   const origin = secureOrigin(env, 'VP_ORIGIN');
   const bitrixOrigin = secureOrigin(env, 'VP_BITRIX_ORIGIN');
   if (origin === bitrixOrigin) throw new Error('Configure uma origem própria para o VP.');
-  const clientId = required(env, 'VP_BITRIX_CLIENT_ID');
+  const installation = env.VP_BITRIX_INSTALLATION_FILE
+    ? readInstallation(env.VP_BITRIX_INSTALLATION_FILE)
+    : {
+        clientId: required(env, 'VP_BITRIX_CLIENT_ID'),
+        memberId: required(env, 'VP_BITRIX_MEMBER_ID'),
+        applicationToken: required(env, 'VP_BITRIX_APPLICATION_TOKEN'),
+      };
+  const { clientId, memberId, applicationToken } = installation;
   if (!/^local\.[A-Za-z0-9._-]+$/.test(clientId)) {
     throw new Error('Use o client_id do aplicativo local em VP_BITRIX_CLIENT_ID.');
   }
@@ -38,9 +46,20 @@ export function loadConfig(env = process.env) {
   if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('VP_PORT inválida.');
   return {
     origin, bitrixOrigin, clientId, pmoIds, port,
-    memberId: required(env, 'VP_BITRIX_MEMBER_ID'),
-    applicationToken: required(env, 'VP_BITRIX_APPLICATION_TOKEN'),
+    memberId, applicationToken,
     bindHost: env.VP_BIND_HOST || '127.0.0.1',
     databasePath: resolve(env.VP_DB_PATH || './data/pilot.sqlite'),
   };
+}
+
+function readInstallation(path) {
+  try {
+    const settings = JSON.parse(readFileSync(path, 'utf8'));
+    for (const key of ['clientId', 'memberId', 'applicationToken']) {
+      if (typeof settings[key] !== 'string' || !settings[key].trim()) throw new Error();
+    }
+    return settings;
+  } catch {
+    throw new Error('A referência de instalação Bitrix24 não pôde ser carregada.');
+  }
 }

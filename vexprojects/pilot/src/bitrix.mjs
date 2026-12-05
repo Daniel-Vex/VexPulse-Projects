@@ -23,7 +23,7 @@ export function readLaunch(query, form, config) {
   return { token, ttl: Math.min(ttl, 900) };
 }
 
-async function callProfileMethod(method, token, origin, fetcher) {
+export async function callProfileMethod(method, token, origin, fetcher = fetch) {
   let response;
   try {
     response = await fetcher(new URL('/rest/' + method, origin), {

@@ -18,7 +18,7 @@ A própria criação e evolução do VexProjects será o primeiro projeto acompa
 
 Até **[data a aprovar]**, implantar progressivamente o VexProjects no portal da VEXNET como gerenciador de projetos, programas e portfólios, aberto pelo Bitrix24, com espaços de trabalho e permissões conforme o perfil e o vínculo de cada usuário.
 
-A primeira entrega permite abrir o VP pelo Bitrix24, criar e reabrir o rascunho persistente do próprio VexProjects e aplicar permissões de PMO, GP e participante. O piloto será avaliado em duas revisões semanais após a execução integrada. Data, metas e viabilidade dependem dos recursos, da infraestrutura e da homologação dos serviços.
+A primeira entrega permite abrir o VP pelo Bitrix24, criar e reabrir o rascunho persistente do próprio VexProjects e aplicar permissões de PMO, GP e participante. Abertura e criação pelo app 300 foram verificadas com a conta real do PMO em 05/12/2026. O teste de demais perfis e a avaliação do piloto em duas revisões semanais continuam pendentes. Data, metas e viabilidade dependem dos recursos, da infraestrutura e da homologação dos serviços.
 
 ## 3. Benefícios e indicadores de sucesso
 

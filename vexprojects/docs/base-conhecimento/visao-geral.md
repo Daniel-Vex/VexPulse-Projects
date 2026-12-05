@@ -143,6 +143,14 @@ O primeiro incremento funcional da abertura foi implementado em `pilot/`. O VP v
 
 O TAP foi atualizado para manter projetos, tarefas, Scrum e governança no VP. Usuários, avisos, calendário e arquivos do Drive fazem parte da integração do piloto. A abertura já foi verificada localmente com identidades simuladas e banco temporário. O login real no portal, a ativação do serviço no domínio de homologação e a criação do registro real ainda precisam de validação.
 
+## Primeiro acesso real pelo app 300 no Docker local
+
+Em 05/12/2026, a instalação Bitrix24 do app 300 foi vinculada à ponte HTTPS de loopback e a conta administradora PMO abriu o VP com autenticação real. O contêiner validou a sessão com `app.info` e `user.current`. Pelo painel, o PMO criou o rascunho persistente do projeto **VexProjects**, cuja identidade inicial é também a do PMO.
+
+O teste usa Docker Desktop e banco SQLite no volume local do serviço. Ainda faltam abrir uma sessão real de GP e de participante, validar a negação de uma quarta conta e configurar acesso remoto com HTTPS para homologação de outros usuários. Não há integração de notificação, calendário ou Drive nessa entrega.
+
+[Guia de execução e vínculo local do app 300](../pilot/README.md)
+
 ## Execução inicial no Docker
 
 O piloto persistente tem uma imagem com Node.js 24 e um serviço Compose, com o SQLite em volume próprio. O teste inicial roda no Docker Desktop e publica a porta apenas no computador de teste. A integração real depende de uma URL HTTPS que encaminhe para o serviço, da configuração do aplicativo local no Bitrix24 e da validação com contas reais.

@@ -31,6 +31,24 @@ Para homologar com contas reais, use o projeto padrão do Compose com os valores
 
 [Volumes do Docker](https://docs.docker.com/engine/storage/volumes/) · [Portas locais no Docker](https://docs.docker.com/engine/network/port-publishing/)
 
+## Vínculo local com o app 300
+
+O modo local usa uma ponte HTTPS em `127.0.0.1:4443`. O endereço de handler salvo no app 300 é `https://127.0.0.1:4443/bitrix/launch`. O túnel encaminha somente para o contêiner em `127.0.0.1:4177` e não publica o serviço em interfaces da rede.
+
+Na primeira execução, o navegador apresentou uma tela de acesso do certificado. A referência da instalação foi gravada em `%LOCALAPPDATA%\VexProjects\bitrix-app-300-local`, fora do repositório, com acesso reservado ao usuário do Windows. Ela contém o token de referência do app, então não publique, copie para imagens Docker nem compartilhe. O Docker recebe o arquivo somente como bind mount de leitura. OAuth de usuário só é usado no lançamento e para confirmar `app.info` e `user.current`.
+
+Com o app instalado e a tela do Bitrix aberta, execute de `vexprojects\` em PowerShell:
+
+```powershell
+$target = Join-Path $env:LOCALAPPDATA 'VexProjects/bitrix-app-300-local'
+$env:VP_ENV_FILE = Join-Path $target 'vp.env'
+$env:VP_INSTALLATION_FILE = Join-Path $target 'bitrix-installation.json'
+docker compose -p vexprojects-pilot-bitrix-local -f pilot/compose.yaml -f pilot/compose.local-bitrix.yaml up -d --build --wait
+node .\pilot\tools\local-bitrix-https.mjs $target 'https://vexnet.bitrix24.com.br' '<client_id local do app 300>' '<ID do PMO>'
+```
+
+Mantenha a janela do processo HTTPS aberta durante o teste. Ele aceita somente o portal fixo e o app indicado e verifica a permissão administrativa na primeira vinculação. Ao reiniciar o computador, confirme primeiro que o certificado continua confiável e o contêiner está ativo. O teste de 05/12/2026 vinculou o app 300, confirmou a conta do PMO e criou no painel o rascunho **VexProjects** com sessão real do Bitrix24.
+
 ## Execução em homologação
 
 Use Node.js 24 ou superior e um domínio HTTPS do VP diferente do domínio Bitrix. A aplicação usa os módulos nativos de HTTP e SQLite, sem dependências npm de execução. O processo escuta em loopback por padrão. Coloque um proxy HTTPS à frente, em uma instância de homologação, sem registrar corpos de requisição. Mantenha a pasta do banco fora da raiz pública, com acesso restrito ao usuário do serviço e backup. Nesta etapa, use uma instância da aplicação com um arquivo SQLite local. Antes de qualquer escala horizontal, escolher o banco compartilhado e reavaliar migrações e recuperação.
