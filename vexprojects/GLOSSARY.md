@@ -37,3 +37,12 @@ Medida com referência inicial, meta, responsável e horizonte de acompanhamento
 
 **Vínculo de execução**:
 Associação de um projeto de gestão a um projeto ou Scrum operacional onde a equipe mantém suas tarefas.
+
+**Conclusão operacional**:
+Registro de que a execução de uma tarefa terminou conforme o fluxo da equipe.
+
+**Aceite da entrega**:
+Decisão registrada no VP de que uma entrega atende aos critérios aplicáveis.
+
+**Pendência de governança**:
+Requisito de evidência, medição, decisão ou aceite que ainda precisa ser atendido no VP.

@@ -96,3 +96,13 @@ A REST clássica filtrou por grupo em duas páginas. A REST 3.0 retornou 100 ite
 A proposta combina execução convencional e Scrum com governança do VexProjects. A paridade operacional inclui projeto, tarefas, equipe, revisão, prazos e acompanhamento. O VexProjects acrescenta TAP, papéis por projeto, estrutura de programas e portfólios, orçamento, riscos, indicadores e histórico de decisões. As escritas e a sincronização bidirecional permanecem para homologação.
 
 O relatório e os anexos ficam em `docs/integracoes/levantamento-bitrix24-tarefas-projetos-scrum.md`, `docs/integracoes/bitrix24-catalogo-rest.csv` e `docs/integracoes/bitrix24-descoberta-portal.csv`.
+
+## Contrato de dados entre VP e Bitrix24
+
+O VP é o ponto principal de gestão. Em projetos integrados, tarefas, prazos e demais campos operacionais classificados como bidirecionais podem ser atualizados nos dois sistemas por pessoas autorizadas. O Bitrix confirma a execução. O VP mantém o TAP, o aceite, o planejamento aprovado, a governança, os riscos, o orçamento, os indicadores e a gestão de programas e portfólios.
+
+Uma tarefa concluída no Bitrix aparece como concluída na execução quando o VP confirma a leitura. Se faltar evidência, medição ou aceite exigido pelo VP, fica uma pendência própria, com causa e responsável. A mesma tarefa pode estar concluída na execução e pendente para aceite.
+
+Mudanças independentes podem ser combinadas. Edições incompatíveis são comparadas com o último valor confirmado, preservam as duas propostas e pedem decisão do responsável autorizado. A fase de homologação precisa provar leitura, escrita, permissões, conflitos, recuperação sem duplicidade e movimentação Scrum.
+
+A proposta e a matriz por campo estão no [contrato de dados](../integracoes/contrato-vp-bitrix24.md).
