@@ -1,26 +1,20 @@
 # TAP e visão de produto do VexProjects
 
-**Estado:** rascunho de alinhamento. O PMO VEXNET acumula patrocínio, gerência, Product Owner, governança e decisões da fase inicial. Estimativas, prazo, custo, primeira entrega e regras de sincronização permanecem em definição.
+**Estado:** rascunho atualizado para o piloto escolhido pelo PMO VEXNET. Estimativas, prazo, orçamento e infraestrutura de homologação ainda precisam de validação.
 
-O VexProjects é um gerenciador próprio de projetos, programas e portfólios, aberto pelo Bitrix24. A equipe do PMO toma as decisões e desempenha conjuntamente os papéis de gestão e produto. Recursos técnicos contribuem com estimativas e validações para que o PMO decida.
+O VexProjects é a plataforma da VEXNET para gestão de projetos, programas e portfólios. O piloto mantém projetos, tarefas, Scrum, planejamento e governança no VP. O Bitrix24 fornece o acesso corporativo, o diretório de usuários, as notificações, o calendário e o Drive.
 
-Os espaços de projeto, programa e portfólio têm acesso conforme papel e vínculo do usuário. O Bitrix24 integra identidades, usuários, projetos e tarefas. O VexProjects mantém planejamento ampliado, como TAP, riscos, orçamento, indicadores, baselines, aprovações e visão executiva.
+## Primeiro projeto
 
-## Autogestão inicial
+O primeiro rascunho criado pelo painel deve ser o próprio VexProjects. A abertura tem criação única, persistência, controle de acesso e auditoria. O PMO designa o GP e os participantes. O GP edita o rascunho e o participante vinculado consulta. Uma conta sem vínculo não recebe dados do projeto.
 
-A evolução do VexProjects será o primeiro projeto acompanhado no próprio painel. Essa passagem depende da primeira entrega de persistência e autorização. Até lá, o TAP permanece na documentação e o trabalho técnico segue nos recursos atuais. O projeto Bitrix24 316 continua sendo evidência técnica, não o piloto.
-
-## Decisões de integração
-
-A integração com usuários, projetos e tarefas é requisito. O PMO decidirá se a criação no VexProjects sempre gera o objeto correspondente no Bitrix24 ou se o usuário escolhe entre criar e vincular. Também definirá fontes oficiais dos campos, atualização, exclusão, falhas, repetição e reconciliação.
+O grupo Bitrix24 316 pertence à evidência técnica anterior. Ele não é o projeto piloto e a abertura do VP não cria uma cópia da tarefa ou do projeto no Bitrix24.
 
 ## Evolução por etapas
 
-1. Definir espaços lógicos, perfis e permissões.
-2. Implementar acesso Bitrix24, persistência e isolamento.
-3. Gerir o projeto VexProjects no próprio painel.
-4. Integrar criação ou vínculo de projetos e tarefas Bitrix24.
-5. Fazer duas revisões do projeto VexProjects.
-6. Priorizar programa e portfólio a partir das evidências.
+1. Homologar login, criação persistente e autorização por perfil e vínculo.
+2. Acompanhar o planejamento do VexProjects com entregas, riscos, decisões e revisões.
+3. Implantar tarefas e Scrum no VP e integrar notificações, calendário e Drive conforme o fluxo homologado.
+4. Fazer duas revisões do próprio projeto antes de priorizar o próximo incremento de programa e portfólio.
 
-O plano completo está no documento tap-planejamento-vexprojects.md, na pasta docs do repositório.
+O TAP completo está na pasta `docs/tap-planejamento-vexprojects.md`.

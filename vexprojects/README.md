@@ -1,10 +1,12 @@
 # VexProjects
 
-Gestão de projetos, programas e portfólios da VEXNET. A rotina de gestão começa com a abertura de um projeto pelo painel. O Bitrix24 fornece a identidade dos colaboradores e é a fonte das tarefas de execução vinculadas.
+Gestão de projetos, programas e portfólios da VEXNET. No piloto, a execução e a governança ficam no VexProjects. O Bitrix24 é o ponto de acesso e fornece a identidade corporativa. Notificações, calendário e Drive integram os próximos incrementos.
 
 ## Estado do produto
 
-A prova técnica está preservada em [experiments/bitrix-local-static](experiments/bitrix-local-static/README.md). Ela rodou como aplicativo estático no Bitrix24 e confirmou o acesso às tarefas conforme a conta. O produto em desenvolvimento terá abertura persistente, permissões por projeto e histórico. A primeira entrega documenta esses requisitos e desenha o fluxo. O projeto Scrum 316 foi usado somente para verificar a integração e a visibilidade.
+A [abertura persistente do piloto](pilot/README.md) permite criar um único rascunho VexProjects, reabri-lo e aplicar os perfis de PMO, GP e participante no servidor. A execução local com identidades simuladas foi verificada. A entrada pelo aplicativo e pelas contas reais do Bitrix24 depende de homologação.
+
+A prova estática permanece em [experiments/bitrix-local-static](experiments/bitrix-local-static/README.md). O projeto Scrum 316 foi usado somente para verificar a integração e a visibilidade.
 
 ## Documentação
 
