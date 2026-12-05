@@ -72,3 +72,9 @@ As telas mantêm o grid desktop anterior e mostram apenas a interface VexProject
 [Criar portfólio — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-8) · [Criar portfólio — escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-193) · [Criar programa — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-379) · [Criar programa — escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-571)
 
 [Vincular projetos — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-764) · [Orçamento — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1097) · [Risco — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1532) · [Indicador — claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1933)
+
+## Revisão 0.6 — formulários reconstruídos
+
+Os seis fluxos de portfólio, programa, vínculo de projetos, orçamento, risco e indicador foram recompostos em claro e escuro. Os formulários têm altura ajustada aos campos, as ações ficam no rodapé do cartão e o apoio lateral ocupa apenas o espaço necessário. O exemplo de vínculo distingue projetos disponíveis, selecionados e já vinculados e mostra o total aprovado dos selecionados. As telas são mockups estáticos para revisão.
+
+[Portfólio claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-8) · [Vínculo escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-930) · [Todas as telas e prévias](../../design/README.md#revisão-06--composição-dos-formulários)

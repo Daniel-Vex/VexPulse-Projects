@@ -80,3 +80,20 @@ Foram acrescentados seis formulários em versões clara e escura, na mesma moldu
 O formulário de orçamento distingue a linha de base aprovada, a previsão ao término e o realizado. O risco solicita resposta e responsável para permitir revisão periódica. O indicador explicita unidade e sentido desejado e separa linha de base, medição atual e meta. A seleção de projetos no programa mostra valores de demonstração e não altera os registros existentes.
 
 Os frames e botões descrevem o fluxo, mas o Figma MCP usado nesta sessão não oferece gravação de interações de protótipo. Portanto, as ações **Cancelar**, **Criar**, **Vincular** e **Salvar** são controles visuais e ainda não navegam nem persistem dados. Os valores, pessoas e projetos mostrados são demonstrativos. Esta revisão não modifica a aplicação funcional nem define integração, permissões ou modelo de dados.
+
+## Revisão 0.6 — composição dos formulários
+
+Esta revisão substitui a composição 0.5 nos mesmos frames do Figma. Os seis fluxos têm a mesma largura útil do painel desktop, de 1280 px. O formulário ocupa 848 px e o cartão de apoio, 408 px, com 24 px entre eles. Os campos estão agrupados por assunto. A altura de cada formulário acompanha seu conteúdo e as ações ficam juntas logo abaixo dos campos. As marcas de campo obrigatório já aparecem junto aos rótulos e representam a proposta para avaliação.
+
+A seleção de projetos distingue itens disponíveis, selecionados e já vinculados. O resumo mostra a contagem e o orçamento aprovado dos itens selecionados. No registro financeiro, os valores aprovado, previsto e realizado ficam na mesma linha. No indicador, a linha de base, a medição atual e a meta também compartilham uma linha.
+
+| Fluxo | Claro | Escuro | Prévia da revisão |
+|---|---|---|---|
+| Novo portfólio | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-8) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-193) | [PNG](mockups/novo-portfolio-claro-v0.6.png) |
+| Novo programa | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-379) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-571) | [PNG](mockups/novo-programa-claro-v0.6.png) |
+| Vincular projetos | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-764) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-930) | [PNG](mockups/vincular-projetos-escuro-v0.6.png) |
+| Registrar orçamento | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1097) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1314) | [PNG](mockups/orcamento-claro-v0.6.png) |
+| Registrar risco | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1532) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1732) | [PNG](mockups/risco-escuro-v0.6.png) |
+| Cadastrar indicador | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1933) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-2147) | [PNG](mockups/indicador-escuro-v0.6.png) |
+
+Conferimos os limites das camadas nas 12 telas e a renderização de uma variante por fluxo. Os frames representam um mockup estático com dados demonstrativos. Campos obrigatórios, busca, seleção, navegação e gravação são decisões e comportamentos a validar na implementação.
