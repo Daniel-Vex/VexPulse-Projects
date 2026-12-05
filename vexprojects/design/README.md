@@ -141,3 +141,23 @@ O GP localiza a participante no diretório corporativo e cria a tarefa no VP. A 
 No piloto, os objetos de trabalho, como projeto, tarefa e sprint, são do VP. O Bitrix fornece identidade e diretório, notificações, calendário e Drive. [Decisão do piloto](../docs/adr/0001-fontes-de-dados-e-integracao.md#decisão-para-o-piloto-vp-como-fonte-única-da-execução)
 
 As telas são mockups estáticos. O aviso desenhado é o estado interno de atividade do VP que corresponde à notificação prevista no Bitrix. Calendário, envio efetivo de aviso, acesso ao arquivo e gravação da tarefa precisam de homologação. Os dados são demonstrativos.
+
+## Revisão 0.9 — evidência, revisão e aceite
+
+A sequência continua a tarefa **Validar o fluxo de autosserviço**, na Sprint 04 de **Evolução do portal do cliente**. São sete estados em claro e escuro, na mesma grade desktop do piloto. Ana Ribeiro é a GP autorizada a aceitar a entrega. Marina Rocha executa e reenvia a evidência. O PMO acompanha o resultado e a trilha de revisão.
+
+| Etapa | Claro | Escuro | Prévia |
+|---|---|---|---|
+| Participante seleciona evidência no Drive | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-8) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-156) | [PNG](mockups/piloto-drive-claro-v0.9.png) |
+| GP revisa a primeira versão | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-305) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-453) | [PNG](mockups/piloto-revisar-escuro-v0.9.png) |
+| GP solicita ajuste | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-602) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-746) | [PNG](mockups/piloto-devolver-claro-v0.9.png) |
+| Participante reenvia evidência | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-891) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-1031) | [PNG](mockups/piloto-reenviar-escuro-v0.9.png) |
+| GP confirma o aceite | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-1810) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-1918) | [PNG](mockups/piloto-confirmar-aceite-claro-v0.9.png) |
+| PMO vê a entrega aceita | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-1172) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-1344) | [PNG](mockups/piloto-pmo-aceita-escuro-v0.9.png) |
+| GP recupera falha de aviso ou agenda | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-1517) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=62-1663) | [PNG](mockups/piloto-falhas-claro-v0.9.png) |
+
+O seletor mostra uma pasta do Drive e a referência escolhida para a tarefa. A GP revisa os critérios e o arquivo. Na primeira revisão, um critério ainda precisa ser confirmado, e a GP registra a solicitação de ajuste com motivo, prazo e responsável. Marina reenvia a evidência como uma nova versão. O aceite guarda a decisão, a pessoa, a data e a referência da versão avaliada. A execução original fica no histórico. No acompanhamento, o PMO distingue execução, aceite e evolução do indicador do projeto.
+
+O cenário de falha mostra duas situações diferentes. O aviso com falha confirmada oferece reenvio. Se a resposta do calendário se perder, a GP consulta o estado do compromisso antes de tentar publicar de novo. Em ambos os casos, a tarefa salva permanece acessível.
+
+Os frames são mockups estáticos. Os fluxos de permissão do Drive, gravação de versões, aceite, envio de notificação e confirmação de evento serão homologados na implementação.
