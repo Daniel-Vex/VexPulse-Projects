@@ -30,7 +30,7 @@ A conclusão de tarefas mede execução; indicadores de sucesso medem se o resul
 
 O VexProjects será aberto dentro do Bitrix24 pelo aplicativo local. O Bitrix pode continuar fornecendo identidade, documentos, chat e outros serviços de colaboração. A gestão parte do VP. Alterações operacionais autorizadas podem ocorrer nos dois sistemas e os campos compartilhados são sincronizados conforme o [contrato de dados proposto](integracoes/contrato-vp-bitrix24.md).
 
-O contrato propõe rascunho no VP, criação ou vínculo com o Bitrix ao iniciar a execução e tratamento de falhas e conflitos por operação. A escrita bidirecional segue para homologação. As lacunas do contrato REST são lacunas de integração a resolver ou contornar. O escopo do produto continua incluindo a capacidade funcional correspondente.
+No piloto escolhido pela VEXNET, a execução e a governança ficam no VP. O Bitrix fornece identidade e diretório, notificações, calendários e Drive. A escrita bidirecional de objetos operacionais fica como alternativa para outros projetos, conforme o [contrato de dados](integracoes/contrato-vp-bitrix24.md). A paridade funcional continua sendo a meta do produto.
 
 ## Direção de identidade
 

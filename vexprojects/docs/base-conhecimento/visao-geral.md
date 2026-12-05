@@ -120,3 +120,11 @@ O VP mantém a sincronização nos dois sentidos para os dados operacionais comp
 Em avaliação. O VP pode ser a única fonte de projetos, tarefas e Scrum e continuar integrado aos usuários, às notificações e ao Drive do Bitrix. Nesse cenário, a equipe cria e conclui o trabalho no VP. Uma notificação no Bitrix abre o item correspondente. Os arquivos do Drive permanecem vinculados ao VP e sujeitos às permissões.
 
 A recomendação para um projeto piloto novo é avaliar esse modo primeiro. A edição bidirecional dos registros operacionais permanece como opção quando um fluxo da equipe precisar da tela nativa ou de uma automação do Bitrix. Essa escolha trata de onde os dados ficam e como circulam. A meta de paridade funcional do VP continua a mesma.
+
+## Revisão 0.8 — jornada do piloto
+
+A VEXNET decidiu iniciar o piloto com projetos, tarefas, Scrum e governança no VP. O Bitrix integra usuários, notificações, calendários e Drive. O GP escolhe a responsável no diretório e agenda a revisão. A participante recebe a atribuição, abre a tarefa no VP e vincula a evidência no Drive. O PMO vê o andamento e acompanha o aceite atribuído à GP.
+
+O Figma representa cinco estados dessa jornada nos temas claro e escuro. As telas são demonstrativas e os serviços ainda precisam de homologação.
+
+GP atribui pelo diretório [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-8) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-195) · GP agenda a revisão [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-383) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-586) · Participante recebe o aviso [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-790) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-922) · Participante vincula a evidência e conclui [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1055) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1204) · PMO acompanha o aceite [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1354) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1541)

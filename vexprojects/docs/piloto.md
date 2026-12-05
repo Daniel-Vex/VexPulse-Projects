@@ -1,6 +1,6 @@
 # Primeiro piloto da metodologia
 
-O VexProjects é o próprio projeto acompanhado pela versão inicial da ferramenta e o primeiro caso de uso do gerenciador. Na fase inicial, o PMO acumula os papéis de gestão, produto, patrocínio e validação, tomando as decisões como PMO. O produto atende a projetos, programas e portfólios em espaços lógicos com permissões por vínculo e perfil. A criação e o acompanhamento partem do painel. A integração Bitrix24 considera usuários, projetos e tarefas. A decisão sobre criar objetos Bitrix24 automaticamente ou por escolha será validada no TAP. O grupo 316 permanece somente como evidência técnica.
+O VexProjects é o próprio projeto acompanhado pela versão inicial da ferramenta e o primeiro caso de uso do gerenciador. Na fase inicial, o PMO acumula os papéis de gestão, produto, patrocínio e validação, tomando as decisões como PMO. O produto atende a projetos, programas e portfólios em espaços lógicos com permissões por vínculo e perfil. Projetos, tarefas, Scrum e governança do piloto ficam no VP. A integração Bitrix24 fornece usuários, notificações, calendários e Drive. O grupo 316 permanece somente como evidência técnica.
 
 | Campo | Informação esperada na abertura |
 |---|---|
@@ -18,7 +18,7 @@ O VexProjects é o próprio projeto acompanhado pela versão inicial da ferramen
 2. A pessoa autorizada visualiza o projeto conforme seu papel. Uma conta sem vínculo recebe acesso negado pela API, mesmo conhecendo o identificador.
 3. A criação gera um único projeto e um registro auditável, inclusive após uma tentativa repetida.
 4. O gestor usa o projeto em duas revisões e registra os campos que ajudaram a decidir uma ação.
-5. No incremento de integração, comparar os IDs de tarefas do Bitrix24 com os exibidos pelo painel para as mesmas contas. Medir a cobertura de backlog e sprint somente quando esses dados fizerem parte da entrega.
+5. No incremento de integração, confirmar que a pessoa escolhida no diretório recebe um aviso que abre sua tarefa no VP, recebe o compromisso no calendário autorizado e consegue vincular e abrir a evidência do Drive. Uma conta sem permissão para a tarefa ou o documento tem acesso negado no recurso correspondente.
 
 ## Planejamento do piloto
 

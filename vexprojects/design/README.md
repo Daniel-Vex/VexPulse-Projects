@@ -123,3 +123,21 @@ Para o primeiro projeto sincronizado, a proposta é ler o backlog, a sprint ativ
 [Guia Scrum](https://scrumguides.org/scrum-guide.html) · [Métodos Scrum do Bitrix24](https://apidocs.bitrix24.com/api-reference/sonet-group/scrum/index.html) · [Atualização de tarefa Scrum](https://apidocs.bitrix24.com/api-reference/sonet-group/scrum/task/tasks-api-scrum-task-update.html)
 
 Os exemplos são mockups estáticos. A autorização deve ser validada no servidor por projeto, tarefa e ação. As ações desenhadas representam intenção de produto. A composição foi conferida em screenshots e as oito telas foram inspecionadas por estrutura.
+
+## Revisão 0.8 — piloto com execução no VP
+
+O exemplo segue uma única tarefa da Sprint 04 de **Evolução do portal do cliente**. Ana Ribeiro é a GP e responsável pelo aceite. Marina Rocha recebe a atribuição, executa a tarefa e vincula uma evidência. O PMO acompanha a entrega pelo portfólio. São cinco estados em claro e escuro, na grade desktop de 1600 × 1000 px e com área útil de 1280 px.
+
+| Etapa | Claro | Escuro | Prévia |
+|---|---|---|---|
+| GP atribui pelo diretório | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-8) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-195) | [PNG](mockups/piloto-gp-atribuir-claro-v0.8.png) |
+| GP agenda a revisão | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-383) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-586) | [PNG](mockups/piloto-gp-calendario-escuro-v0.8.png) |
+| Participante recebe o aviso | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-790) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-922) | [PNG](mockups/piloto-participante-aviso-claro-v0.8.png) |
+| Participante vincula a evidência e conclui | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1055) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1204) | [PNG](mockups/piloto-participante-evidencia-escuro-v0.8.png) |
+| PMO acompanha o aceite | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1354) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=60-1541) | [PNG](mockups/piloto-pmo-aceite-claro-v0.8.png) |
+
+O GP localiza a participante no diretório corporativo e cria a tarefa no VP. A atribuição prevê um aviso, com caminho de volta ao VP. O GP também agenda no VP uma reunião vinculada à tarefa, com publicação no calendário do Bitrix. A participante abre a tarefa, marca critérios e vincula um arquivo do Drive. O PMO vê a execução concluída, o aceite pendente com Ana, a evidência e o compromisso. A visão do PMO distingue acompanhamento e autoridade de aceite.
+
+No piloto, os objetos de trabalho, como projeto, tarefa e sprint, são do VP. O Bitrix fornece identidade e diretório, notificações, calendário e Drive. [Decisão do piloto](../docs/adr/0001-fontes-de-dados-e-integracao.md#decisão-para-o-piloto-vp-como-fonte-única-da-execução)
+
+As telas são mockups estáticos. O aviso desenhado é o estado interno de atividade do VP que corresponde à notificação prevista no Bitrix. Calendário, envio efetivo de aviso, acesso ao arquivo e gravação da tarefa precisam de homologação. Os dados são demonstrativos.
