@@ -78,3 +78,11 @@ As telas mantêm o grid desktop anterior e mostram apenas a interface VexProject
 Os seis fluxos de portfólio, programa, vínculo de projetos, orçamento, risco e indicador foram recompostos em claro e escuro. Os formulários têm altura ajustada aos campos, as ações ficam no rodapé do cartão e o apoio lateral ocupa apenas o espaço necessário. O exemplo de vínculo distingue projetos disponíveis, selecionados e já vinculados e mostra o total aprovado dos selecionados. As telas são mockups estáticos para revisão.
 
 [Portfólio claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-8) · [Vínculo escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-930) · [Todas as telas e prévias](../../design/README.md#revisão-06--composição-dos-formulários)
+
+## Revisão 0.7 — visões de GP, participante e PMO
+
+O mesmo projeto demonstrativo tem três visões. O GP gerencia tarefas, equipe, orçamento, riscos e indicadores. O participante trabalha na tarefa atribuída e vê o contexto necessário para executá-la. O PMO acompanha o mesmo projeto a partir do portfólio e do programa, com acesso aos desvios e à solicitação de atualização. As permissões são propostas para homologação.
+
+A aba Scrum mostra backlog, meta e quadro da sprint, com a mesma tarefa que aparece na visão do participante. O piloto anterior confirmou leitura de tarefas do grupo migrado 316. A leitura dos objetos específicos de Scrum e a escrita ainda precisam de homologação. As oito telas são mockups estáticos, em claro e escuro.
+
+GP [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-8) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-196) · Participante com uma tarefa [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-385) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-542) · PMO [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-700) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-881) · Execução Scrum [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-1063) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-1254)

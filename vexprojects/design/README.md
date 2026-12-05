@@ -97,3 +97,29 @@ A seleção de projetos distingue itens disponíveis, selecionados e já vincula
 | Cadastrar indicador | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-1933) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=47-2147) | [PNG](mockups/indicador-escuro-v0.6.png) |
 
 Conferimos os limites das camadas nas 12 telas e a renderização de uma variante por fluxo. Os frames representam um mockup estático com dados demonstrativos. Campos obrigatórios, busca, seleção, navegação e gravação são decisões e comportamentos a validar na implementação.
+
+## Revisão 0.7 — um projeto visto por três papéis
+
+O projeto demonstrativo **Evolução do portal do cliente** foi desenhado como Scrum. As telas usam a grade desktop existente, com área de conteúdo de 1280 px, e estão disponíveis em tema claro e escuro.
+
+| Visão | Claro | Escuro | Prévia |
+|---|---|---|---|
+| GP | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-8) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-196) | [PNG](mockups/gp-claro-v0.7.png) |
+| Participante com uma tarefa | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-385) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-542) | [PNG](mockups/participante-escuro-v0.7.png) |
+| PMO | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-700) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-881) | [PNG](mockups/pmo-claro-v0.7.png) |
+| Execução Scrum | [Claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-1063) | [Escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-1254) | [PNG](mockups/scrum-escuro-v0.7.png) |
+
+- **GP:** entra por Meus projetos, edita o projeto, cria tarefas e gerencia equipe, cronograma, orçamento, riscos, metas e medições. As áreas de gestão pertencem ao projeto.
+- **Participante com acesso à tarefa:** abre a tarefa atribuída, vê o contexto mínimo do projeto, o prazo e a sprint. Pode marcar critérios, comentar, anexar evidência e enviar para revisão no cenário desenhado. Outro vínculo pode ampliar a visão dessa pessoa em um projeto diferente. Um stakeholder sem tarefa tem outro tipo de vínculo e sua visibilidade precisa ser especificada.
+- **PMO:** chega pelo portfólio e pelo programa. Examina os mesmos registros do projeto, abre sprint, orçamento, risco e indicador, e solicita atualização à gestora. As permissões adicionais de moderador são vinculadas ao projeto. A visão transversal do PMO é atribuída separadamente.
+- **Execução Scrum:** mostra objetivo e datas da Sprint 04, quadro de execução, itens do backlog, épico e pontos. A tarefa de Marina Rocha no quadro é a mesma exibida na visão de participante. Planejar sprint e priorizar backlog são ações reservadas aos respectivos papéis. Papéis Scrum e papéis de governança devem ser configurados separadamente.
+
+### Integração Scrum proposta
+
+O projeto mantém a mesma estrutura de governança. A área de execução apresenta Scrum quando essa for sua modalidade. Projetos com execução convencional seguem com a lista e os marcos do projeto. O resumo do PMO distingue o andamento da sprint do progresso do projeto.
+
+Para o primeiro projeto sincronizado, a proposta é ler o backlog, a sprint ativa, os estágios do quadro e suas tarefas, reconciliando grupo e tarefa com os identificadores do Bitrix. O plano piloto registra leitura de tarefas do grupo 316 migrado para Scrum. As leituras específicas e a escrita de Scrum ainda precisam de homologação. Para escrita, validar permissões, repetir a operação para detectar duplicidade e conferir o estado lido de volta. Definir uma origem por dado sincronizado antes de permitir edição em ambos os sistemas.
+
+[Guia Scrum](https://scrumguides.org/scrum-guide.html) · [Métodos Scrum do Bitrix24](https://apidocs.bitrix24.com/api-reference/sonet-group/scrum/index.html) · [Atualização de tarefa Scrum](https://apidocs.bitrix24.com/api-reference/sonet-group/scrum/task/tasks-api-scrum-task-update.html)
+
+Os exemplos são mockups estáticos. A autorização deve ser validada no servidor por projeto, tarefa e ação. As ações desenhadas representam intenção de produto. A composição foi conferida em screenshots e as oito telas foram inspecionadas por estrutura.
