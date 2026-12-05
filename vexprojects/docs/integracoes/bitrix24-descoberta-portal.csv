@@ -1,0 +1,222 @@
+﻿rota;nome anunciado;correspondência no catálogo;origem
+rest;sonet_group.create;mesmo nome e rota;methods
+rest;sonet_group.delete;mesmo nome e rota;methods
+rest;sonet_group.feature.access;mesmo nome e rota;methods
+rest;sonet_group.get;mesmo nome e rota;methods
+rest;sonet_group.setowner;mesmo nome e rota;methods
+rest;sonet_group.update;mesmo nome e rota;methods
+rest;sonet_group.user.add;mesmo nome e rota;methods
+rest;sonet_group.user.delete;mesmo nome e rota;methods
+rest;sonet_group.user.get;mesmo nome e rota;methods
+rest;sonet_group.user.groups;mesmo nome e rota;methods
+rest;sonet_group.user.invite;mesmo nome e rota;methods
+rest;sonet_group.user.request;mesmo nome e rota;methods
+rest;sonet_group.user.update;mesmo nome e rota;methods
+rest;task.checklistitem.add;mesmo nome e rota;methods
+rest;task.checklistitem.complete;mesmo nome e rota;methods
+rest;task.checklistitem.delete;mesmo nome e rota;methods
+rest;task.checklistitem.deleteall;mesmo nome e rota;methods
+rest;task.checklistitem.get;mesmo nome e rota;methods
+rest;task.checklistitem.getlist;mesmo nome e rota;methods
+rest;task.checklistitem.getmanifest;mesmo nome e rota;methods
+rest;task.checklistitem.isactionallowed;mesmo nome e rota;methods
+rest;task.checklistitem.moveafteritem;mesmo nome e rota;methods
+rest;task.checklistitem.renew;mesmo nome e rota;methods
+rest;task.checklistitem.update;mesmo nome e rota;methods
+rest;task.comment.add;mesmo nome e rota;methods
+rest;task.comment.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.commentitem.add;mesmo nome e rota;methods
+rest;task.commentitem.delete;mesmo nome e rota;methods
+rest;task.commentitem.get;mesmo nome e rota;methods
+rest;task.commentitem.getlist;mesmo nome e rota;methods
+rest;task.commentitem.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.commentitem.isactionallowed;sem página individual nos diretórios auditados;methods
+rest;task.commentitem.update;mesmo nome e rota;methods
+rest;task.ctaskchecklistitem.add;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.complete;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.delete;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.deleteall;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.get;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.getlist;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.isactionallowed;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.moveafteritem;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.renew;sem página individual nos diretórios auditados;methods
+rest;task.ctaskchecklistitem.update;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcommentitem.add;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcommentitem.delete;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcommentitem.get;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcommentitem.getlist;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcommentitem.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcommentitem.isactionallowed;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcommentitem.update;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcomments.add;sem página individual nos diretórios auditados;methods
+rest;task.ctaskcomments.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.ctaskelapseditem.add;sem página individual nos diretórios auditados;methods
+rest;task.ctaskelapseditem.delete;sem página individual nos diretórios auditados;methods
+rest;task.ctaskelapseditem.get;sem página individual nos diretórios auditados;methods
+rest;task.ctaskelapseditem.getlist;sem página individual nos diretórios auditados;methods
+rest;task.ctaskelapseditem.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.ctaskelapseditem.isactionallowed;sem página individual nos diretórios auditados;methods
+rest;task.ctaskelapseditem.update;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.add;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.addfile;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.addtofavorite;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.approve;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.complete;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.defer;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.delegate;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.delete;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.deletefile;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.deletefromfavorite;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.disapprove;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getallowedactions;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getallowedtaskactions;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getallowedtaskactionsasstrings;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getdata;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getdependson;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getdescription;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getexecutiveuserid;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getfiles;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getlist;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.gettags;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.isactionallowed;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.list;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.pauseexecution;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.renew;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.startexecution;sem página individual nos diretórios auditados;methods
+rest;task.ctaskitem.update;sem página individual nos diretórios auditados;methods
+rest;task.ctasklogitem.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.ctasklogitem.list;sem página individual nos diretórios auditados;methods
+rest;task.ctaskplannermaintance.getcurrenttaskslist;sem página individual nos diretórios auditados;methods
+rest;task.ctaskplannermaintance.getlist;sem página individual nos diretórios auditados;methods
+rest;task.ctasks.getlist;sem página individual nos diretórios auditados;methods
+rest;task.elapseditem.add;mesmo nome e rota;methods
+rest;task.elapseditem.delete;mesmo nome e rota;methods
+rest;task.elapseditem.get;mesmo nome e rota;methods
+rest;task.elapseditem.getlist;mesmo nome e rota;methods
+rest;task.elapseditem.getmanifest;mesmo nome e rota;methods
+rest;task.elapseditem.isactionallowed;mesmo nome e rota;methods
+rest;task.elapseditem.update;mesmo nome e rota;methods
+rest;task.item.add;mesmo nome e rota;methods
+rest;task.item.addfile;mesmo nome e rota;methods
+rest;task.item.addtofavorite;mesmo nome e rota;methods
+rest;task.item.approve;mesmo nome e rota;methods
+rest;task.item.complete;mesmo nome e rota;methods
+rest;task.item.defer;mesmo nome e rota;methods
+rest;task.item.delegate;mesmo nome e rota;methods
+rest;task.item.delete;mesmo nome e rota;methods
+rest;task.item.deletefile;mesmo nome e rota;methods
+rest;task.item.deletefromfavorite;mesmo nome e rota;methods
+rest;task.item.disapprove;mesmo nome e rota;methods
+rest;task.item.getallowedactions;mesmo nome e rota;methods
+rest;task.item.getallowedtaskactions;sem página individual nos diretórios auditados;methods
+rest;task.item.getallowedtaskactionsasstrings;mesmo nome e rota;methods
+rest;task.item.getdata;mesmo nome e rota;methods
+rest;task.item.getdependson;mesmo nome e rota;methods
+rest;task.item.getdescription;mesmo nome e rota;methods
+rest;task.item.getexecutiveuserid;sem página individual nos diretórios auditados;methods
+rest;task.item.getfiles;mesmo nome e rota;methods
+rest;task.item.getlist;sem página individual nos diretórios auditados;methods
+rest;task.item.getmanifest;mesmo nome e rota;methods
+rest;task.item.gettags;sem página individual nos diretórios auditados;methods
+rest;task.item.isactionallowed;mesmo nome e rota;methods
+rest;task.item.list;mesmo nome e rota;methods
+rest;task.item.pauseexecution;sem página individual nos diretórios auditados;methods
+rest;task.item.renew;mesmo nome e rota;methods
+rest;task.item.startexecution;mesmo nome e rota;methods
+rest;task.item.update;mesmo nome e rota;methods
+rest;task.item.userfield.add;mesmo nome e rota;methods
+rest;task.item.userfield.delete;mesmo nome e rota;methods
+rest;task.item.userfield.get;mesmo nome e rota;methods
+rest;task.item.userfield.getfields;mesmo nome e rota;methods
+rest;task.item.userfield.getlist;mesmo nome e rota;methods
+rest;task.item.userfield.gettypes;mesmo nome e rota;methods
+rest;task.item.userfield.update;mesmo nome e rota;methods
+rest;task.items.getlist;mesmo nome e rota;methods
+rest;task.logitem.getmanifest;sem página individual nos diretórios auditados;methods
+rest;task.logitem.list;mesmo nome e rota;methods
+rest;task.planner.getcurrenttaskslist;sem página individual nos diretórios auditados;methods
+rest;task.planner.getlist;mesmo nome e rota;methods
+rest/api;tasks.task.access.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.add;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.chat.message.field.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.chat.message.field.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.chat.message.send;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.delete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.field.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.field.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.file.attach;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.gantt.link.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.task.gantt.link.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.task.gantt.link.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.result.add;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.result.addfromchatmessage;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.result.delete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.result.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.task.result.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.task.result.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.result.update;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.task.update;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.access.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.add;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.complete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.checklist.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.checklist.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.add;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.attachment.attach;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.attachment.detach;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.attachment.upload;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.collapse;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.complete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.delete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.expand;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.move;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.renew;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.item.update;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.renew;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.checklist.save;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.copy;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.crm.item.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.crm.item.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.crm.item.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.delete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.file.attach;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.file.detach;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.file.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.file.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.file.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.history.count;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.history.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.history.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.history.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.child.add;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.child.delete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.child.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.relation.child.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.relation.child.ids;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.child.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.child.listbyids;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.related.add;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.related.delete;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.related.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.relation.related.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.relation.related.list;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.relation.related.listbyids;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.replication.setstate;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.state.set;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.task.add;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.task.field.get;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.task.field.list;sem página individual nos diretórios auditados;rest.documentation.openapi
+rest/api;tasks.template.task.get;mesmo nome e rota;rest.documentation.openapi
+rest/api;tasks.template.update;mesmo nome e rota;rest.documentation.openapi

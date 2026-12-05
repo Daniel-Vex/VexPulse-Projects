@@ -86,3 +86,13 @@ O mesmo projeto demonstrativo tem três visões. O GP gerencia tarefas, equipe, 
 A aba Scrum mostra backlog, meta e quadro da sprint, com a mesma tarefa que aparece na visão do participante. O piloto anterior confirmou leitura de tarefas do grupo migrado 316. A leitura dos objetos específicos de Scrum e a escrita ainda precisam de homologação. As oito telas são mockups estáticos, em claro e escuro.
 
 GP [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-8) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-196) · Participante com uma tarefa [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-385) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-542) · PMO [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-700) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-881) · Execução Scrum [claro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-1063) e [escuro](https://www.figma.com/design/zaqJX6L4zXUJqtVUjfttwX?node-id=58-1254)
+
+## Levantamento do Bitrix24 Cloud para o VexProjects
+
+O estudo de 05/12/2026 cruzou a interface de tarefas, projetos e Scrum com o contrato REST e a descoberta de operações na VEXNET. O catálogo cobre 235 páginas individuais de referência. O inventário do portal tem 221 pares de rota e operação no recorte. Consultas do projeto 316 confirmaram 77 tarefas, um backlog, cinco sprints planejadas, sete épicos e leitura de metadados Scrum em uma tarefa. Não havia sprint ativa no recorte.
+
+A REST clássica filtrou por grupo em duas páginas. A REST 3.0 retornou 100 itens em uma consulta geral, mas recusou o filtro por grupo no ambiente consultado. A escolha de rota é feita por capacidade efetivamente homologada.
+
+A proposta combina execução convencional e Scrum com governança do VexProjects. A paridade operacional inclui projeto, tarefas, equipe, revisão, prazos e acompanhamento. O VexProjects acrescenta TAP, papéis por projeto, estrutura de programas e portfólios, orçamento, riscos, indicadores e histórico de decisões. As escritas e a sincronização bidirecional permanecem para homologação.
+
+O relatório e os anexos ficam em `docs/integracoes/levantamento-bitrix24-tarefas-projetos-scrum.md`, `docs/integracoes/bitrix24-catalogo-rest.csv` e `docs/integracoes/bitrix24-descoberta-portal.csv`.
